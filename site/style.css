@@ -335,3 +335,32 @@ footer p { max-width: 44rem; }
 .floatingchat-container,
 .floatingchat-container-mobi { left: auto !important; right: 0 !important; width: 230px !important; }
 .floating-chat-kofi-popup-iframe { left: auto !important; right: 16px !important; }
+
+/* Cookie consent banner (consent.js). Bottom left, clear of Ko-fi's button at
+   the bottom right; full width on phones, drawn above Ko-fi's widget. Accept
+   and Decline look the same, so neither choice is nudged. */
+.consent {
+  position: fixed; left: 16px; bottom: 16px; z-index: 2147483000;
+  max-width: 26rem; padding: 1rem 1.15rem;
+  background: var(--raised); color: var(--ink);
+  border: 1px solid var(--rule); border-radius: 10px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, .18);
+  font-size: .92rem;
+}
+.consent[hidden] { display: none; }
+.consent p { margin: 0 0 .8rem; }
+.consent-actions { display: flex; gap: .5rem; }
+.consent-actions button {
+  font: inherit; color: var(--ink); cursor: pointer;
+  padding: .35rem 1.1rem;
+  border: 1px solid var(--ink); border-radius: 999px; background: var(--raised);
+}
+.consent-actions button:hover { color: var(--accent); border-color: var(--accent); }
+.consent-settings {
+  font: inherit; color: var(--accent); cursor: pointer;
+  padding: 0; border: 0; background: none;
+  text-decoration: underline; text-underline-offset: .18em;
+}
+@media (max-width: 720px) {
+  .consent { left: 8px; right: 8px; bottom: 8px; max-width: none; }
+}

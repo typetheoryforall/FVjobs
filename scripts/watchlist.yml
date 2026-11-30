@@ -15,6 +15,8 @@
 
 # Ashby
 - {employer: Harmonic, ats: ashby, slug: harmonic}
+- {employer: Intelligence Security Laboratories, ats: ashby, slug: Intelligence-Security-Laboratories}
+- {employer: NTT DATA AIVista, ats: ashby, slug: ntt-data-aivista}
 - {employer: Pramaana Labs, ats: ashby, slug: pramaana-labs}
 - {employer: Mistral AI, ats: ashby, slug: mistral.ai}
 - {employer: Axiom Math, ats: ashby, slug: axiommath}
@@ -43,6 +45,7 @@
 - {employer: Swarm Aero, ats: ashby, slug: swarmaero}
 - {employer: Jito Labs, ats: ashby, slug: jito-labs}
 - {employer: Mysten Labs, ats: ashby, slug: mystenlabs}
+# Blockstream's Ashby board was removed on 2026-11-30 (API 404); no replacement found yet.
 - {employer: Blockstream, ats: ashby, slug: blockstream}
 - {employer: Nethermind, ats: ashby, slug: nethermind}
 - {employer: Succinct, ats: ashby, slug: succinct}
@@ -86,6 +89,10 @@
 
 # Greenhouse
 - {employer: Jane Street, ats: greenhouse, slug: janestreet}
+# Voyager: "Lean" matches lean manufacturing about 20 times; read the formal hits.
+- {employer: Voyager Technologies, ats: greenhouse, slug: voyagertechnologiesinc}
+- {employer: CCC Intelligent Solutions (EvolutionIQ), ats: greenhouse, slug: evolutioniq}
+- {employer: General Matter, ats: greenhouse, slug: generalmatter}
 - {employer: Tenstorrent, ats: greenhouse, slug: tenstorrent}
 - {employer: Astera Labs, ats: greenhouse, slug: asteralabs}
 - {employer: Waymo, ats: greenhouse, slug: waymo}
@@ -151,7 +158,8 @@
 - {employer: Airbus, ats: workday, host: ag.wd3.myworkdayjobs.com, site: Airbus}
 - {employer: GE Aerospace, ats: workday, host: geaerospace.wd5.myworkdayjobs.com, site: GE_ExternalSite}
 - {employer: NASA JPL, ats: workday, host: citjpl.wd5.myworkdayjobs.com, site: Jobs}
-- {employer: NXP, ats: workday, host: nxp.wd3.myworkdayjobs.com, site: careers}
+# NXP moved from nxp.wd3 (maintenance, 422) to nxp.myworkdayjobs.com on 2026-11-30.
+- {employer: NXP, ats: workday, host: nxp.myworkdayjobs.com, site: careers}
 - {employer: HPE, ats: workday, host: hpe.wd5.myworkdayjobs.com, site: Jobsathpe, queries: [formal verification, JasperGold]}
 - {employer: Analog Devices, ats: workday, host: analogdevices.wd1.myworkdayjobs.com, site: External}
 - {employer: Cisco, ats: workday, host: cisco.wd5.myworkdayjobs.com, site: Cisco_Careers}
@@ -334,3 +342,15 @@
 - {employer: MIT CSAIL (FLAME lab), ats: manual, how: 'flame.csail.mit.edu (homepage banner and a Google Form); Rachit Nigam, theorem proving for hardware'}
 - {employer: TUM (Chair of Fundamentals of Programming), ats: manual, how: 'cs.cit.tum.de/en/prog/open-positions/ (Florian Zuleger; program analysis and verification)'}
 - {employer: University of Missouri (DCPS Lab), ats: manual, how: 'dcpslab.com/vacancies (Khaza Hoque; model-checking PhDs each year)'}
+# Added on 2026-11-30
+- {employer: zeroRISC, ats: manual, how: 'Lever api.lever.co/v0/postings/zerorisc?mode=json (OpenTitan silicon; formal as a UVM alternative)'}
+- {employer: Nu Quantum, ats: manual, how: 'Workable widget apply.workable.com/api/v1/widget/accounts/nu-quantum (FPGA roles; formal only desirable)'}
+- {employer: Autoresearch, Inc., ats: manual, how: 'ycombinator.com/companies/autoresearch-inc/jobs (JSON in data-page; no own careers page). Lean proofs about machine code (Silmaril)'}
+- {employer: Xanadu, ats: manual, how: 'HiBob xanadu.careers.hibob.com (JS-only; browser). Lean/Coq in its formal & symbolic AI roles'}
+- {employer: Correct Designs, ats: manual, how: 'ApplicantStack correctdesigns.applicantstack.com/x/openings (DV contracting firm, client not named)'}
+- {employer: pereq (formerly Cryspen), ats: manual, how: 'pereq.eu/jobs/ (standing call by email; hax, Rust to Lean/F*)'}
+- {employer: PentenAmio, ats: manual, how: 'pentenamio.com/open-roles/ (JobAdder; ARIA Safeguarded AI TA2 blue team with Kry10 and Galois; expression-of-interest form only on 2026-11-30)'}
+- {employer: 'Graphify Labs, Caution', ats: manual, how: 'YC S26 FV startups: ycombinator.com/companies/{graphify-labs,caution}/jobs (0 jobs on 2026-11-30)'}
+- {employer: 'Gapfruit, DornerWorks', ats: manual, how: 'seL4 ecosystem firms: gapfruit.com/careers, dornerworks.com/company/careers (no FV roles on 2026-11-30)'}
+- {employer: Lund University (MIAO group), ats: manual, how: 'lu.varbi.com/en/ (Jakob Nordström; certifying solvers, proof logging)'}
+- {employer: Washington State University (PL/FM group), ats: manual, how: 'Rocq Discourse announcements (category 8, not only jobs 26); Swarn Priya and Thomas Gilray'}

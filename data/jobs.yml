@@ -8514,23 +8514,6 @@
   posted: '2026-11-19'
   last_verified: 2026-11-30
 
-- id: FV-583
-  company: Ubitium
-  role: Verification Engineer
-  category: hardware
-  url: https://join.com/companies/ubitium/16995356-verification-engineer
-  location: Karlsruhe, Germany
-  remote: hybrid
-  stack: [SVA, cocotb, Python, property-based testing]
-  domain: [RISC-V processors]
-  seniority: engineer
-  work_authorization: Relocation to Karlsruhe required
-  notes: >-
-    FV is a nice-to-have: formal verification exposure is good to have, and the
-    role checks RTL against formally specified golden models.
-  posted: '2026-08-25'
-  last_verified: 2026-11-30
-
 - id: FV-207
   company: University of Alberta
   role: Tenure-Track Assistant Professor - Mathematical Foundations of AI and Formal Reasoning

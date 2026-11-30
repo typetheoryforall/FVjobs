@@ -490,6 +490,22 @@
   last_verified: 2026-11-13
   closed: 2026-11-18
 
+- id: FV-247
+  company: Blockstream
+  role: Rust-Simplicity Maintainer
+  category: cryptocurrency
+  url: https://jobs.ashbyhq.com/blockstream/6d5c33ed-e473-4e1f-a19e-cde337d66eaa
+  location: Remote
+  remote: remote-worldwide
+  stack: [Rust, Simplicity, Haskell, formal methods]
+  domain: [Bitcoin smart-contract language]
+  seniority: engineer
+  notes: >-
+    FV is a nice-to-have. Evergreen: first published 2025-09-19.
+  posted: '2025-09-19'
+  last_verified: 2026-11-22
+  closed: 2026-11-30
+
 - id: FV-401
   company: Broadcom
   role: Design Verification Engineer
@@ -661,25 +677,6 @@
   last_verified: 2026-10-27
   closed: 2026-11-02
 
-- id: FV-477
-  company: Google
-  role: ASIC Formal Verification Engineer, Google Cloud
-  category: hardware
-  url: https://www.google.com/about/careers/applications/jobs/results/137736932183417542-asic-formal-verification-engineer-google-cloud
-  location: Sunnyvale, CA
-  remote: onsite
-  stack: [SystemVerilog, SVA, Jasper, VC Formal, Questa Formal]
-  domain: [TPU, AI accelerators]
-  seniority: engineer
-  tags: [big-company]
-  compensation: USD 138,000–197,000 plus bonus and equity
-  notes: >-
-    Formal verification of TPU blocks; asks for 4 years of experience with
-    formal and design verification.
-  posted: '2026-11-11'
-  last_verified: 2026-11-22
-  closed: 2026-11-28
-
 - id: FV-281
   company: Google
   role: Industry Principal Architect, Web3
@@ -695,21 +692,6 @@
     FV is a nice-to-have. Customer-facing Google Cloud architect for Web3 and
     digital assets in Hong Kong.
   posted: '2026-10-16'
-  last_verified: 2026-11-13
-  closed: 2026-11-18
-
-- id: FV-060
-  company: Google
-  role: Senior SoC Formal Verification Engineer, Google Cloud
-  category: hardware
-  url: https://www.google.com/about/careers/applications/jobs/results/89558689786012358-senior-soc-formal-verification-engineer-google-cloud
-  location: Tel Aviv / Haifa, Israel
-  remote: onsite
-  stack: [SystemVerilog, SVA, PSL, JasperGold, VC Formal, Questa Formal, 360-DV]
-  domain: [hardware, cloud]
-  seniority: senior
-  tags: [big-company]
-  notes: Google's Israel team for custom server chips.
   last_verified: 2026-11-13
   closed: 2026-11-18
 
@@ -1335,26 +1317,6 @@
   last_verified: 2026-11-18
   closed: 2026-11-22
 
-- id: FV-490
-  company: Positron AI
-  role: ASIC Design Verification Engineer, Senior
-  category: hardware
-  url: https://ats.rippling.com/positron/jobs/fc5a0002-2100-4154-bbb8-d6b89dde9900
-  location: Austin, TX
-  remote: hybrid
-  stack: [formal verification, SystemVerilog, UVM]
-  domain: [AI inference hardware]
-  seniority: senior
-  work_authorization: Must already be authorised to work in the US; no new sponsorship, H-1B transfers considered
-  compensation: USD 200,000–350,000
-  notes: >-
-    Knowledge of formal verification is a required qualification. Folds an
-    earlier posting with the same text:
-    https://ats.rippling.com/positron/jobs/c4a2fdc0-bce4-4807-80bb-0a3f36ee4d8d.
-  posted: '2026-07-31'
-  last_verified: 2026-11-22
-  closed: 2026-11-30
-
 - id: FV-492
   company: Positron AI
   role: Director of Silicon Validation
@@ -1736,6 +1698,22 @@
   posted: '2026-10-12'
   last_verified: 2026-11-09
   closed: 2026-11-13
+
+- id: FV-132
+  company: University of East Anglia
+  role: 'PhD Studentship: Formalising the Local Langlands Correspondence for GL₂(F) in Lean'
+  category: academic
+  url: https://www.jobs.ac.uk/job/DTN742/phd-studentship-formalising-the-local-langlands-correspondence-for-gl-f-in-lean
+  location: Norwich, UK
+  remote: onsite
+  stack: [Lean]
+  domain: [formalized mathematics, number theory]
+  seniority: phd
+  notes: >-
+    Self-funded: no stipend, and a bench fee is payable. Supervisor Christopher
+    Birkbeck. Start 2027-02-01. Deadline 2026-11-30.
+  last_verified: 2026-11-30
+  closed: 2026-11-30
 
 - id: FV-133
   company: University of Edinburgh (Quantum Software Lab)

@@ -490,6 +490,22 @@
   last_verified: 2026-11-13
   closed: 2026-11-18
 
+- id: FV-247
+  company: Blockstream
+  role: Rust-Simplicity Maintainer
+  category: cryptocurrency
+  url: https://jobs.ashbyhq.com/blockstream/6d5c33ed-e473-4e1f-a19e-cde337d66eaa
+  location: Remote
+  remote: remote-worldwide
+  stack: [Rust, Simplicity, Haskell, formal methods]
+  domain: [Bitcoin smart-contract language]
+  seniority: engineer
+  notes: >-
+    FV is a nice-to-have. Evergreen: first published 2025-09-19.
+  posted: '2025-09-19'
+  last_verified: 2026-11-22
+  closed: 2026-11-30
+
 - id: FV-401
   company: Broadcom
   role: Design Verification Engineer
@@ -508,6 +524,24 @@
   posted: '2026-08-04'
   last_verified: 2026-11-22
   closed: 2026-11-28
+
+- id: FV-262
+  company: Chalmers University of Technology
+  role: Doctoral student in Web and Emerging Applications Security
+  category: academic
+  url: https://web103.reachmee.com/ext/I003/304/job?site=5&lang=UK&validator=a72aeedd63ec10de71e46f8d91d0d57c&job_id=15156
+  location: Gothenburg, Sweden
+  remote: onsite
+  stack: [program analysis, formal methods (bonus), JavaScript sandboxing, web crawling/scanning]
+  domain: [web, software and AI-agent security]
+  seniority: phd
+  work_authorization: valid Swedish residence permit required by start
+  compensation: SEK 35,725 per month (starting)
+  notes: >-
+    FV is a nice-to-have. PhD in web and emerging-application security (Andrei
+    Sabelfeld). Deadline 2026-11-27.
+  last_verified: 2026-11-22
+  closed: 2026-11-30
 
 - id: FV-265
   company: Cisco
@@ -643,25 +677,6 @@
   last_verified: 2026-10-27
   closed: 2026-11-02
 
-- id: FV-477
-  company: Google
-  role: ASIC Formal Verification Engineer, Google Cloud
-  category: hardware
-  url: https://www.google.com/about/careers/applications/jobs/results/137736932183417542-asic-formal-verification-engineer-google-cloud
-  location: Sunnyvale, CA
-  remote: onsite
-  stack: [SystemVerilog, SVA, Jasper, VC Formal, Questa Formal]
-  domain: [TPU, AI accelerators]
-  seniority: engineer
-  tags: [big-company]
-  compensation: USD 138,000–197,000 plus bonus and equity
-  notes: >-
-    Formal verification of TPU blocks; asks for 4 years of experience with
-    formal and design verification.
-  posted: '2026-11-11'
-  last_verified: 2026-11-22
-  closed: 2026-11-28
-
 - id: FV-281
   company: Google
   role: Industry Principal Architect, Web3
@@ -677,21 +692,6 @@
     FV is a nice-to-have. Customer-facing Google Cloud architect for Web3 and
     digital assets in Hong Kong.
   posted: '2026-10-16'
-  last_verified: 2026-11-13
-  closed: 2026-11-18
-
-- id: FV-060
-  company: Google
-  role: Senior SoC Formal Verification Engineer, Google Cloud
-  category: hardware
-  url: https://www.google.com/about/careers/applications/jobs/results/89558689786012358-senior-soc-formal-verification-engineer-google-cloud
-  location: Tel Aviv / Haifa, Israel
-  remote: onsite
-  stack: [SystemVerilog, SVA, PSL, JasperGold, VC Formal, Questa Formal, 360-DV]
-  domain: [hardware, cloud]
-  seniority: senior
-  tags: [big-company]
-  notes: Google's Israel team for custom server chips.
   last_verified: 2026-11-13
   closed: 2026-11-18
 
@@ -891,6 +891,23 @@
     contract. Deadline 2026-11-07.
   last_verified: 2026-11-05
   closed: 2026-11-09
+
+- id: FV-177
+  company: Inria (SYCOMORES team, Lille)
+  role: Research Engineer Contributing to the Mopsa Static Analyzer
+  category: academic
+  url: https://jobs.inria.fr/public/classic/en/offres/2026-10624
+  location: Villeneuve d'Ascq (Lille), France
+  remote: onsite
+  stack: [Mopsa, abstract interpretation, static analysis, OCaml]
+  domain: [program analysis, software verification]
+  seniority: research-engineer
+  notes: >-
+    Nine-month contract from 2027-01-01 on Mopsa, a sound static analyser
+    based on abstract interpretation. Deadline 2026-11-30. Inria's page cuts
+    the title off.
+  last_verified: 2026-11-22
+  closed: 2026-11-30
 
 - id: FV-300
   company: Johns Hopkins Applied Physics Laboratory
@@ -1132,6 +1149,26 @@
   posted: '2026-10-14'
   last_verified: 2026-11-02
   closed: 2026-11-05
+
+- id: FV-486
+  company: Microsoft
+  role: Senior Hardware Engineer
+  category: hardware
+  url: https://apply.careers.microsoft.com/careers/job/1970393557054081
+  location: Mountain View, CA / Raleigh, NC / Hillsboro, OR
+  remote: onsite
+  stack: [equivalence checking, Synopsys Formality, Cadence Conformal]
+  domain: [hardware, physical design CAD]
+  seniority: senior
+  tags: [big-company]
+  work_authorization: Export-controlled; proof of US citizenship or permanent residency required
+  compensation: USD 119,800–234,700 (Bay Area and New York USD 160,200–261,000)
+  notes: >-
+    The posting body calls it "Senior PD CAD Equivalency Engineer": owns the
+    end-to-end formal equivalence-checking CAD flow.
+  posted: '2026-11-06'
+  last_verified: 2026-11-28
+  closed: 2026-11-30
 
 - id: FV-085
   company: Microsoft
@@ -1384,6 +1421,27 @@
   last_verified: 2026-11-18
   closed: 2026-11-22
 
+- id: FV-364
+  company: Riverside Research
+  role: Computer Scientist – Systems Security Research
+  category: software
+  url: https://careers-riversideresearch.icims.com/jobs/4299/computer-scientist-%e2%80%93-systems-security-research/job
+  location: Lexington, MA, USA
+  remote: onsite
+  stack: [C/C++, Rust, LLVM, seL4, Xen/QEMU]
+  domain: [systems security, defence]
+  seniority: research-scientist
+  work_authorization: US citizenship; must be able to obtain Top Secret clearance
+  compensation: USD 95,000–200,000
+  notes: >-
+    FV is a nice-to-have (formal methods a plus; seL4 desired). US citizenship
+    and eligibility for a Top Secret clearance required. Folds twin
+    requisition 4530 (posted 2026-11-18). Other requisitions:
+    https://careers-riversideresearch.icims.com/jobs/4530/computer-scientist-%e2%80%93-systems-security-research/job.
+  posted: '2026-07-24'
+  last_verified: 2026-11-22
+  closed: 2026-11-30
+
 - id: FV-196
   company: Riverside Research
   role: Formal Methods Research - Intern
@@ -1587,6 +1645,42 @@
   last_verified: 2026-11-02
   closed: 2026-11-05
 
+- id: FV-131
+  company: TU Delft
+  role: 'PhD Position: Systematic Derivation of Formal Languages and Their Correctness'
+  category: academic
+  url: https://careers.tudelft.nl/job/Delft-PhD-Position-Systematic-Derivation-of-Formal-Languages-and-Their-Correctness-2628-CD/1375074157/
+  location: Delft, Netherlands
+  remote: onsite
+  stack: [Agda, Rocq, Lean]
+  domain: [type theory, programming languages]
+  seniority: phd
+  compensation: EUR 3,204–4,051 gross/month (years 1–4)
+  notes: >-
+    AFOSR-funded SemSyn project (Benedikt Ahrens): dependent type theory,
+    two-level type theory, with formalization in Agda. 4 years (1.5 + 2.5).
+    Rolling review. Deadline 2026-11-29.
+  last_verified: 2026-11-22
+  closed: 2026-11-30
+
+- id: FV-377
+  company: TU Delft
+  role: Postdoc on Decision Trees for Control and Monitoring of Stochastic Systems
+  category: academic
+  url: https://careers.tudelft.nl/job/Delft-Postdoc-on-Decision-Trees-for-Control-and-Monitoring-of-Stochastic-Systems-2628-CD/1376753657/
+  location: Delft, Netherlands
+  remote: onsite
+  stack: [probabilistic model checking, (robust) MDPs, decision-tree policy synthesis, runtime verification, Rust/Python/C++]
+  domain: [verified controllers for safety-critical / AI systems]
+  seniority: postdoc
+  compensation: EUR 3,706–5,760 per month
+  notes: >-
+    One-year postdoc in the Algorithmics group (Anna Lukina). Deadline
+    2026-11-23.
+  posted: '2026-11-05'
+  last_verified: 2026-11-22
+  closed: 2026-11-30
+
 - id: FV-208
   company: University of Colorado Boulder
   role: Assistant Professor
@@ -1604,6 +1698,22 @@
   posted: '2026-10-12'
   last_verified: 2026-11-09
   closed: 2026-11-13
+
+- id: FV-132
+  company: University of East Anglia
+  role: 'PhD Studentship: Formalising the Local Langlands Correspondence for GL₂(F) in Lean'
+  category: academic
+  url: https://www.jobs.ac.uk/job/DTN742/phd-studentship-formalising-the-local-langlands-correspondence-for-gl-f-in-lean
+  location: Norwich, UK
+  remote: onsite
+  stack: [Lean]
+  domain: [formalized mathematics, number theory]
+  seniority: phd
+  notes: >-
+    Self-funded: no stipend, and a bench fee is payable. Supervisor Christopher
+    Birkbeck. Start 2027-02-01. Deadline 2026-11-30.
+  last_verified: 2026-11-30
+  closed: 2026-11-30
 
 - id: FV-133
   company: University of Edinburgh (Quantum Software Lab)

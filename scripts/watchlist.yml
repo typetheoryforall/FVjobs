@@ -15,6 +15,8 @@
 
 # Ashby
 - {employer: Harmonic, ats: ashby, slug: harmonic}
+- {employer: Trilitech, ats: ashby, slug: trilitech}
+- {employer: Sigma Prime, ats: ashby, slug: sigp}
 - {employer: Intelligence Security Laboratories, ats: ashby, slug: Intelligence-Security-Laboratories}
 - {employer: NTT DATA AIVista, ats: ashby, slug: ntt-data-aivista}
 - {employer: Pramaana Labs, ats: ashby, slug: pramaana-labs}
@@ -74,6 +76,7 @@
 # Lever
 - {employer: Oath Technologies (Convergent Research), ats: lever, slug: convergentresearch}
 - {employer: CertiK, ats: lever, slug: certik}
+- {employer: Hyperlane, ats: lever, slug: Hyperlane}
 - {employer: Nuvacore, ats: lever, slug: nuvacore}
 - {employer: Velaura, ats: lever, slug: velaura}
 - {employer: Access Softek, ats: lever, slug: accesssoftek}
@@ -89,6 +92,11 @@
 
 # Greenhouse
 - {employer: Jane Street, ats: greenhouse, slug: janestreet}
+- {employer: Unconventional AI, ats: greenhouse, slug: unconventionalinc}
+- {employer: EnCharge AI, ats: greenhouse, slug: enchargeai36}
+- {employer: SiTime, ats: greenhouse, slug: sitimecorporation}
+- {employer: Xscape Photonics, ats: greenhouse, slug: xscapephotonicsinc}
+- {employer: Real-Time Innovations, ats: greenhouse, slug: rti}
 # Voyager: "Lean" matches lean manufacturing about 20 times; read the formal hits.
 - {employer: Voyager Technologies, ats: greenhouse, slug: voyagertechnologiesinc}
 - {employer: CCC Intelligent Solutions (EvolutionIQ), ats: greenhouse, slug: evolutioniq}
@@ -138,6 +146,9 @@
 - {employer: Axiomise, ats: personio, slug: axiomise}
 - {employer: LUBIS EDA, ats: personio, slug: lubis-eda}
 - {employer: Certora, ats: teamtailor, host: careers.certora.com}
+- {employer: Dolphin Semiconductor, ats: teamtailor, host: careers.dolphin-semiconductor.com}
+- {employer: Nordic Semiconductor, ats: teamtailor, host: careers.nordicsemi.com}
+- {employer: Ethena Labs, ats: teamtailor, host: apply.ethena.fi}
 - {employer: Huawei UK, ats: teamtailor, host: huaweiuk.teamtailor.com}
 - {employer: Huawei Ireland Research Centre, ats: teamtailor, host: huaweiireland.teamtailor.com}
 - {employer: Huawei Research Center Germany & Austria, ats: teamtailor, host: huaweiresearchcentergermanyaustria.teamtailor.com}
@@ -149,6 +160,12 @@
 # Workday
 - {employer: NVIDIA, ats: workday, host: nvidia.wd5.myworkdayjobs.com, site: NVIDIAExternalCareerSite}
 - {employer: Intel, ats: workday, host: intel.wd1.myworkdayjobs.com, site: External}
+# Added on 2026-12-03. Blue Origin throttles below about 5 s between calls.
+- {employer: Blue Origin, ats: workday, host: blueorigin.wd5.myworkdayjobs.com, site: BlueOrigin}
+- {employer: Silicon Labs, ats: workday, host: silabs.wd1.myworkdayjobs.com, site: SiliconLabsCareers}
+- {employer: Semtech, ats: workday, host: semtech.wd1.myworkdayjobs.com, site: SemtechCareers}
+- {employer: Ambarella, ats: workday, host: ambarella.wd108.myworkdayjobs.com, site: Ambarella}
+- {employer: Sierra Nevada Corporation, ats: workday, host: snc.wd1.myworkdayjobs.com, site: SNC_External_Career_Site}
 - {employer: Samsung US, ats: workday, host: sec.wd3.myworkdayjobs.com, site: Samsung_Careers}
 - {employer: Cadence, ats: workday, host: cadence.wd1.myworkdayjobs.com, site: External_Careers}
 - {employer: SiFive, ats: workday, host: sifive.wd1.myworkdayjobs.com, site: sifivecareers}
@@ -225,10 +242,10 @@
 - {employer: Mercor, ats: manual, how: 'work.mercor.com/jobs/list_{id} ("status":"active")'}
 - {employer: Alignerr, ats: manual, how: 'alignerr.com/jobs/{uuid} (isActive)'}
 - {employer: ARIA, ats: manual, how: aria.pinpointhq.com/postings.json}
-- {employer: Lean FRO, ats: manual, how: "lean-fro.org; historically via Convergent's Lever"}
+- {employer: Lean FRO, ats: manual, how: 'lean-fro.org now redirects to lean-lang.org/fro/ (2026-12-03); its Careers link pointed to a closed Lever comms role'}
 - {employer: Renaissance Philanthropy, ats: manual, how: their careers page}
-- {employer: MAISI, ats: manual, how: their careers page}
-- {employer: 'Tarides, Bluerock, Nomadic Labs, Formal Land, zkSecurity, Reilabs', ats: manual, how: each careers page}
+- {employer: MAISI, ats: manual, how: 'maisi.org/apply (www.maisi.org/careers is 404 since 2026-12-03)'}
+- {employer: 'Tarides, Bluerock, Nomadic Labs, Formal Land, zkSecurity, Reilabs', ats: manual, how: 'each careers page (formal.land/careers and bluerock.io/careers were 404 on 2026-12-03)'}
 # Added on 2026-11-05
 - {employer: AheadComputing, ats: manual, how: 'aheadcomputing.com/careers (Webflow, /career/{slug})'}
 - {employer: Oracle (OCI), ats: manual, how: 'Oracle Recruiting Cloud eeho.fa.us2.oraclecloud.com, site CX_45001; keywords TLA+ and "formal verification"; fold twin reqs'}
@@ -271,7 +288,7 @@
 - {employer: 'Asymptotic, Axiomat, Proofcraft, CE Labs, Atlas Computing', ats: manual, how: 'FV companies with no careers page on 2026-11-13: asymptotic.tech (Sui Prover), axiomat.com (YC F26), proofcraft.systems (seL4 proofs), celabs.eu (verified crypto), atlascomputing.org'}
 # Academic groups and institutes with standing or recurring FV calls
 - {employer: CWI, ats: manual, how: 'cwi.nl/en/jobs/vacancies/ (one plain page)'}
-- {employer: Westlake University (Institute for Theoretical Sciences), ats: manual, how: 'MathJobs employer page mathjobs.org/jobs/2280'}
+- {employer: Westlake University (Institute for Theoretical Sciences), ats: manual, how: 'MathJobs: the AI for Math Group posts as employer ITS_WU (mathjobs.org/jobs/ITS_WU, id 3526); the old /jobs/2280 page is empty'}
 - {employer: Zhejiang University (FICTION group), ats: manual, how: fiction-zju.github.io/vacancies/}
 - {employer: University of Nottingham (FP Lab), ats: manual, how: "jobs.nottingham.ac.uk (SCI refs); Graham Hutton's TYPES posts each autumn"}
 - {employer: Indiana University Bloomington (Mathematics), ats: manual, how: 'MathJobs IUBloom; indiana.peopleadmin.com'}
@@ -282,7 +299,7 @@
 # Added on 2026-11-13
 - {employer: Columbia University (Computer Science), ats: manual, how: 'academic.careers.columbia.edu (Angular, curl gets 403; the old academicjobs.columbia.edu host has no DNS). Its legacy_position_id is the Interfolio id: logic.interfolio.com/dossier-api/positions/{id} gives is_open'}
 - {employer: Inria (Liberabaci, Lyon), ats: manual, how: 'jobs.inria.fr/public/classic/en/offres (one page; filter titles locally); Rocq and Hierarchy Builder posts'}
-- {employer: KTH (Monperrus group), ats: manual, how: 'kth.varbi.com/en/ (Varbi list)'}
+- {employer: KTH (Monperrus group), ats: manual, how: 'kth.varbi.com/en/ (Varbi list). Also the Nemati (HolBA), Chiesa (MINDS) and Carbone/Haller groups, which posted FV PhDs on 2026-12-03'}
 - {employer: Aarhus University (GSNS PhD calls), ats: manual, how: 'phd.nat.au.dk: the next call opens 2026-12-01 (Birkedal group, Iris)'}
 # Added on 2026-11-18
 - {employer: Emergence AI, ats: greenhouse, slug: emergenceai}
@@ -323,7 +340,7 @@
 - {employer: CARIAD, ats: greenhouse, slug: cariadinc}
 - {employer: Arago, ats: ashby, slug: arago}
 - {employer: Texas Instruments, ats: manual, how: 'Oracle Recruiting Cloud edbz.fa.us2.oraclecloud.com, site CX; keyword search is fuzzy, so read ExternalQualificationsStr and ExternalDescriptionStr in each detail'}
-- {employer: Openchip & Software Technologies, ats: manual, how: 'Factorial board openchip.factorialhr.com (postings at /job_posting/{slug}-{id}, full text, no date; a removed id redirects to openchip.factorial.com/#jobs)'}
+- {employer: Openchip & Software Technologies, ats: manual, how: 'Factorial board openchip.factorial.com (formerly openchip.factorialhr.com; postings at /job_posting/{slug}-{id}, full text, no date; a removed id redirects to openchip.factorial.com/#jobs)'}
 - {employer: Pure Silicon Solutions, ats: manual, how: 'puresiliconsolutions.com/careers (Wix; curl returns the full text; apply by email). Formal sign-off services, Budapest and SF Bay Area'}
 - {employer: secunet Security Networks AG, ats: manual, how: 'rexx portal jobs.secunet.com (about 47 postings with JSON-LD datePosted and validThrough; grep for formal and SPARK). Ada/SPARK and the Muen separation kernel'}
 - {employer: Mitsubishi Electric R&D Centre Europe (MERCE), ats: manual, how: 'mitsubishielectric-rce.eu/jobs/ (dated list); formal methods in the Rennes Information and Network Systems team'}
@@ -341,7 +358,7 @@
 # Academic groups, added on 2026-11-22
 - {employer: MIT CSAIL (FLAME lab), ats: manual, how: 'flame.csail.mit.edu (homepage banner and a Google Form); Rachit Nigam, theorem proving for hardware'}
 - {employer: TUM (Chair of Fundamentals of Programming), ats: manual, how: 'cs.cit.tum.de/en/prog/open-positions/ (Florian Zuleger; program analysis and verification)'}
-- {employer: University of Missouri (DCPS Lab), ats: manual, how: 'dcpslab.com/vacancies (Khaza Hoque; model-checking PhDs each year)'}
+- {employer: University of Missouri (DCPS Lab), ats: manual, how: 'dcpslab.com is parked (2026-12-03); find Khaza Hoque''s openings on the Missouri EECS pages'}
 # Added on 2026-11-30
 - {employer: zeroRISC, ats: manual, how: 'Lever api.lever.co/v0/postings/zerorisc?mode=json (OpenTitan silicon; formal as a UVM alternative)'}
 - {employer: Nu Quantum, ats: manual, how: 'Workable widget apply.workable.com/api/v1/widget/accounts/nu-quantum (FPGA roles; formal only desirable)'}
@@ -354,3 +371,13 @@
 - {employer: 'Gapfruit, DornerWorks', ats: manual, how: 'seL4 ecosystem firms: gapfruit.com/careers, dornerworks.com/company/careers (no FV roles on 2026-11-30)'}
 - {employer: Lund University (MIAO group), ats: manual, how: 'lu.varbi.com/en/ (Jakob Nordström; certifying solvers, proof logging)'}
 - {employer: Washington State University (PL/FM group), ats: manual, how: 'Rocq Discourse announcements (category 8, not only jobs 26); Swarn Priya and Thomas Gilray'}
+# Added on 2026-12-03
+- {employer: Rambus, ats: manual, how: 'iCIMS careers-rambus.icims.com/jobs/search?ss=1&searchKeyword=formal&in_iframe=1 (postings carry ld+json datePosted)'}
+- {employer: Peraton, ats: manual, how: 'iCIMS careers-peraton.icims.com/jobs/search?ss=1&searchKeyword=formal+methods&in_iframe=1 (Peraton Labs; TS/SCI roles)'}
+- {employer: MaxLinear, ats: manual, how: 'iCIMS careersintl-maxlinear and careersus-maxlinear (DV roles; no FV open on 2026-12-03)'}
+- {employer: EnSilica, ats: manual, how: 'BambooHR ensilica.bamboohr.com/careers/list with Accept: application/json'}
+- {employer: Tangram Flex, ats: manual, how: 'BambooHR tangramflex (Galois spin-out; nothing open on 2026-12-03)'}
+- {employer: micro1, ats: manual, how: 'jobs.micro1.ai/post/{uuid} (public; job_status in the page). Lean 4 contract gigs; Weekday AI, OpenTrain AI and Crossing Hurdles repost them unnamed'}
+- {employer: Bridgewater State University (Mathematics), ats: manual, how: 'PeopleAdmin jobs.bridgew.edu/postings/search?query=Lean (NSF-funded Lean research associate)'}
+- {employer: 'Halborn, Zama, Flashbots, Alten', ats: manual, how: 'Rippling halborn-inc; Deel jobs.deel.com/zama; Notion jobs.flashbots.net; SmartRecruiters Alten (no FV open on 2026-12-03)'}
+- {employer: 'Cyberus Technology, Oxide, Cog Systems, Critical Systems Labs', ats: manual, how: 'own careers pages only (seL4 / verified-systems firms; no FV open on 2026-12-03)'}

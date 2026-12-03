@@ -342,26 +342,6 @@
   last_verified: 2026-11-02
   closed: 2026-11-05
 
-- id: FV-018
-  company: Amazon Web Services
-  role: Sr. Applied Scientist, Automated Reasoning in Identity
-  category: software
-  url: https://www.amazon.jobs/en/jobs/10522623/sr-applied-scientist-automated-reasoning-in-identity
-  location: Santa Clara, CA
-  remote: onsite
-  stack: [SAT, SMT, BDDs, theorem proving, model checking]
-  domain: [cloud, identity and access management]
-  seniority: senior
-  tags: [big-company]
-  work_authorization: US-based; sponsorship not stated
-  compensation: USD 192,200–260,000
-  notes: >-
-    Builds tools that prove the absence of security problems in customer IAM
-    configurations; PhD or equivalent research experience required.
-  posted: '2026-08-31'
-  last_verified: 2026-10-27
-  closed: 2026-11-02
-
 - id: FV-019
   company: Amazon Web Services
   role: Sr. Software Development Engineer, Automated Reasoning Group
@@ -649,24 +629,6 @@
   posted: '2026-09-30'
   last_verified: 2026-11-30
   closed: 2026-12-03
-
-- id: FV-265
-  company: Cisco
-  role: ASIC Design Verification Engineer, Technical Leader
-  category: hardware
-  url: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/ASIC-Design-Verification-Engineer--Technical-Leader_2016782
-  location: San Jose, CA, USA
-  remote: onsite
-  stack: [UVM, IEV/VC Formal]
-  domain: [networking ASICs]
-  seniority: lead
-  tags: [big-company]
-  compensation: USD 186,900–267,700
-  notes: >-
-    FV is a nice-to-have. USD 186,900–267,700.
-  posted: '2026-10-01'
-  last_verified: 2026-11-18
-  closed: 2026-11-22
 
 - id: FV-141
   company: Cryspen

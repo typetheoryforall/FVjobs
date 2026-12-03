@@ -143,7 +143,7 @@ all wrong or stale.
 | Rocq Discourse jobs | `https://discourse.rocq-prover.org/c/announcements/jobs/26.json` (subcategory 26, hidden from `/categories.json`); topics via `/t/{id}.json`. Since November 2026 some job posts land in the parent Announcements category (8) instead, so read that too (WSU's PhD, ITU's 3197). |
 | ILLC open positions | `https://www.illc.uva.nl/NewsandEvents/News/Positions/`. Logic/FM jobs with explicit deadlines. |
 | Logic List | `https://resources.illc.uva.nl/LogicList/` (`newsitem.php?id=N`, jobs prefixed "CfA:"). |
-| jobs.ac.uk | `https://www.jobs.ac.uk/search/?keywords=...&pageSize=100`. **Rebuilt on 2026-11-30**: the search URL redirects home and the search box returned an unfiltered list; find the new search form next run. Queries: `Isabelle`, `formal+verification`, `formalisation`, `Lean+4`, `verification+PhD`. Ads appear the same day. |
+| jobs.ac.uk | `https://www.jobs.ac.uk/search/?keywords=...&pageSize=100`. Rebuilt on 2026-11-30 and working again on 2026-12-03, but keyword search is fuzzy (full-text OR, 25 a page). Better: list by discipline, newest first, `https://www.jobs.ac.uk/search/?activeFacet=academicDisciplineFacet&sortOrder=1&pageSize=25&startIndex={1,26,...}&academicDisciplineFacet%5B0%5D=computer-sciences` (and `mathematics-and-statistics`), then grep the new ads. Queries: `Isabelle`, `formal+verification`, `formalisation`, `Lean+4`, `verification+PhD`. Ads appear the same day. |
 | Inria | `https://jobs.inria.fr/public/classic/en/offres` lists every offer on one page; the keyword parameter is ignored, so filter titles locally. |
 | EPFL, TU Delft (SuccessFactors) | `https://careers.epfl.ch/search/?q=...&searchResultView=LIST` (same for `careers.tudelft.nl`). Queries: verification, proof, Lean, Rocq, theorem. |
 | AcademicTransfer (NL) | `https://www.academictransfer.com/en/jobs/?q=proof%20assistant` |
@@ -162,7 +162,9 @@ all wrong or stale.
 | EAPLS vacancies | `https://eapls.org/jobs/vacancies/` | Low volume. |
 | Academic Jobs Online | Full RSS `https://academicjobsonline.org/ajo?joblist-0-0-0-----rss--` (about 300 items; grep locally) | RDF: parse `<item[^>]*>`; descriptions are short, so grep titles. Its keyword-search URL returns 410. |
 | ETH Zurich | `jobs.ethz.ch/?lang=en` (all posts on one page; the term parameter is ignored) | Grep titles. |
-| KU Leuven | `kuleuven.be/personeel/jobsite/jobs/staff?lang=en&page=N` and `/phd?lang=en`, in the browser | curl gets an empty shell; its search API is POST-only. |
+| KU Leuven | `kuleuven.be/personeel/jobsite/jobs/staff?lang=en&page=N` and `/phd?lang=en`, in the browser (`page` is zero-based) | curl gets an empty shell; its search API is POST-only. |
+| CEA (INSTN) | `https://instn.cea.fr/wp-json/wp/v2/these?per_page=100&page=N` and `/post-doctorat` | WordPress REST API: the whole PhD and postdoc catalogue with `content` and lab codes, no browser. Many postdoc topics are evergreen (re-dated in bulk). |
+| Cambridge | `https://www.cam.ac.uk/jobs/search?search_api_views_fulltext=...` | Rebuilt (Drupal); one page lists everything. |
 | SuccessFactors RSS | `https://careers.nus.edu.sg/services/rss/job/?locale=en_GB&keywords=(formal)` | Works for NUS, EPFL, TU Delft, Fraunhofer and CSIRO (`/services/rss/job/?locale=en_US&keywords=(…)`). MIT Lincoln Laboratory uses `careers.ll.mit.edu/search/?q=formal+methods&searchResultView=LIST`. |
 
 ### Discovery sources
@@ -310,6 +312,13 @@ Skip these, or handle them differently, next time.
   - No FV today: Semgrep, Nous Research, Q-CTRL, Paxos, BitGo, Fireblocks, Anchorage, Chainguard, Neo4j, PlanetScale, MotherDuck, Restate, Commonware, Lightspark, Socket, Oxa, fly.io, Apollo Research, FAR AI, UK AISI, TensorWave, AfterQuery, JUXT, Gapfruit, DornerWorks, General Matter; no careers page: Quint, Pragma Research, AxiomCode, Symbolic Software, Aretta AI, Astrio Labs, Alpha Squared Labs, Pud.dev, Sequel, caliperforge, Giolit Labs, Midas (POPL 2027 sponsor). Two Six's new formal methods role was already 404. Rivos's Lever board is gone.
   - Rosters: POPL 2027 sponsors add only Midas, CPP 2027 adds pereq (Cryspen's new name), ARIA's TA2 cybersecurity blue teams add PentenAmio.
   - The Ceva Belgrade lead (Comeet 67.476) has no formal content; dropped.
+- **On 2026-12-03:**
+  - **Workday 429 on every tenant the sweep queried**, then again hours later; the board re-check left 40 Workday roles as CHECK. Tenants the sweep hadn't touched (Blue Origin, Silicon Labs, Semtech) answered at 7–12 s spacing, and NVIDIA served Cloudflare challenges to curl. Posting pages load in a browser, which settled the rest. `check.py watchlist` should space Workday calls (≥8 s) and stop on the first 429 rather than try every tenant. On Workday's loosely matching search pages, a rare term finds FV roles far better than "formal verification": "theorem" isolates RTX BBN's roles, and "méthodes formelles" was the only query that found Thales' formal methods engineer and internship.
+  - Blocked: careers.rtx.com, adzuna, jobleads and phdfinder (403), Kestrel (timeout), Mercor's explore page (403), micro1's req/company links (login; jobs.micro1.ai is public), 80,000 Hours (browser site approval). LinkedIn answered 429 on most pages even at 9–15 s.
+  - No FV today: about 50 newly probed employers, among them Reliable Robotics, Merlin Labs, Hedera, Ava Labs, Periodic Labs, Gensyn, VSORA, Rigetti, Factory, Replit, Sourcegraph, Liquid AI, Physical Intelligence, Snorkel, Nomic Foundation, Five Rings, Squarepoint, Aleph Alpha, Isomorphic Labs, Glean; no careers page or ATS: Prove & Run, Diffblue, XMOS, Rapita, Foretellix, Immunant, Irreducible, Parity, OtterSec, Dedaub, TigerBeetle, Well-Typed, Kernkonzept, Secure-IC, Caspia and others in the 2026-12-03 run file.
+  - Rosters: seL4 Summit 2026 adds Colias Group, SafeShark, Trusted Science & Technology, Neutrality, Critical Systems Labs and RTI (no FV postings); NFM 2026 lists no affiliations; Lean Together 2026 is JS-only.
+  - Method notes: Arm's `Keywords=formal` search misses roles, so search `verification` and grep the pages; Microsoft PCSX pages past `count` are wasted calls; Google retitles roles under the same ID (FV-479); amazon.jobs returns nothing for "TLA+"; AMD's single-job Jibe endpoint is 404 (use the search, which returns full text).
+  - Weekday AI's Lean 4 contracts are micro1's postings (same titles, rate and text); OpenTrain AI and Crossing Hurdles syndicate them too. Lockheed's "AI Vantage" lead does not exist.
 - **Google DeepMind's Greenhouse board is gone (404).** DeepMind roles are now
   only on Google Careers.
 - **The HN "Who is hiring" thread** appears around 15:00–16:00 UTC on the
@@ -444,11 +453,11 @@ universities.
   hardware PhD (aggregator only), Tenstorrent's and Qubika's LinkedIn-only FV roles,
   L&T Semiconductor, Spectrum IT's Oxfordshire pair, Weekday AI's formal mathematics
   contract (recruiter for an unnamed AI lab), HCLTech's Bengaluru SoC DV role, and
-  Aarhus GSNS's PhD call, which opens 2026-12-01. CEA-List posts its 2027 PhD
-  topics from December. Added on 2026-11-30: the HN December thread (2026-12-01),
-  Oxford's hardware-enabled AI governance postdoc (LinkedIn 4494398058, closes
-  2026-12-18), Weekday AI's Lean contracts and Strativ's theorem-proving FV role
-  (recruiters; find the client).
+  and Aarhus GSNS's February 2027 call (open; its project list completes about two
+  weeks before the 2027-02-01 deadline). CEA-List's 2027 PhD topics had no formal
+  methods yet on 2026-12-03. Still open: Strativ's theorem-proving FV role (likely
+  ChipAgents; not on its board), Siemens Graz's formal methods safety role
+  (aggregator only), and Weekday AI's JasperGold and CBMC roles in India.
 - **Kry10 (FV-183):** its careers page lists only a Project Manager, though the
   PDF still loads; the maintainer decides.
 
@@ -465,3 +474,4 @@ universities.
 | 2026-11-22 | 70 (34 + 25 your call + 11 skip; over-the-cap roles counted) | 34: 27 core FV, 7 FV as a nice-to-have (+25 your call) | 34 (all recommended, in one PR with the re-check; FV-555 to FV-583, and FV-104, FV-172, FV-213, FV-225 and FV-266 restored) | [2026-11-22](search-runs/2026-11-22.md) |
 | 2026-11-28 | 250 read of 579 untriaged sweep matches (watchlist triage only) | 15: 9 core FV, 6 FV as a nice-to-have (+5 your call) | 15 (FV-584 to FV-597, and FV-226 restored) | [2026-11-28](search-runs/2026-11-28.md) |
 | 2026-11-30 | 43 (19 + 11 your call + 13 skip rows; over-the-cap roles counted) | 19: 12 core FV, 7 FV as a nice-to-have (+11 your call) | 30 (all recommended and your call; FV-598 to FV-624, and FV-060, FV-477 and FV-490 restored) | [2026-11-30](search-runs/2026-11-30.md) |
+| 2026-12-03 | 58 (32 + 26 your call; skips and over-the-cap roles counted) | 32: 25 core FV, 7 FV as a nice-to-have (+26 your call) | 32 (all recommended, in one PR with the re-check; FV-625 to FV-654, and FV-018 and FV-265 restored) | [2026-12-03](search-runs/2026-12-03.md) |

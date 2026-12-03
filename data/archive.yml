@@ -150,6 +150,24 @@
   last_verified: 2026-11-13
   closed: 2026-11-18
 
+- id: FV-393
+  company: Altera
+  role: Design Verification Engineer
+  category: hardware
+  url: https://altera.wd1.myworkdayjobs.com/Altera/job/Regus-Madhapur/Design-Verification-Engineer_R02799
+  location: Hyderabad, India
+  remote: onsite
+  stack: [SVA, formal verification, UVM]
+  domain: [FPGA verification]
+  seniority: engineer
+  tags: [big-company]
+  notes: >-
+    FPGA design verification; uses SVA and formal methods to verify complex
+    properties.
+  posted: '2026-07-29'
+  last_verified: 2026-11-30
+  closed: 2026-12-03
+
 - id: FV-218
   company: Altera
   role: Senior Lead Engineer - Design Verification
@@ -167,6 +185,25 @@
   posted: '2026-11-05'
   last_verified: 2026-11-09
   closed: 2026-11-13
+
+- id: FV-220
+  company: Amazon (Amazon Robotics)
+  role: Applied Scientist, Navigation
+  category: software
+  url: https://www.amazon.jobs/en/jobs/10413647/applied-scientist-navigation
+  location: San Francisco, CA, USA
+  remote: onsite
+  stack: [ROS/ROS2, learned controllers, formal verification]
+  domain: [robotics navigation]
+  seniority: research-scientist
+  tags: [big-company]
+  compensation: USD 171,600–222,200
+  notes: >-
+    FV is a nice-to-have: formal verification of learned controllers is a
+    preferred qualification.
+  posted: '2026-05-07'
+  last_verified: 2026-11-30
+  closed: 2026-12-03
 
 - id: FV-222
   company: Amazon (Amazon Robotics)
@@ -304,26 +341,6 @@
   posted: '2026-08-31'
   last_verified: 2026-11-02
   closed: 2026-11-05
-
-- id: FV-018
-  company: Amazon Web Services
-  role: Sr. Applied Scientist, Automated Reasoning in Identity
-  category: software
-  url: https://www.amazon.jobs/en/jobs/10522623/sr-applied-scientist-automated-reasoning-in-identity
-  location: Santa Clara, CA
-  remote: onsite
-  stack: [SAT, SMT, BDDs, theorem proving, model checking]
-  domain: [cloud, identity and access management]
-  seniority: senior
-  tags: [big-company]
-  work_authorization: US-based; sponsorship not stated
-  compensation: USD 192,200–260,000
-  notes: >-
-    Builds tools that prove the absence of security problems in customer IAM
-    configurations; PhD or equivalent research experience required.
-  posted: '2026-08-31'
-  last_verified: 2026-10-27
-  closed: 2026-11-02
 
 - id: FV-019
   company: Amazon Web Services
@@ -490,6 +507,23 @@
   last_verified: 2026-11-13
   closed: 2026-11-18
 
+- id: FV-556
+  company: Ayar Labs
+  role: Principal Engineer, Digital Verification and Emulation
+  category: hardware
+  url: https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7883a89e235a19019e4273b4d60ce6
+  location: San Jose, CA
+  remote: onsite
+  stack: [SystemVerilog, UVM, emulation, assertions, formal]
+  domain: [co-packaged silicon photonics]
+  seniority: principal
+  compensation: USD 190,000–250,000
+  notes: >-
+    Emulation-focused verification lead; uses assertions and formal techniques
+    selectively for control logic, interfaces and reset behaviour.
+  last_verified: 2026-11-30
+  closed: 2026-12-03
+
 - id: FV-247
   company: Blockstream
   role: Rust-Simplicity Maintainer
@@ -525,6 +559,40 @@
   last_verified: 2026-11-22
   closed: 2026-11-28
 
+- id: FV-038
+  company: Cadence Design Systems
+  role: 'Software Engineer I: Jasper R&D'
+  category: hardware
+  url: https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BELO-HORIZONTE/Software-Engineer-I--Jasper-R-D_R55752
+  location: Belo Horizonte, Brazil
+  remote: onsite
+  stack: [Jasper, C++]
+  domain: [EDA tools]
+  seniority: engineer
+  tags: [big-company]
+  notes: >-
+    Develops the Jasper formal tool itself, working on formal engines, HDL
+    synthesis and graph modelling.
+  posted: '2026-08-24'
+  last_verified: 2026-11-30
+  closed: 2026-12-03
+
+- id: FV-257
+  company: CEA-List
+  role: Large Language Model (LLM) for source code analysis in security evaluation H/F
+  category: academic
+  url: https://www.emploi.cea.fr/job/job-large-language-model-llm-for-source-code-analysis-in-security-evaluation-h-f_41399.aspx
+  location: Grenoble, France
+  remote: onsite
+  stack: [Frama-C, static analysis, LLMs]
+  domain: [security evaluation (Common Criteria)]
+  seniority: intern
+  notes: >-
+    5–6 month final-year engineering internship in security evaluation (Common
+    Criteria) at Grenoble.
+  last_verified: 2026-11-30
+  closed: 2026-12-03
+
 - id: FV-262
   company: Chalmers University of Technology
   role: Doctoral student in Web and Emerging Applications Security
@@ -543,23 +611,24 @@
   last_verified: 2026-11-22
   closed: 2026-11-30
 
-- id: FV-265
-  company: Cisco
-  role: ASIC Design Verification Engineer, Technical Leader
+- id: FV-463
+  company: Ciena
+  role: Senior ASIC Verification Engineer, onsite Kanata
   category: hardware
-  url: https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/ASIC-Design-Verification-Engineer--Technical-Leader_2016782
-  location: San Jose, CA, USA
+  url: https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Senior-ASIC-Verification-Engineer--onsite-Kanata_R031789
+  location: Ottawa (Kanata), Canada
   remote: onsite
-  stack: [UVM, IEV/VC Formal]
-  domain: [networking ASICs]
-  seniority: lead
+  stack: [formal verification, SystemVerilog, UVM]
+  domain: [optical networking hardware]
+  seniority: senior
   tags: [big-company]
-  compensation: USD 186,900–267,700
+  compensation: CAD 109,000–174,000
   notes: >-
-    FV is a nice-to-have. USD 186,900–267,700.
-  posted: '2026-10-01'
-  last_verified: 2026-11-18
-  closed: 2026-11-22
+    Coverage-driven and formal verification; familiarity with formal methods is
+    a must-have.
+  posted: '2026-09-30'
+  last_verified: 2026-11-30
+  closed: 2026-12-03
 
 - id: FV-141
   company: Cryspen
@@ -574,6 +643,23 @@
   notes: No individual postings listed; speculative applications via info@cryspen.com.
   last_verified: 2026-10-26
   closed: 2026-10-27
+
+- id: FV-272
+  company: DensityAI
+  role: Design Verification Engineer
+  category: hardware
+  url: https://job-boards.greenhouse.io/densityai/jobs/4252057009
+  location: Mountain View, CA, USA
+  remote: onsite
+  stack: [UVM, RISC-V, emulation, formal verification]
+  domain: [AI hardware]
+  seniority: engineer
+  compensation: USD 200,000–300,000
+  notes: >-
+    FV is a nice-to-have (optional). AI-hardware DV.
+  posted: '2026-05-19'
+  last_verified: 2026-11-30
+  closed: 2026-12-03
 
 - id: FV-515
   company: Efficient Computer
@@ -629,6 +715,25 @@
   last_verified: 2026-11-18
   closed: 2026-11-22
 
+- id: FV-606
+  company: Ericsson
+  role: Engineer - ASIC Verification
+  category: hardware
+  url: https://jobs.ericsson.com/careers/job/563121777689669
+  location: Bangalore, India
+  remote: onsite
+  stack: [SystemVerilog, UVM, SVA]
+  domain: [5G/6G radio silicon]
+  seniority: engineer
+  tags: [big-company]
+  notes: >-
+    FV is a nice-to-have: experience in formal verification is preferred.
+    Block and subsystem UVM verification at Ericsson's Bangalore silicon R&D
+    centre. Req 795362.
+  posted: '2026-11-30'
+  last_verified: 2026-11-30
+  closed: 2026-12-03
+
 - id: FV-474
   company: Ericsson
   role: Experienced Engineer- ASIC Verification
@@ -644,6 +749,24 @@
   posted: '2026-10-27'
   last_verified: 2026-11-18
   closed: 2026-11-22
+
+- id: FV-560
+  company: Ericsson
+  role: Senior Engineer -Performance Verification
+  category: hardware
+  url: https://jobs.ericsson.com/careers/job/563121777063764
+  location: Bengaluru, India
+  remote: hybrid
+  stack: [formal connectivity verification, gate-level simulation, emulation]
+  domain: [telecom ASICs]
+  seniority: senior
+  tags: [big-company]
+  notes: >-
+    Mainly performance verification; the duties include formal connectivity
+    verification and formal tools for power verification.
+  posted: '2026-11-03'
+  last_verified: 2026-11-30
+  closed: 2026-12-03
 
 - id: FV-279
   company: FuriosaAI
@@ -909,6 +1032,25 @@
   last_verified: 2026-11-22
   closed: 2026-11-30
 
+- id: FV-296
+  company: Intel
+  role: Senior Verification Engineer
+  category: hardware
+  url: https://intel.wd1.myworkdayjobs.com/External/job/Ireland-Leixlip/Senior-Verification-Engineer_JR0287844
+  location: Leixlip, Ireland
+  remote: hybrid
+  stack: [SystemVerilog, UVM, formal property verification, SVA]
+  domain: [NIC/IPU/AI IP verification]
+  seniority: senior
+  tags: [big-company]
+  compensation: EUR 75,200–117,500
+  notes: >-
+    NIC/IPU/AI IP verification in Leixlip, a new location for the board; EUR
+    75,200–117,500.
+  posted: '2026-10-08'
+  last_verified: 2026-11-30
+  closed: 2026-12-03
+
 - id: FV-300
   company: Johns Hopkins Applied Physics Laboratory
   role: 2027 Graduate -Cybersecurity Software Engineer - Cyber Concepts
@@ -946,6 +1088,23 @@
     Hartenstein). Deadline 2026-11-19. German-language posting.
   last_verified: 2026-11-18
   closed: 2026-11-22
+
+- id: FV-482
+  company: KTH Royal Institute of Technology
+  role: Postdoctoral researcher in software technology
+  category: academic
+  url: https://kth.varbi.com/en/what:job/jobID:989170/
+  location: Stockholm, Sweden
+  remote: onsite
+  stack: [formal verification]
+  domain: [software engineering, system security]
+  seniority: postdoc
+  notes: >-
+    Requires a strong background in formal verification or system security; up
+    to 2 years. Deadline 2026-12-02.
+  posted: '2026-11-11'
+  last_verified: 2026-11-30
+  closed: 2026-12-03
 
 - id: FV-533
   company: Lattice Semiconductor
@@ -1150,6 +1309,25 @@
   last_verified: 2026-11-02
   closed: 2026-11-05
 
+- id: FV-084
+  company: Microsoft
+  role: Principal Software Engineer (AI-driven code transformation with formal verification)
+  category: software
+  url: https://apply.careers.microsoft.com/careers/job/1970393557045292
+  location: Bangalore, India
+  remote: onsite
+  stack: [Verus, F*, Lean, TLA+, Dafny, CodeQL]
+  domain: [developer tools, code migration]
+  seniority: principal
+  tags: [big-company]
+  notes: >-
+    Req 200063311 (posting title is just "Principal Software Engineer"). Agentic
+    code migration backed by Verus proofs and spec inference. A Senior Software
+    Engineer twin is req 200063310 (job/1970393557045291).
+  posted: '2026-10-23'
+  last_verified: 2026-11-30
+  closed: 2026-12-03
+
 - id: FV-486
   company: Microsoft
   role: Senior Hardware Engineer
@@ -1297,6 +1475,24 @@
   posted: '2025-10-29'
   last_verified: 2026-11-18
   closed: 2026-11-22
+
+- id: FV-349
+  company: Oracle
+  role: Director, Applied Science (Responsible AI/Multimodal)
+  category: software
+  url: https://careers.oracle.com/en/sites/jobsearch/job/342058
+  location: United States
+  remote: onsite
+  stack: [Responsible AI, formal verification]
+  domain: [AI safety]
+  seniority: lead
+  tags: [big-company]
+  compensation: USD 169,800–355,400
+  notes: >-
+    FV is a nice-to-have. A management role in Responsible AI research.
+  posted: '2026-11-05'
+  last_verified: 2026-11-30
+  closed: 2026-12-03
 
 - id: FV-438
   company: Oracle (OCI)
@@ -1645,6 +1841,43 @@
   last_verified: 2026-11-02
   closed: 2026-11-05
 
+- id: FV-579
+  company: Texas Instruments
+  role: Design Verification Engineer
+  category: hardware
+  url: https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25010087/
+  location: Bengaluru, India
+  remote: onsite
+  stack: [SystemVerilog, UVM, formal apps]
+  domain: [digital ICs]
+  seniority: engineer
+  tags: [big-company]
+  work_authorization: Subject to US export-control review
+  notes: >-
+    Uses formal apps (connectivity, coverage, unreachability, FPV) in the
+    duties; formal verification experience is a plus.
+  posted: '2026-04-09'
+  last_verified: 2026-11-30
+  closed: 2026-12-03
+
+- id: FV-126
+  company: Thales
+  role: STAGE – Ingénieur Automatisation agentique d'analyse statique de code C – F/H
+  category: software
+  url: https://thales.wd3.myworkdayjobs.com/Careers/job/Toulouse/STAGE---Ingnieur-Automatisation-agentique-d-analyse-statique-de-code-C---F-H_R0344297-1
+  location: Toulouse, France
+  remote: onsite
+  stack: [Frama-C, C]
+  domain: [embedded security, static analysis]
+  seniority: intern
+  tags: [big-company]
+  notes: >-
+    Six-month engineering internship building an MCP server that exposes Frama-C
+    to an AI agent.
+  posted: '2026-10-21'
+  last_verified: 2026-11-30
+  closed: 2026-12-03
+
 - id: FV-131
   company: TU Delft
   role: 'PhD Position: Systematic Derivation of Formal Languages and Their Correctness'
@@ -1680,6 +1913,43 @@
   posted: '2026-11-05'
   last_verified: 2026-11-22
   closed: 2026-11-30
+
+- id: FV-549
+  company: Télécom Paris (IMT)
+  role: Research and Development Engineer in Artificial Intelligence - 12 months contract
+  category: academic
+  url: https://institutminestelecom.recruitee.com/o/research-and-development-engineer-in-artificial-intelligence-12-months-contract
+  location: Palaiseau, France
+  remote: hybrid
+  stack: [model checking, LLMs, learning-guided search]
+  domain: [AI for formal verification]
+  seniority: research-engineer
+  compensation: EUR 33,614–43,000 gross per year
+  notes: >-
+    AI for formal verification: learning-guided state-space exploration in the
+    VITAMIN-C model checker and LLM help with writing formal models. FV
+    knowledge is appreciated. Apply by 2026-12-03.
+  posted: '2026-11-09'
+  last_verified: 2026-11-30
+  closed: 2026-12-03
+
+- id: FV-548
+  company: Télécom Paris (IMT)
+  role: Research and Development Engineer in Formal Methods - 12 months contract
+  category: academic
+  url: https://institutminestelecom.recruitee.com/o/research-and-development-engineer-in-formal-methods-12-months-contract
+  location: Palaiseau, France
+  remote: hybrid
+  stack: [model checking, strategic logics, temporal logics, SAT/SMT]
+  domain: [multi-agent systems, cybersecurity]
+  seniority: research-engineer
+  compensation: EUR 33,614–43,000 gross per year
+  notes: >-
+    Develops strategic model-checking algorithms for the VITAMIN-C project on the
+    VITAMIN platform. 12-month contract; apply by 2026-12-03.
+  posted: '2026-11-09'
+  last_verified: 2026-11-30
+  closed: 2026-12-03
 
 - id: FV-583
   company: Ubitium
@@ -1768,6 +2038,26 @@
   last_verified: 2026-11-02
   closed: 2026-11-05
 
+- id: FV-135
+  company: University of Strathclyde (Mathematically Structured Programming group)
+  role: PhD scholarships 2027 (John Anderson Research Studentship Scheme)
+  category: academic
+  url: https://msp.cis.strath.ac.uk/phd2027-JARSS.html
+  location: Glasgow, UK
+  remote: onsite
+  stack: [dependent types, proof automation, model checking]
+  domain: [type theory, programming languages]
+  seniority: phd
+  work_authorization: >-
+    Funding is "predominately aimed for those classed as UK Home Students";
+    international students will likely need other funding for tuition.
+  notes: >-
+    Competitive scheme with several fully funded places. Contact a potential
+    supervisor before 2026-12-01; candidacy decision 2026-12-11.
+  posted: '2026-10-26'
+  last_verified: 2026-11-30
+  closed: 2026-12-03
+
 - id: FV-136
   company: Uppsala University
   role: PhD student focusing on Scalable Quantum Program Verification
@@ -1804,6 +2094,22 @@
   posted: '2026-09-29'
   last_verified: 2026-11-13
   closed: 2026-11-18
+
+- id: FV-380
+  company: Upscale AI
+  role: Principal Engineer – Design Verification
+  category: hardware
+  url: https://jobs.lever.co/upscale-ai/0f643396-fc5d-4c10-b21f-406b36bc80e8
+  location: Bengaluru / Ahmedabad, India
+  remote: onsite
+  stack: [UVM, FPV]
+  domain: [AI networking SoCs]
+  seniority: principal
+  notes: >-
+    FV is a nice-to-have; a twin posting dated 2026-07-14 has the same text.
+  posted: '2026-10-14'
+  last_verified: 2026-11-30
+  closed: 2026-12-03
 
 - id: FV-139
   company: Waymo

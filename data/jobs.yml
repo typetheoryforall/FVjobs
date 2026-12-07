@@ -44,6 +44,22 @@
     topics. Deadline 2026-12-14.
   last_verified: 2026-12-07
 
+- id: FV-655
+  company: abaka.AI
+  role: Researcher, AI for Science
+  category: software
+  url: https://jobs.ashbyhq.com/abaka.ai/b98c5e70-8dc8-4879-8400-08f629b107c5
+  location: Mountain View, CA
+  remote: onsite
+  stack: [LLMs, formal verification, symbolic tools]
+  domain: [AI for science, evaluation]
+  seniority: research-scientist
+  notes: >-
+    FV is a nice-to-have: experience with formal verification, symbolic tools or
+    computational checkers for scientific answers is preferred.
+  posted: '2026-12-05'
+  last_verified: 2026-12-07
+
 - id: FV-152
   company: Accenture
   role: Formal Verification Engineer
@@ -1113,6 +1129,23 @@
   posted: '2026-11-30'
   last_verified: 2026-12-07
 
+- id: FV-656
+  company: Architect Labs
+  role: Member of Technical Staff - Microarchitectural Validation
+  category: hardware
+  url: https://jobs.ashbyhq.com/architect/a4fff40f-3b58-4642-8e51-7bdc6edb69f9
+  location: Bangalore, India / Palo Alto, CA
+  remote: onsite
+  stack: [UVM, formal verification, emulation]
+  domain: [microarchitecture validation, high-speed I/O]
+  seniority: engineer
+  notes: >-
+    FV is a nice-to-have: experience with UVM environments, formal verification
+    and emulation. Folds the Palo Alto requisition:
+    https://jobs.ashbyhq.com/architect/4fb588e9-bc0c-4931-bce2-3609e1d16a96
+  posted: '2026-07-22'
+  last_verified: 2026-12-07
+
 - id: FV-024
   company: Arizona State University
   role: Professor (all ranks) in Verification, Validation, and Certification of AI-Enabled Complex Dynamical and Cyber-Physical Systems
@@ -1202,6 +1235,26 @@
     Graduate role whose duties include formal bring-up of non-trivial IP blocks
     alongside SystemVerilog/UVM verification.
   posted: '2026-09-30'
+  last_verified: 2026-12-07
+
+- id: FV-657
+  company: Arm
+  role: Graduate GPU Hardware Verification Engineer
+  category: hardware
+  url: https://careers.arm.com/job/lund/graduate-gpu-hardware-verification-engineer/33099/104249342384
+  location: Lund, Sweden
+  remote: hybrid
+  stack: [SystemVerilog, formal testbenches, coverage]
+  domain: [GPU hardware]
+  seniority: engineer
+  tags: [big-company]
+  work_authorization: Visa sponsorship offered
+  compensation: SEK 545,000 (Bachelor's) / 555,000 (Master's) starting
+  notes: >-
+    Graduate role. The first duty is implementing simulation and/or formal
+    testbenches for GPU hardware; formal verification is among the stand-out
+    skills.
+  posted: '2026-12-06'
   last_verified: 2026-12-07
 
 - id: FV-028
@@ -2783,6 +2836,23 @@
   posted: '2026-10-06'
   last_verified: 2026-12-07
 
+- id: FV-658
+  company: Code Metal
+  role: Research Intern (Formal Methods)
+  category: software
+  url: https://jobs.ashbyhq.com/code-metal/11142e81-d4ef-47cd-a1e7-70e650c68fad
+  location: Boston, MA / San Francisco, CA
+  remote: hybrid
+  stack: [Z3, CVC5, Lean, Rocq, Dafny, LLVM]
+  domain: [verified code translation, edge and defense software]
+  seniority: intern
+  compensation: USD 50–60/hour
+  notes: >-
+    Research internship on formal verification and automated theorem proving
+    for verified code translation.
+  posted: '2026-12-04'
+  last_verified: 2026-12-07
+
 - id: FV-469
   company: Cogent Security
   role: Cogent AI Fellowship
@@ -2901,6 +2971,24 @@
   notes: >-
     PhD in CWI's Computer Security group; model checking, SAT/SMT or theorem
     proving an advantage. Deadline 2026-12-31, evaluated on a rolling basis.
+  last_verified: 2026-12-07
+
+- id: FV-659
+  company: CWI (Centrum Wiskunde & Informatica)
+  role: Postdoc/researcher (m/f/x)
+  category: academic
+  url: https://www.cwi.nl/en/jobs/vacancies/1367954/
+  location: Amsterdam, Netherlands
+  remote: onsite
+  stack: [formal specification, safety proofs, proof assistants]
+  domain: [agentic AI safety, runtime enforcement]
+  seniority: postdoc
+  compensation: EUR 4,548–5,988/month
+  notes: >-
+    Computer Security group (Marten van Dijk, Chenglu Jin): formal
+    specifications of safety constraints, formal models and safety proofs for
+    agentic AI; proof-assistant experience valued. Open until filled.
+  posted: '2026-12-07'
   last_verified: 2026-12-07
 
 - id: FV-514
@@ -4805,6 +4893,23 @@
     the Mountain View posting. Other requisitions:
     https://job-boards.greenhouse.io/lightmatter/jobs/5474684008.
   posted: '2026-11-24'
+  last_verified: 2026-12-07
+
+- id: FV-660
+  company: Linköping University
+  role: PhD student in computer science with focus on Automatic Formal Verification of Cyber Physical Systems (CPS).
+  category: academic
+  url: https://web103.reachmee.com/ext/I011/853/job?site=7&lang=UK&validator=d7a66c13be778ef950c393a904293789&job_id=30277
+  location: Linköping, Sweden
+  remote: onsite
+  stack: [formal verification, abstraction, LLM-generated proofs]
+  domain: [cyber-physical systems, embedded software]
+  seniority: phd
+  compensation: SEK 36,500/month starting
+  notes: >-
+    Prove correctness of AI-generated embedded software and generate and
+    validate proofs (Ahmed Rezine, with Amir Aminifar at Lund; ELLIIT). Ref
+    IDA-2026-00326. Deadline 2027-01-15.
   last_verified: 2026-12-07
 
 - id: FV-429
@@ -7049,6 +7154,55 @@
   posted: '2026-11-04'
   last_verified: 2026-12-07
 
+- id: FV-661
+  company: Realtek
+  role: 正規驗證工程師(台南) (Formal Verification Engineer, Tainan)
+  category: hardware
+  url: https://recruit.realtek.com/Job/JobDetail?jobid=2058
+  location: Tainan, Taiwan
+  remote: onsite
+  stack: [SVA, JasperGold, VC Formal, UVM]
+  domain: [SoC]
+  seniority: engineer
+  tags: [big-company]
+  notes: >-
+    Dedicated formal verification role: formal test plans, environments,
+    regressions, coverage and workflow. Master's required; entry level.
+  last_verified: 2026-12-07
+
+- id: FV-662
+  company: Realtek
+  role: 數位IC驗證工程師R1 (Digital IC Verification Engineer, CPU project)
+  category: hardware
+  url: https://recruit.realtek.com/Job/JobDetail?jobid=929
+  location: Hsinchu, Taiwan
+  remote: onsite
+  stack: [SVA, UVM, formal property checking]
+  domain: [CPU verification]
+  seniority: engineer
+  tags: [big-company]
+  notes: >-
+    One duty is applying formal property checking and formal verification
+    methodologies. Folds the senior twin (3+ years):
+    https://recruit.realtek.com/Job/JobDetail?jobid=1885
+  last_verified: 2026-12-07
+
+- id: FV-663
+  company: Realtek
+  role: CPU數位IC驗證工程師 (CPU Digital IC Verification Engineer)
+  category: hardware
+  url: https://recruit.realtek.com/Job/JobDetail?jobid=1479
+  location: Hsinchu, Taiwan
+  remote: onsite
+  stack: [SVA, UVM, formal property checking, assembly]
+  domain: [microprocessor verification]
+  seniority: engineer
+  tags: [big-company]
+  notes: >-
+    FV is a nice-to-have: formal property checking is among the desired skills.
+    Folds the senior twin: https://recruit.realtek.com/Job/JobDetail?jobid=1887
+  last_verified: 2026-12-07
+
 - id: FV-359
   company: Reasonable AI
   role: Forward Deployed Engineer (FDE)
@@ -7601,6 +7755,38 @@
     compilers, virtual machines and ISAs. Apply by email.
   last_verified: 2026-12-07
 
+- id: FV-664
+  company: SERMA Safety and Security
+  role: Ingénieur en Méthodes Formelles (F/H) – GAQ
+  category: software
+  url: https://www.serma.com/carrieres/offres-emploi/11982000012770244
+  location: Paris, France
+  remote: onsite
+  stack: [Atelier B, Promela, Why3]
+  domain: [security evaluation, Common Criteria, smart cards]
+  seniority: engineer
+  notes: >-
+    Formal models and specifications and security proofs for Common Criteria
+    evaluations at an ITSEF lab; 3+ years of formal methods experience.
+  posted: '2026-12-04'
+  last_verified: 2026-12-07
+
+- id: FV-665
+  company: SERMA Safety and Security
+  role: Stage – Projet IA pour l'aide à la preuve formelle
+  category: ai-for-proof
+  url: https://www.serma.com/carrieres/offres-emploi/11982000012296626
+  location: Paris, France
+  remote: onsite
+  stack: [Rocq, Isabelle, Atelier B, Frama-C, LLMs]
+  domain: [AI-assisted proof, critical software]
+  seniority: intern
+  notes: >-
+    Six-month internship (or 1–3-year apprenticeship) using LLMs to generate
+    proof scripts, lemmas and invariants; Rocq or Isabelle experience asked for.
+  posted: '2026-10-30'
+  last_verified: 2026-12-07
+
 - id: FV-116
   company: SF Tensor
   role: Member of Mathematical Staff
@@ -8024,6 +8210,23 @@
   posted: '2026-11-04'
   last_verified: 2026-12-07
 
+- id: FV-666
+  company: Synopsys
+  role: Applications Engineering, Sr Engineer
+  category: hardware
+  url: https://careers.synopsys.com/job/seongnam/applications-engineering-sr-engineer/44408/101338136336
+  location: Seongnam, South Korea
+  remote: onsite
+  stack: [VC Formal, static verification]
+  domain: [EDA, customer applications engineering]
+  seniority: senior
+  tags: [big-company]
+  notes: >-
+    VC Formal applications engineer: deploys formal and static verification
+    with customers.
+  posted: '2026-11-24'
+  last_verified: 2026-12-07
+
 - id: FV-203
   company: Systerel
   role: Ingénieur méthodes formelles H/F (MOP_METH_FORM)
@@ -8214,6 +8417,39 @@
     DFT planning, silicon debug and formal verification and signoff of inserted
     DFT logic.
   posted: '2026-06-30'
+  last_verified: 2026-12-07
+
+- id: FV-667
+  company: Tesla
+  role: Sr. Formal Verification Engineer, SI Hardware
+  category: hardware
+  url: https://www.tesla.com/careers/search/job/sr-formal-verification-engineer-si-hardware-256442
+  location: Palo Alto, CA / Austin, TX
+  remote: onsite
+  stack: [model checking, LEC, SVA, theorem proving]
+  domain: [AI inference silicon]
+  seniority: senior
+  tags: [big-company]
+  compensation: USD 168,000–480,000 + cash and stock
+  notes: >-
+    Formal plans, proofs and formal sign-off for AI inference silicon;
+    interactive theorem proving is a plus. Folds the twin requisition:
+    https://www.tesla.com/careers/search/job/sr-formal-verification-engineer-si-hardware-261555
+  last_verified: 2026-12-07
+
+- id: FV-668
+  company: Tesla
+  role: Formal Verification Lead
+  category: hardware
+  url: https://hire-r1.mokahr.com/social-recruitment/tesla/100004099#/job/587d6023-0915-4395-9694-282e546d223b
+  location: Bengaluru, India
+  remote: onsite
+  stack: [model checking, LEC, theorem proving, JasperGold, VC Formal, SVA]
+  domain: [AI accelerator silicon]
+  seniority: lead
+  tags: [big-company]
+  notes: >-
+    Builds and leads Tesla's formal verification team in India; 8+ years.
   last_verified: 2026-12-07
 
 - id: FV-577
@@ -8602,6 +8838,41 @@
     proof assistants. The same EPSRC DLA competition as FV-134. Deadline
     2026-12-08.
   posted: '2026-10-27'
+  last_verified: 2026-12-07
+
+- id: FV-669
+  company: University of Miami
+  role: Professor – Mathematical and Computational Foundations of AI – Department of Mathematics
+  category: academic
+  url: https://umiami.wd1.myworkdayjobs.com/UMFaculty/job/Coral-Gables-FL/Professor---Mathematical-and-Computational-Foundations-of-AI---Department-of-Mathematics_R100103616-1
+  location: Coral Gables, FL
+  remote: onsite
+  stack: [proof assistants, automated reasoning, AI-assisted theorem proving]
+  domain: [AI for mathematics]
+  seniority: lead
+  notes: >-
+    Faculty call (full professor). Two of the three named areas are formalising
+    mathematics in proof assistants and AI-assisted theorem proving. Review
+    begins 2026-12-15; open until filled; apply via MathJobs.
+  posted: '2026-12-03'
+  last_verified: 2026-12-07
+
+- id: FV-670
+  company: University of Oxford
+  role: Research Associate in Diagrammatic Interactive Theorem Proving
+  category: academic
+  url: https://my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.jobspec?p_id=190212
+  location: Oxford, UK
+  remote: onsite
+  stack: [Rocq, Lean, dependent type theory]
+  domain: [ZX-calculus, diagrammatic reasoning]
+  seniority: postdoc
+  compensation: GBP 40,178–48,700
+  notes: >-
+    DiagITP project (Aleks Kissinger): diagrammatic reasoning in Rocq or Lean,
+    with automated tactics and a proof UI. Two-year fixed term from spring
+    2027. Deadline 2027-01-14.
+  posted: '2026-12-04'
   last_verified: 2026-12-07
 
 - id: FV-378

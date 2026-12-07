@@ -362,6 +362,46 @@
   last_verified: 2026-10-27
   closed: 2026-11-02
 
+- id: FV-234
+  company: Anduril Industries
+  role: FPGA Verification Engineer, Air Dominance and Strike
+  category: hardware
+  url: https://job-boards.greenhouse.io/andurilindustries/jobs/5214058007
+  location: Costa Mesa, CA
+  remote: onsite
+  stack: [SVUnit, DO-254, formal/CDC tools]
+  domain: [defence avionics FPGAs]
+  seniority: engineer
+  tags: [big-company]
+  work_authorization: must be eligible to obtain and maintain a U.S. Secret security clearance
+  compensation: USD 146,000–194,000 (Senior USD 166,000–220,000)
+  notes: >-
+    FV is a nice-to-have. Defence avionics FPGAs (DO-254); US Secret clearance
+    eligibility required. Folds the senior requisition. Other requisitions:
+    https://job-boards.greenhouse.io/andurilindustries/jobs/5228707007.
+  posted: '2026-08-19'
+  last_verified: 2026-12-03
+  closed: 2026-12-07
+
+- id: FV-396
+  company: Anduril Industries
+  role: Senior FPGA Verification Engineer, Air Dominance and Strike
+  category: hardware
+  url: https://boards.greenhouse.io/andurilindustries/jobs/5228707007
+  location: Costa Mesa, CA
+  remote: onsite
+  stack: [SVA, UVM, formal or CDC tools, DO-254]
+  domain: [defence avionics FPGAs]
+  seniority: senior
+  tags: [big-company]
+  work_authorization: Must be eligible to obtain and hold a US Secret clearance
+  compensation: USD 166,000–220,000
+  notes: >-
+    FV is a nice-to-have: formal verification or CDC tools are preferred.
+  posted: '2026-09-02'
+  last_verified: 2026-12-03
+  closed: 2026-12-07
+
 - id: FV-237
   company: Anthropic
   role: Platform Hardware Security
@@ -540,6 +580,23 @@
   last_verified: 2026-11-22
   closed: 2026-11-30
 
+- id: FV-632
+  company: Broadcom
+  role: ASIC VERIFICATION ENGINEER
+  category: hardware
+  url: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Electronic-City---S1/ASIC-VERIFICATION-ENGINEER_R027960
+  location: Bangalore, India
+  remote: onsite
+  stack: [SystemVerilog, VCS, Verdi, Jasper]
+  domain: [ASIC]
+  seniority: engineer
+  tags: [big-company]
+  notes: >-
+    Asks for exposure to formal tools such as Jasper alongside simulation.
+  posted: '2026-12-02'
+  last_verified: 2026-12-03
+  closed: 2026-12-07
+
 - id: FV-401
   company: Broadcom
   role: Design Verification Engineer
@@ -593,6 +650,38 @@
   last_verified: 2026-11-30
   closed: 2026-12-03
 
+- id: FV-258
+  company: CEA-List
+  role: Stage en cryptologie et méthodes formelles-Saclay-H/F
+  category: academic
+  url: https://www.emploi.cea.fr/job/job-stage-en-cryptologie-et-methodes-formelles-saclay-h-f_42141.aspx
+  location: Saclay, France
+  remote: onsite
+  stack: [formal tool (to be chosen)]
+  domain: [homomorphic encryption security]
+  seniority: intern
+  notes: >-
+    Six-month M2 internship combining cryptology and formal methods, starting
+    February 2027.
+  last_verified: 2026-12-03
+  closed: 2026-12-07
+
+- id: FV-259
+  company: CEA-List
+  role: Stage IA de confiance - Abstraction bilinéaires pour les RNN et Transformers -Saclay-H/F
+  category: academic
+  url: https://www.emploi.cea.fr/job/job-stage-ia-de-confiance-abstraction-bilineaires-pour-les-rnn-et-transformers-saclay-h-f_41450.aspx
+  location: Saclay, France
+  remote: onsite
+  stack: [Python, PyRAT]
+  domain: [neural-network verification]
+  seniority: intern
+  notes: >-
+    4–6 month internship on neural-network verification in PyRAT, starting
+    February 2027.
+  last_verified: 2026-12-03
+  closed: 2026-12-07
+
 - id: FV-262
   company: Chalmers University of Technology
   role: Doctoral student in Web and Emerging Applications Security
@@ -610,6 +699,23 @@
     Sabelfeld). Deadline 2026-11-27.
   last_verified: 2026-11-22
   closed: 2026-11-30
+
+- id: FV-466
+  company: Ciena
+  role: DSP ASIC Verification Engineer - Optical Transmission Systems
+  category: hardware
+  url: https://ciena.wd5.myworkdayjobs.com/Careers/job/Germany--Braunschweig/DSP-ASIC-Verification-Engineer---Optical-Transmission-Systems_R030543
+  location: Braunschweig, Germany
+  remote: onsite
+  stack: [formal methods, SystemVerilog, UVM]
+  domain: [optical transmission DSP]
+  seniority: engineer
+  tags: [big-company]
+  notes: >-
+    Validation strategies using simulation, formal methods and coverage.
+  posted: '2026-06-26'
+  last_verified: 2026-12-03
+  closed: 2026-12-07
 
 - id: FV-463
   company: Ciena
@@ -800,6 +906,24 @@
   last_verified: 2026-10-27
   closed: 2026-11-02
 
+- id: FV-059
+  company: Google
+  role: ASIC Formal Verification Engineer, TPU Compute
+  category: hardware
+  url: https://www.google.com/about/careers/applications/jobs/results/93401021752976070-asic-formal-verification-engineer-tpu-compute
+  location: Sunnyvale, CA
+  remote: onsite
+  stack: [SystemVerilog, SVA, Jasper, VC Formal, Questa Formal]
+  domain: [hardware, AI accelerators]
+  seniority: senior
+  tags: [big-company]
+  compensation: USD 163,000–237,000 base + 15% bonus target + equity
+  notes: >-
+    The work includes formally proving floating-point adders and multipliers.
+    Requires 8 years of experience, although Google labels the level "Mid".
+  last_verified: 2026-12-03
+  closed: 2026-12-07
+
 - id: FV-281
   company: Google
   role: Industry Principal Architect, Web3
@@ -979,6 +1103,24 @@
   posted: '2026-10-09'
   last_verified: 2026-11-18
   closed: 2026-11-22
+
+- id: FV-422
+  company: Infineon Technologies
+  role: Working Student - Digital Functional Verification (f/m/div)
+  category: hardware
+  url: https://jobs.infineon.com/careers/job/563808972249019
+  location: Dresden, Germany
+  remote: hybrid
+  stack: [UVM, formal verification, AI for verification]
+  domain: [IC verification]
+  seniority: intern
+  tags: [big-company]
+  notes: >-
+    Working-student role; researches formal verification and AI-based methods
+    for functional and formal verification.
+  posted: '2026-10-20'
+  last_verified: 2026-12-03
+  closed: 2026-12-07
 
 - id: FV-066
   company: Inria (Argo team, Paris)
@@ -1367,6 +1509,22 @@
   last_verified: 2026-11-02
   closed: 2026-11-05
 
+- id: FV-088
+  company: Mobileye
+  role: Experienced Formal Verification Engineer
+  category: hardware
+  url: https://careers.mobileye.com/jobs/formal-verification-engineer/422fa926-abc4-4da0-ba57-57ad102f2754
+  location: Haifa, Israel
+  remote: hybrid
+  stack: [JasperGold, SystemVerilog]
+  domain: [hardware, automotive, autonomous driving]
+  seniority: senior
+  tags: [big-company]
+  notes: Automated Driving Hardware group; 5+ years of formal verification experience required.
+  posted: '2024-03-25'
+  last_verified: 2026-12-03
+  closed: 2026-12-07
+
 - id: FV-333
   company: NVIDIA
   role: Deep Learning Compiler Verification Engineer
@@ -1439,6 +1597,23 @@
   posted: '2026-09-23'
   last_verified: 2026-11-22
   closed: 2026-11-28
+
+- id: FV-331
+  company: NVIDIA
+  role: Senior System Software Engineer - DRIVEOS Platform Team
+  category: software
+  url: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-System-Software-Engineer---DRIVEOS-Platform-Team_JR2014621
+  location: Bengaluru, India
+  remote: onsite
+  stack: [TLA+, Ada/SPARK]
+  domain: [automotive]
+  seniority: senior
+  tags: [big-company]
+  notes: >-
+    DRIVE OS platform team in Bengaluru.
+  posted: '2026-09-02'
+  last_verified: 2026-12-03
+  closed: 2026-12-07
 
 - id: FV-099
   company: Oath Technologies
@@ -1617,6 +1792,43 @@
   last_verified: 2026-11-18
   closed: 2026-11-22
 
+- id: FV-441
+  company: Renesas Electronics
+  role: Senior Digital Verification Engineer
+  category: hardware
+  url: https://jobs.smartrecruiters.com/RenesasElectronics/744000162463024
+  location: Athens (Kallithea), Greece
+  remote: onsite
+  stack: [UVM, SVA, formal verification]
+  domain: [mixed-signal and power ICs]
+  seniority: senior
+  tags: [big-company]
+  compensation: EUR 35,000–47,000
+  notes: >-
+    Uses constrained-random testing, SVA and formal methods to prove design
+    correctness.
+  posted: '2026-08-25'
+  last_verified: 2026-12-03
+  closed: 2026-12-07
+
+- id: FV-444
+  company: Renesas Electronics
+  role: Senior Staff Digital Verification Engineer (f/m/d)
+  category: hardware
+  url: https://jobs.smartrecruiters.com/RenesasElectronics/744000136747860
+  location: Dresden, Germany
+  remote: onsite
+  stack: [SVA, formal verification, UVM, AMS]
+  domain: [mixed-signal ICs]
+  seniority: senior
+  tags: [big-company]
+  notes: >-
+    Mainly UVM and AMS verification; at least basic formal verification and
+    SVA knowledge is required.
+  posted: '2026-07-09'
+  last_verified: 2026-12-03
+  closed: 2026-12-07
+
 - id: FV-364
   company: Riverside Research
   role: Computer Scientist – Systems Security Research
@@ -1657,6 +1869,26 @@
   last_verified: 2026-11-18
   closed: 2026-11-22
 
+- id: FV-197
+  company: Riverside Research
+  role: Research Scientist – Cryptography
+  category: software
+  url: https://careers-riversideresearch.icims.com/jobs/4383/research-scientist-%e2%80%93-cryptography/job
+  location: Lexington, MA
+  remote: onsite
+  stack: [Rust]
+  domain: [cryptography, security]
+  seniority: research-scientist
+  work_authorization: US citizenship required; must obtain and keep a US security clearance
+  compensation: USD 120,000–180,000
+  notes: >-
+    Designs cryptographic protocols and proves their security, alongside
+    Riverside's formal methods researchers. Experience formally verifying
+    cryptographic implementations is a nice-to-have.
+  posted: '2026-09-17'
+  last_verified: 2026-12-03
+  closed: 2026-12-07
+
 - id: FV-113
   company: Samsung Semiconductor (SARC/ACL)
   role: Senior Staff Engineer, GPU Design Verification (Formal Verification)
@@ -1691,6 +1923,21 @@
   posted: '2026-10-12'
   last_verified: 2026-11-02
   closed: 2026-11-05
+
+- id: FV-115
+  company: Sandia National Laboratories
+  role: Intern, R&D Graduate Year Round - Formal Verification
+  category: software
+  url: https://sandia.jobs/livermore-ca/intern-rd-graduate-year-round-formal-verification/B58BD1E76FCB47C886C291BFE0A6E633/job/
+  location: Livermore, CA
+  remote: onsite
+  stack: [Rocq, CompCert, VST, Flocq, separation logic, Isabelle/HOL]
+  domain: [compilers, firmware, hardware, numerical software]
+  seniority: intern
+  work_authorization: US citizens, permanent residents, asylees or refugees; nationals of China, Iran, North Korea or Russia barred unless also US citizens; no clearance required
+  notes: Req 699392. Enrolled full-time graduate students; up to 30 hours/week during term.
+  last_verified: 2026-12-03
+  closed: 2026-12-07
 
 - id: FV-575
   company: secunet Security Networks AG
@@ -1840,6 +2087,23 @@
   posted: '2026-10-20'
   last_verified: 2026-11-02
   closed: 2026-11-05
+
+- id: FV-373
+  company: Synopsys
+  role: VC Formal Staff Application Engineer
+  category: hardware
+  url: https://careers.synopsys.com/job/bengaluru/vc-formal-staff-application-engineer/44408/100930292928
+  location: Bengaluru, India
+  remote: onsite
+  stack: [VC Formal, FPV, SEC, connectivity, formal coverage]
+  domain: [EDA]
+  seniority: senior
+  tags: [big-company]
+  notes: >-
+    Staff level next to FV-122 (Principal AE, also Bengaluru).
+  posted: '2026-09-20'
+  last_verified: 2026-12-03
+  closed: 2026-12-07
 
 - id: FV-579
   company: Texas Instruments

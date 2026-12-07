@@ -381,3 +381,16 @@
 - {employer: Bridgewater State University (Mathematics), ats: manual, how: 'PeopleAdmin jobs.bridgew.edu/postings/search?query=Lean (NSF-funded Lean research associate)'}
 - {employer: 'Halborn, Zama, Flashbots, Alten', ats: manual, how: 'Rippling halborn-inc; Deel jobs.deel.com/zama; Notion jobs.flashbots.net; SmartRecruiters Alten (no FV open on 2026-12-03)'}
 - {employer: 'Cyberus Technology, Oxide, Cog Systems, Critical Systems Labs', ats: manual, how: 'own careers pages only (seL4 / verified-systems firms; no FV open on 2026-12-03)'}
+
+# Added on 2026-12-07
+- {employer: Atlas Ignota, ats: greenhouse, slug: atlasignotacareers}
+- {employer: Asymmetric Research, ats: ashby, slug: asymmetric.re}
+- {employer: National Laboratory of the Rockies (NLR), ats: workday, host: nrel.wd5.myworkdayjobs.com, site: NLR, queries: [formal verification, Isabelle, formal methods]}
+- {employer: Realtek, ats: manual, how: 'recruit.realtek.com, in the browser (curl gets the JS shell): /Job/GetAllJobList (JSON, capped at 200 items) and /Job/GetVacancyDetail?JobOppId={id}; grep 正規, formal, JasperGold'}
+- {employer: 'Alibaba (DAMO Academy, T-Head)', ats: manual, how: 'talent.alibaba.com posting pages in the browser; the list URL ignores its keyword; grep VC Formal, JasperGold, 形式验证'}
+- {employer: University of Oxford, ats: manual, how: 'CoreHR my.corehr.com/pls/uoxrecruit (jobspec?p_id=N, needs a browser) or its jobs.ac.uk copies (Computer Science; DiagITP project)'}
+- {employer: Linköping University, ats: manual, how: 'ReachMee web103.reachmee.com/ext/I011/853/main?site=7&lang=UK&validator=d7a66c13be778ef950c393a904293789 (one page lists every job; &job_id=N)'}
+- {employer: MathWorks, ats: manual, how: 'Polyspace Code Prover and Simulink Design Verifier teams; careers pages return 403 (Akamai) to curl and the browser on 2026-12-07'}
+- {employer: University of Miami, ats: workday, host: umiami.wd1.myworkdayjobs.com, site: UMFaculty, queries: [proof assistant, formal verification, theorem proving]}
+- {employer: Tesla, ats: manual, how: 'tesla.com/careers/search/?query=formal%20verification&site=US in the browser (curl gets 403); APAC roles on MokaHR hire-r1.mokahr.com/social-recruitment/tesla/100004099 (#/jobs?keyword=formal)'}
+- {employer: SERMA Safety and Security, ats: manual, how: 'serma.com/carrieres/offres-emploi (WordPress list backed by Zoho Recruit; only the first 100 offers are readable without the AJAX paging); grep méthodes formelles, preuve'}

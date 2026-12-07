@@ -108,6 +108,10 @@ archive, the watchlist and every earlier run file in
 | Avature (Sandisk) | `avature.sandisk.com/Careers/SearchJobs/{query}`, in the browser | curl fails the TLS handshake; `folderOffset` paging does not work. |
 | Rippling detail | `https://api.rippling.com/platform/api/ats/v1/board/{slug}/jobs/{uuid}` | Gives the pay range and created date (Positron, Bronco AI). |
 | Phenom | BAE Systems `jobs.baesystems.com/global/en/search-results?keywords=...` | Search and job pages embed their data as `phApp.ddo` JSON. Fuzzy; read each job. |
+| Realtek | `recruit.realtek.com/Job/GetAllJobList` (JSON, capped at 200 items) and `/Job/GetVacancyDetail?JobOppId={id}`, in the browser | Postings at `/Job/JobDetail?jobid={id}`; no posted date. Grep 正規 (formal), JasperGold. |
+| Alibaba | `talent.alibaba.com/off-campus/position-detail?lang=zh&positionId={id}`, in the browser | The list URL ignores its keyword; only an "updated" date. |
+| MokaHR (Tesla APAC) | `hire-r1.mokahr.com/social-recruitment/tesla/100004099#/jobs?keyword=formal`, in the browser | tesla.com's `site=IN` search redirects here. |
+| Oxford CoreHR | `my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.jobspec?p_id={id}` | Needs a browser (the page auto-submits a form); the jobs.ac.uk copy carries the same text and deadline. |
 | SenseHQ | L&T Technology Services `ltts.sensehq.com/careers/iframe/jobs?pageSize=250` | Jobs in `__NEXT_DATA__`. |
 
 Slugs are not always the company name: `mistral.ai` (with the dot),
@@ -319,6 +323,12 @@ Skip these, or handle them differently, next time.
   - Rosters: seL4 Summit 2026 adds Colias Group, SafeShark, Trusted Science & Technology, Neutrality, Critical Systems Labs and RTI (no FV postings); NFM 2026 lists no affiliations; Lean Together 2026 is JS-only.
   - Method notes: Arm's `Keywords=formal` search misses roles, so search `verification` and grep the pages; Microsoft PCSX pages past `count` are wasted calls; Google retitles roles under the same ID (FV-479); amazon.jobs returns nothing for "TLA+"; AMD's single-job Jibe endpoint is 404 (use the search, which returns full text).
   - Weekday AI's Lean 4 contracts are micro1's postings (same titles, rate and text); OpenTrain AI and Crossing Hurdles syndicate them too. Lockheed's "AI Vantage" lead does not exist.
+- **On 2026-12-07:**
+  - Workday answered 429 to the watchlist sweep and the board re-check on every tenant again, but an hour later single CXS detail calls at 10 s spacing settled all 86 Workday board roles, and NVIDIA's search worked at 9 s spacing. Microsoft's PCSX API answered 429 on its first call; its browser search page worked at 10 s spacing.
+  - tesla.com loads in the browser pane (curl still gets 403); Tesla's APAC roles are on MokaHR. Realtek's and Alibaba's boards are browser-only.
+  - Blocked: MathWorks careers (Akamai 403, browser too), careers.inl.gov (Cloudflare), cs.ox.ac.uk vacancies (no listings in the HTML; use jobs.ac.uk or CoreHR), LinkedIn (429 on about half the pages).
+  - No FV today: Asymmetric Research, National Laboratory of the Rockies (formerly NREL; its FV intern is gone), Signal, Apollo GraphQL, Workers IO, Simantic, Veria Labs, TU/e; no careers page: h5i, OKcontract, Nyx Foundation, QEDGen, Machina iO, Theoretical Electricity, Forall R&D, Free & Fair, Netie.AI, Verifiable Labs, Random Labs. Resonate HQ joined Replit. Atlas Computing is now Atlas Ignota (Greenhouse `atlasignotacareers`).
+  - Rosters: FM 2026 sponsors add Noeon Research; TACAS 2027 sponsors not yet published.
 - **Google DeepMind's Greenhouse board is gone (404).** DeepMind roles are now
   only on Google Careers.
 - **The HN "Who is hiring" thread** appears around 15:00–16:00 UTC on the
@@ -420,7 +430,7 @@ GlobalFoundries, Altera, Broadcom, AFRY and ServiceNow, and the maintainer added
 Anthropic, OpenAI and Anduril. The 2026-11-09 run added Microchip, Renesas,
 Infineon, General Dynamics Mission Systems, JPMorganChase and Axis
 Communications (about 5,000 staff, the borderline). The 2026-11-13 run added
-STMicroelectronics, Ciena, Ericsson, Palo Alto Networks and BAE Systems. Not tagged: Draper, Semidynamics,
+STMicroelectronics, Ciena, Ericsson, Palo Alto Networks and BAE Systems. The 2026-12-07 run proposes Tesla, Realtek and Alibaba. Not tagged: Draper, Semidynamics,
 Positron AI, Codasip, OLIX, Fidus Systems, Cirrus Logic, Ceva,
 Neurophos, Baya Systems, Architect Labs and Stirling Dynamics, and also not: Jane
 Street (about 3,000 staff), Astera Labs, SiFive, Tenstorrent, Mistral,
@@ -456,8 +466,11 @@ universities.
   and Aarhus GSNS's February 2027 call (open; its project list completes about two
   weeks before the 2027-02-01 deadline). CEA-List's 2027 PhD topics had no formal
   methods yet on 2026-12-03. Still open: Strativ's theorem-proving FV role (likely
-  ChipAgents; not on its board), Siemens Graz's formal methods safety role
-  (aggregator only), and Weekday AI's JasperGold and CBMC roles in India.
+  ChipAgents; not on its board) and Weekday AI's JasperGold and CBMC roles in India.
+  Siemens Graz's role is not on jobs.siemens.com (dropped 2026-12-07). New on
+  2026-12-07: MathWorks' Automatic Code Verification role (29781, Akamai-blocked),
+  Enflame's AI/GPU DV role and Iravan Technologies' FV lead (LinkedIn only), and
+  Noeon Research's careers.
 - **Kry10 (FV-183):** its careers page lists only a Project Manager, though the
   PDF still loads; the maintainer decides.
 
@@ -475,3 +488,4 @@ universities.
 | 2026-11-28 | 250 read of 579 untriaged sweep matches (watchlist triage only) | 15: 9 core FV, 6 FV as a nice-to-have (+5 your call) | 15 (FV-584 to FV-597, and FV-226 restored) | [2026-11-28](search-runs/2026-11-28.md) |
 | 2026-11-30 | 43 (19 + 11 your call + 13 skip rows; over-the-cap roles counted) | 19: 12 core FV, 7 FV as a nice-to-have (+11 your call) | 30 (all recommended and your call; FV-598 to FV-624, and FV-060, FV-477 and FV-490 restored) | [2026-11-30](search-runs/2026-11-30.md) |
 | 2026-12-03 | 58 (32 + 26 your call; skips and over-the-cap roles counted) | 32: 25 core FV, 7 FV as a nice-to-have (+26 your call) | 32 (all recommended, in one PR with the re-check; FV-625 to FV-654, and FV-018 and FV-265 restored) | [2026-12-03](search-runs/2026-12-03.md) |
+| 2026-12-07 | 44 (16 + 9 your call + 19 over the cap; skips counted) | 16: 13 core FV, 3 FV as a nice-to-have (+9 your call) | pending the maintainer's review (scheduled run; re-check archived 15 in the same PR) | [2026-12-07](search-runs/2026-12-07.md) |

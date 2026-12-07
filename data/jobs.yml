@@ -26,7 +26,7 @@
     formal verification, theorem proving, programming languages and Lean as the
     foundation, alongside product, forward-deployed and go-to-market roles.
   posted: '2026-10-27'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-151
   company: Aarhus University
@@ -42,7 +42,7 @@
     Tenure-track assistant, associate and full professors; software
     verification and secure programming languages are 2 of 13 priority
     topics. Deadline 2026-12-14.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-152
   company: Accenture
@@ -59,7 +59,7 @@
     Consultancy seat in Accenture's silicon engineering practice: formal
     environments, model checking and equivalence checking; 3+ years of SoC
     verification.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-001
   company: Access Softek Toolchains
@@ -73,7 +73,7 @@
   seniority: engineer
   work_authorization: No restriction stated; "work from anywhere in the world"
   posted: '2019-11-18'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-598
   company: AdaCore
@@ -89,7 +89,7 @@
     Formal verification is one of five accepted backgrounds; works with
     AdaCore's compiler, static-analysis and formal verification experts.
     5 years of experience.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-004
   company: Advanced Micro Devices (AMD)
@@ -108,7 +108,7 @@
     Sets formal strategy for AMD graphics/GPU IP, including datapath,
     equivalence and security verification.
   posted: '2026-10-09'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-154
   company: Advanced Micro Devices (AMD)
@@ -125,7 +125,7 @@
     Technical lead for formal verification of high-performance CPU cores:
     strategy, convergence and sign-off.
   posted: '2026-10-30'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-508
   company: Advanced Micro Devices (AMD)
@@ -143,7 +143,7 @@
     Runs FV strategy and proof convergence for ASIC/SoC IP, and builds AI agents
     for property generation and formal debug.
   posted: '2026-11-17'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-584
   company: Advanced Micro Devices (AMD)
@@ -162,7 +162,7 @@
     guides the FV team. Folds twin requisition 97268 (same text). Other
     requisitions: https://careers.amd.com/careers-home/jobs/97268.
   posted: '2026-11-17'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-585
   company: Advanced Micro Devices (AMD)
@@ -180,7 +180,7 @@
     FV is a nice-to-have: knowledge of formal verification is a plus. Posted
     as "Staff Silicon Design Engineer"; a different role from requisition 100716.
   posted: '2026-11-26'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-213
   company: AFRY
@@ -197,7 +197,7 @@
     ASIC/FPGA engineering services in Pune: applies formal verification
     techniques alongside UVM; 7+ years. Reposted on 2026-11-19.
   posted: '2026-09-21'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-214
   company: AheadComputing
@@ -211,7 +211,7 @@
   seniority: engineer
   notes: >-
     Guadalajara-based engineer on the same FV team.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-215
   company: AheadComputing
@@ -225,7 +225,7 @@
   seniority: senior
   notes: >-
     High-performance RISC-V CPU FV team; apply on the employer's own form.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-217
   company: Airbus
@@ -242,7 +242,7 @@
     FV is a nice-to-have: model-level formal verification of safety properties
     is a preferred skill. DAL-A avionics software lead with SCADE and Simulink.
   posted: '2026-07-08'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-007
   company: Alignerr
@@ -260,7 +260,7 @@
     Translate informal proofs into Lean 4 and document where automated provers
     fail. Asks for a Master's or higher in mathematics, logic or theoretical CS.
   posted: '2026-10-22'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-392
   company: Altera
@@ -279,7 +279,7 @@
     FPGA debug verification; the minimum qualifications ask for 8+ years of UVM
     and formal verification.
   posted: '2026-10-23'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-586
   company: Altera
@@ -297,7 +297,7 @@
     Develops SVA properties and applies formal property verification to RTL;
     both are in the minimum qualifications. 12+ years.
   posted: '2026-11-24'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-156
   company: Amalent
@@ -315,7 +315,7 @@
     lists the role with an application form and no dates. Since 2026-11-30 the
     posting no longer states a location or work authorization; Ottawa comes
     from the earlier version of the posting.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-008
   company: Amazon (Amazon Leo)
@@ -332,7 +332,7 @@
   compensation: USD 185,200–250,000 (Austin, San Diego, Redmond); USD 213,000–287,500 (Sunnyvale)
   notes: Modem SoCs for the Amazon Leo (formerly Kuiper) LEO satellite constellation.
   posted: '2026-08-26'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-219
   company: Amazon (Amazon Robotics)
@@ -351,7 +351,7 @@
     hybrid systems (control barrier functions), not proof assistants. The
     arguments support third-party safety certification.
   posted: '2026-10-12'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-221
   company: Amazon (Amazon Robotics)
@@ -370,7 +370,7 @@
     Pasadena, 73% the same text). Other requisitions:
     https://www.amazon.jobs/en/jobs/10519865.
   posted: '2026-09-08'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-009
   company: Amazon (Annapurna Labs)
@@ -388,7 +388,7 @@
     New-grad role on the Machine Learning Acceleration (Trainium/Inferentia)
     team; coursework or internship in formal methods required.
   posted: '2026-10-22'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-010
   company: Amazon (Annapurna Labs)
@@ -406,7 +406,7 @@
     includes AI/agentic formal flows. An L5 posting with the same text,
     10583059, is also open.
   posted: '2026-10-19'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-157
   company: Amazon (Annapurna Labs)
@@ -423,7 +423,7 @@
     Owns block-level formal verification (FPV, SEC, connectivity, X-prop,
     security, liveness) for Graviton and Nitro subsystems, through sign-off.
   posted: '2026-10-15'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-158
   company: Amazon (Annapurna Labs)
@@ -445,7 +445,7 @@
     153,600–215,000). Other requisitions:
     https://www.amazon.jobs/en/jobs/10608292/formal-verification-engineer-annapurna-labs.
   posted: '2026-07-25'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-011
   company: Amazon Web Services
@@ -462,7 +462,7 @@
   compensation: USD 135,660 annualized (Seattle)
   notes: Minimum 12 weeks at 40 hours/week.
   posted: '2026-09-17'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-012
   company: Amazon Web Services
@@ -483,7 +483,7 @@
     requisition, 10524924, has identical text, and a third, 10476858, nearly
     the same.
   posted: '2026-08-31'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-013
   company: Amazon Web Services
@@ -500,7 +500,7 @@
   compensation: USD 167,100–260,000 depending on location
   notes: Requires a PhD or equivalent research experience.
   posted: '2026-08-14'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-014
   company: Amazon Web Services
@@ -519,7 +519,7 @@
     Team includes an Amazon Scholar in mathematics and collaborates with MIT,
     Berkeley and CMU.
   posted: '2026-04-27'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-159
   company: Amazon Web Services
@@ -538,7 +538,7 @@
     and reasoning; the basic qualifications are mostly ML. The live twin of
     the archived FV-016.
   posted: '2026-08-18'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-223
   company: Amazon Web Services
@@ -559,7 +559,7 @@
     https://www.amazon.jobs/en/jobs/10505803;
     https://www.amazon.jobs/en/jobs/10505801.
   posted: '2026-10-30'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-227
   company: Amazon Web Services
@@ -578,7 +578,7 @@
     and SLH-DSA, with AI-assisted proof development. Identical twin of FV-017
     (req 10522631), which closed on 2026-11-05.
   posted: '2026-09-01'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-229
   company: Amazon Web Services
@@ -596,7 +596,7 @@
     FV is a nice-to-have: formal methods or automated reasoning for access
     control. Amazon S3 security.
   posted: '2026-10-13'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-394
   company: Amazon Web Services
@@ -616,7 +616,7 @@
     interactive theorem prover", to make formal verification usable at AWS
     scale.
   posted: '2026-09-24'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-228
   company: Amazon Web Services
@@ -636,7 +636,7 @@
     same text and pay). Other requisitions:
     https://www.amazon.jobs/en/jobs/10609453/sr-software-development-engineer-piezo.
   posted: '2026-10-06'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-587
   company: Amazon Web Services
@@ -654,7 +654,7 @@
     Strata team: uses fuzzers, model checkers and interactive theorem provers
     to establish program properties, alongside generative AI.
   posted: '2026-11-23'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-226
   company: Amazon Web Services
@@ -673,7 +673,7 @@
     engineers building with Rust, PKI and formal verification. Reposted under
     a new requisition on 2026-11-23.
   posted: '2026-10-02'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-018
   company: Amazon Web Services
@@ -692,7 +692,7 @@
     Builds tools that prove the absence of security problems in customer IAM
     configurations; PhD or equivalent research experience required.
   posted: '2026-08-31'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-230
   company: Analog Devices
@@ -708,7 +708,7 @@
   notes: >-
     DSP and processor subsystems in Edinburgh. First published 2025-11-13.
   posted: '2025-11-13'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-231
   company: Analog Devices
@@ -726,7 +726,7 @@
     requisitions:
     https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-RMZ/Principal-Engineer--Design-Verification-Engineering_R265647.
   posted: '2026-09-28'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-232
   company: Analog Devices
@@ -742,7 +742,7 @@
   notes: >-
     SoC verification in Bangalore.
   posted: '2026-07-29'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-233
   company: Analog Devices
@@ -755,10 +755,11 @@
   domain: [mixed-signal SoC]
   seniority: principal
   tags: [big-company]
+  work_authorization: Visa sponsorship offered
   notes: >-
     FV is a nice-to-have. Mixed-signal SoC verification in Dublin.
   posted: '2026-08-26'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-395
   company: Analog Devices
@@ -777,45 +778,7 @@
     formal verification are required. Two days a week from home. The posting
     is in labour-certification format.
   posted: '2026-05-12'
-  last_verified: 2026-12-03
-
-- id: FV-234
-  company: Anduril Industries
-  role: FPGA Verification Engineer, Air Dominance and Strike
-  category: hardware
-  url: https://job-boards.greenhouse.io/andurilindustries/jobs/5214058007
-  location: Costa Mesa, CA
-  remote: onsite
-  stack: [SVUnit, DO-254, formal/CDC tools]
-  domain: [defence avionics FPGAs]
-  seniority: engineer
-  tags: [big-company]
-  work_authorization: must be eligible to obtain and maintain a U.S. Secret security clearance
-  compensation: USD 146,000–194,000 (Senior USD 166,000–220,000)
-  notes: >-
-    FV is a nice-to-have. Defence avionics FPGAs (DO-254); US Secret clearance
-    eligibility required. Folds the senior requisition. Other requisitions:
-    https://job-boards.greenhouse.io/andurilindustries/jobs/5228707007.
-  posted: '2026-08-19'
-  last_verified: 2026-12-03
-
-- id: FV-396
-  company: Anduril Industries
-  role: Senior FPGA Verification Engineer, Air Dominance and Strike
-  category: hardware
-  url: https://boards.greenhouse.io/andurilindustries/jobs/5228707007
-  location: Costa Mesa, CA
-  remote: onsite
-  stack: [SVA, UVM, formal or CDC tools, DO-254]
-  domain: [defence avionics FPGAs]
-  seniority: senior
-  tags: [big-company]
-  work_authorization: Must be eligible to obtain and hold a US Secret clearance
-  compensation: USD 166,000–220,000
-  notes: >-
-    FV is a nice-to-have: formal verification or CDC tools are preferred.
-  posted: '2026-09-02'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-588
   company: Anduril Industries
@@ -834,7 +797,7 @@
     FV is a nice-to-have: experience with software formal verification methods
     and tools is preferred.
   posted: '2026-11-24'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-235
   company: Anthropic
@@ -852,7 +815,7 @@
     Generalist silicon role on Anthropic's accelerator work; FV methodology is
     one duty among several.
   posted: '2026-08-04'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-236
   company: Anthropic
@@ -870,7 +833,7 @@
     FV is a nice-to-have: formal methods is part of the DV background it asks
     for.
   posted: '2026-10-21'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-238
   company: Anthropic
@@ -888,7 +851,7 @@
     FV is a nice-to-have. The 2026-11-02 rule names Anthropic RL as now in
     scope.
   posted: '2026-06-11'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-239
   company: Anthropic
@@ -906,13 +869,13 @@
     FV is a nice-to-have: formal methods is one of several depth areas. USD
     320,000–485,000.
   posted: '2026-10-05'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-625
   company: Anthropic
   role: Offensive Hardware Security Engineer, Platform Security
   category: hardware
-  url: https://job-boards.greenhouse.io/anthropic/jobs/5316565008
+  url: https://job-boards.greenhouse.io/anthropic/jobs/5501536008
   location: San Francisco, CA / New York, NY / Seattle, WA
   remote: hybrid
   stack: [fault injection, side-channel analysis, formal verification]
@@ -925,7 +888,7 @@
     FV is a nice-to-have: a background in formal verification or security proof
     techniques is preferred. Audits roots of trust and TEEs; 25% in office.
   posted: '2026-07-10'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-020
   company: Antithesis
@@ -942,7 +905,7 @@
     Maintains Bombadil, Antithesis's open-source specification language and
     verifier for web UIs.
   posted: '2026-03-18'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-021
   company: Apple
@@ -960,7 +923,7 @@
     Entry-level (0 years required). The role focuses on the Secure Enclave and
     security-requirement verification.
   posted: '2026-04-13'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-022
   company: Apple
@@ -977,7 +940,7 @@
     Posting says Apple is hiring all levels from junior to senior; description
     reads as a formal verification architect role.
   posted: '2026-09-24'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-160
   company: Apple
@@ -996,7 +959,7 @@
     against proof convergence. For students enrolled in CS or a related
     degree.
   posted: '2026-10-14'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-161
   company: Apple
@@ -1014,7 +977,7 @@
     micro-architecture, and property proofs. Apple says it is hiring all
     levels. The UK counterpart of the Munich role FV-022.
   posted: '2026-03-30'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-240
   company: Apple
@@ -1031,7 +994,7 @@
     Pipeline requisition (PIPE-200676086) in Paris on Apple's SEAR cryptography
     team.
   posted: '2026-08-18'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-241
   company: Apple
@@ -1049,7 +1012,7 @@
     FV is a nice-to-have. A separate Cupertino requisition with different text
     from the Paris role; USD 150,400–277,600.
   posted: '2026-11-05'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-242
   company: Apple
@@ -1065,7 +1028,7 @@
   notes: >-
     FV is a nice-to-have. Secure kernel internship in Sydney.
   posted: '2026-08-27'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-452
   company: Apple
@@ -1082,7 +1045,7 @@
     Leads formal verification of single or multiple design blocks; the minimum
     qualifications ask for formal property proofs on industrial-strength designs.
   posted: '2026-11-04'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-555
   company: Arago
@@ -1098,7 +1061,7 @@
     Runs functional, regression and formal verification and coverage analysis
     on a photonic AI accelerator. Evergreen: first published 2025-07-25.
   posted: '2025-07-25'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-397
   company: Architect Labs
@@ -1115,7 +1078,7 @@
     entailment and RTL refinement claims, discharged by SMT solvers, model
     checkers and proof assistants. A PhD in formal methods is preferred.
   posted: '2026-05-13'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-398
   company: Architect Labs
@@ -1131,7 +1094,7 @@
     Formal verification of AI-generated RTL: spec-to-SVA flows, formal
     testbenches and proof convergence.
   posted: '2026-08-17'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-626
   company: Architect Labs
@@ -1148,7 +1111,7 @@
     formal verification of security properties is a nice-to-have. Founding MTS
     role.
   posted: '2026-11-30'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-024
   company: Arizona State University
@@ -1164,7 +1127,7 @@
     Faculty position (tenure-track or tenured, any rank), start August 2027.
     Deadline 2026-11-30; later applications go to a reserve pool.
   posted: '2026-10-20'
-  last_verified: 2026-11-30
+  last_verified: 2026-12-07
 
 - id: FV-025
   company: Arm
@@ -1182,7 +1145,7 @@
     Solutions Group. The posting asks for assume-guarantee reasoning, invariants
     and abstraction skills.
   posted: '2026-09-16'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-026
   company: Arm
@@ -1202,7 +1165,7 @@
     formal description of ASL (the language of the Arm ARM). Builds lightweight
     verification tools.
   posted: '2026-06-25'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-164
   company: Arm
@@ -1220,7 +1183,7 @@
     and power-aware equivalence checking for Arm's Solutions Engineering
     group; 5+ years of experience.
   posted: '2026-09-29'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-453
   company: Arm
@@ -1239,7 +1202,7 @@
     Graduate role whose duties include formal bring-up of non-trivial IP blocks
     alongside SystemVerilog/UVM verification.
   posted: '2026-09-30'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-028
   company: Astera Labs
@@ -1254,7 +1217,7 @@
   compensation: USD 230,000–285,000
   notes: Company-wide technical authority on formal for PCIe/CXL/Ethernet/UCIe/UALink products.
   posted: '2026-02-23'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-029
   company: Astera Labs
@@ -1271,7 +1234,7 @@
     AppliedAI team building LLM agents for formal proof convergence, lint and
     static verification flows.
   posted: '2026-08-31'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-030
   company: Astera Labs
@@ -1287,7 +1250,7 @@
     Founding member of Astera's new Israel R&D centre; owns formal environments
     from scratch to sign-off.
   posted: '2026-03-18'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-244
   company: Astera Labs
@@ -1303,7 +1266,7 @@
     Probably succeeds the archived Bengaluru FV lead (FV-031); the board's open
     Astera roles are in San Jose and Tel Aviv.
   posted: '2026-11-05'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-245
   company: Astera Labs
@@ -1319,7 +1282,7 @@
     Director-level SoC verification management in Bengaluru, with formal among
     the methodologies it drives.
   posted: '2026-06-24'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-144
   company: Atalanta
@@ -1337,7 +1300,7 @@
     Leads the reasoning engine behind Atalanta's Argo platform and serves as PI
     on US Government-funded research; PhD required.
   posted: '2025-11-18'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-454
   company: Atalanta
@@ -1355,7 +1318,7 @@
     PhD internship researching the combination of machine learning, automated
     reasoning and formal verification. First published 2025-11-18.
   posted: '2025-11-18'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-455
   company: Atalanta
@@ -1373,7 +1336,7 @@
     Integrates customer data schemas with model checkers, SMT and SAT solvers
     and theorem provers. First published 2025-11-18.
   posted: '2025-11-18'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-456
   company: Atalanta
@@ -1392,7 +1355,7 @@
     about. Folds the forward-deployed internship:
     https://jobs.ashbyhq.com/atalanta/f7625af9-5408-44bd-a707-7f4519ca41d8.
   posted: '2026-11-12'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-246
   company: Atom Computing
@@ -1408,7 +1371,7 @@
   notes: >-
     FV is a nice-to-have. Quantum-computer control ASICs; USD 180,000–220,000.
   posted: '2026-10-08'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-599
   company: Autoresearch, Inc.
@@ -1427,7 +1390,7 @@
     Silmaril, their open-source Lean stack. New graduates considered; in
     person preferred.
   posted: '2026-11-29'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-600
   company: Autoresearch, Inc.
@@ -1446,7 +1409,7 @@
     prover and makes proof replay reproducible. Lean Lake experience is a
     nice-to-have.
   posted: '2026-11-29'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-032
   company: Axiom Math
@@ -1464,7 +1427,7 @@
     formal proof systems. Axiom makes AxiomProver and is moving into verified
     code generation.
   posted: '2026-04-03'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-165
   company: Axiom Math
@@ -1482,7 +1445,7 @@
     accepted backgrounds. The posting names no proof assistant; Axiom's
     prover works in Lean.
   posted: '2026-10-28'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-033
   company: Axiomise
@@ -1497,7 +1460,7 @@
   work_authorization: For recent UK-based graduates; Graduate-visa holders sponsored for a Skilled Worker visa after the programme
   notes: The graduate programme cohort starts in 2026.
   posted: '2026-01-08'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-034
   company: Axiomise
@@ -1512,7 +1475,7 @@
   work_authorization: Visa sponsorship offered for exceptional candidates, on conditional terms
   notes: Includes line-management responsibilities.
   posted: '2026-04-20'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-035
   company: Axiomise
@@ -1526,7 +1489,7 @@
   seniority: principal
   work_authorization: Visa sponsorship "for exceptional candidates"
   posted: '2026-04-20'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-166
   company: Axiomise
@@ -1543,7 +1506,7 @@
     The mid-level role between Axiomise's graduate and senior postings.
     Evergreen: first published 2018-10-22 and still in the live feed.
   posted: '2018-10-22'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-457
   company: Axis Communications
@@ -1560,7 +1523,7 @@
     FV is a nice-to-have: experience with formal verification and
     assertion-based methodologies. Applications close 2026-12-11.
   posted: '2026-11-11'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-557
   company: Ayar Labs
@@ -1575,7 +1538,7 @@
   notes: >-
     Leads SoC verification and drives the deployment of formal verification,
     emulation and FPGA prototyping.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-558
   company: Ayar Labs
@@ -1592,7 +1555,7 @@
     checking with VC Formal is preferred. Folds the Principal Engineer, ASIC
     Design Verification posting. Other requisitions:
     https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7883a89f8b945d019fcd48a9ff5f4f.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-601
   company: Ayar Labs
@@ -1607,7 +1570,7 @@
   notes: >-
     FV is a nice-to-have: formal model equivalence checking tools are
     preferred. HBM PHY verification. Paycor job 599; no posted date.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-458
   company: BAE Systems
@@ -1626,7 +1589,7 @@
     FV is a nice-to-have: a background in formal verification or assurance
     methods for high-assurance systems is preferred.
   posted: '2026-10-23'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-400
   company: Baya Systems
@@ -1644,7 +1607,7 @@
     https://job-boards.greenhouse.io/bayasystems/jobs/4809362008;
     https://job-boards.greenhouse.io/bayasystems/jobs/4511816008.
   posted: '2026-03-25'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-036
   company: Bedrock Robotics
@@ -1661,7 +1624,7 @@
     proves a checker in Lean, runs it on fleet data, and builds audit tooling
     for LLM-assisted proving. Students only.
   posted: '2026-09-25'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-037
   company: Beneficial AI Foundation
@@ -1678,14 +1641,14 @@
     Max Tegmark's foundation. Verifies production cryptographic Rust in Lean
     (curve25519-dalek, Signal protocols) — see
     github.com/Beneficial-AI-Foundation.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-627
   company: Blue Origin
   role: Principal ASIC Design Verification Engineer - Terawave
   category: hardware
   url: https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Central-Texas/Principal-ASIC-Design-Verification-Engineer---Terawave_R66204
-  location: Central Texas / Seattle, WA / Los Angeles, CA / Cupertino, CA / San Diego, CA
+  location: Central Texas / Seattle, WA / Los Angeles, CA / Cupertino, CA
   remote: onsite
   stack: [SystemVerilog, UVM, formal property verification]
   domain: [space, communications ASICs]
@@ -1699,7 +1662,7 @@
     posted under the same title:
     https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Central-Texas/Principal-Modem-PHY-IP-Design-Verification-Engineer---Terawave_R69256
   posted: '2026-11-03'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-628
   company: Blue Origin
@@ -1718,7 +1681,7 @@
     Engineer" requisition posted 2026-12-01:
     https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Krakw-Poland/Senior-Verification-Engineer_R73596
   posted: '2026-11-03'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-629
   company: Blue Origin
@@ -1737,7 +1700,7 @@
     FPGA verification "through formal methods, UVM based simulation and
     on-target testing" (in the duties).
   posted: '2026-09-15'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-509
   company: Booz Allen Hamilton
@@ -1756,7 +1719,7 @@
     FV is a nice-to-have: SVA or formal verification tools under "Nice If You
     Have". Applications close 2027-02-11.
   posted: '2026-11-13'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-510
   company: Booz Allen Hamilton
@@ -1775,7 +1738,7 @@
     FV is a nice-to-have: the same text as the lead role. Folds requisitions
     R0253546 and R0253547. Applications close 2027-02-11.
   posted: '2026-11-13'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-248
   company: Bosch (Bosch Sensortec)
@@ -1795,7 +1758,7 @@
     requisitions:
     https://jobs.smartrecruiters.com/BoschGroup/744000154431199-senior-digital-verification-engineer.
   posted: '2026-10-08'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-249
   company: Bosch (Robert Bosch Robotics)
@@ -1814,7 +1777,7 @@
     physical-AI agent harness at Bosch Corporate Research. Reposted under a new
     ID on 2026-11-11; very good German and English required.
   posted: '2026-11-05'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-250
   company: Bosch (Robert Bosch Robotics)
@@ -1832,7 +1795,7 @@
     Product owner for the same project as FV-249, prioritising verification and
     formal-methods work. Reposted under a new ID on 2026-11-10.
   posted: '2026-11-05'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-630
   company: Bridgewater State University
@@ -1849,25 +1812,25 @@
     Temporary NSF-funded post: translate proofs into Lean 4 with Mathlib and
     audit AI-generated proofs. Asks for a Master's in computer science. Open
     until filled.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-402
   company: Broadcom
   role: Verification Engineer
   category: hardware
   url: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-CA-San-Jose-Innovation-Drive/Verification-Engineer_R026363
-  location: San Jose, CA / Fort Collins, CO
+  location: Irvine, CA / Fort Collins, CO / San Jose, CA
   remote: onsite
   stack: [UVM, formal verification]
   domain: [SerDes PHY verification]
   seniority: engineer
   tags: [big-company]
-  compensation: USD 121,900–195,000
+  compensation: USD 150,800–241,200
   notes: >-
     FV is a nice-to-have: familiarity with formal verification methodologies
     is preferred.
   posted: '2026-07-13'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-459
   company: Broadcom
@@ -1885,7 +1848,7 @@
     Formal verification is one item in the required hands-on skills, with CDC,
     coverage, gate-level debug and emulation.
   posted: '2026-11-11'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-460
   company: Broadcom
@@ -1903,7 +1866,7 @@
     FV is a nice-to-have: familiarity with formal verification tools and
     techniques is preferred.
   posted: '2026-11-11'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-631
   company: Broadcom
@@ -1921,23 +1884,7 @@
     formal property verification (SVA) for critical control paths and
     arbitration logic.
   posted: '2026-11-22'
-  last_verified: 2026-12-03
-
-- id: FV-632
-  company: Broadcom
-  role: ASIC VERIFICATION ENGINEER
-  category: hardware
-  url: https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IND-Bangalore-Electronic-City---S1/ASIC-VERIFICATION-ENGINEER_R027960
-  location: Bangalore, India
-  remote: onsite
-  stack: [SystemVerilog, VCS, Verdi, Jasper]
-  domain: [ASIC]
-  seniority: engineer
-  tags: [big-company]
-  notes: >-
-    Asks for exposure to formal tools such as Jasper alongside simulation.
-  posted: '2026-12-02'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-461
   company: Bronco AI
@@ -1954,7 +1901,7 @@
     FV is a nice-to-have; the job integrates Bronco's AI with formal tools. First
     published 2024-08-06.
   posted: '2024-08-06'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-039
   company: Cadence Design Systems
@@ -1971,7 +1918,7 @@
     Conformal team building the Conformal Logical Equivalence Checking, ECO and
     Low Power tools. The generic title hides the formal content.
   posted: '2026-09-23'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-251
   company: Cadence Design Systems
@@ -1989,11 +1936,11 @@
     AI for chip verification (ChipStack). Folds twin R53564. Other requisitions:
     https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/Applied-ML---Functional-Verification-Engineer_R53564.
   posted: '2026-03-06'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-252
   company: Cadence Design Systems
-  role: Principal Design Engineer
+  role: Lead/Principal Design Engineer
   category: hardware
   url: https://cadence.wd1.myworkdayjobs.com/External_Careers/job/AUSTIN/Principal-Design-Engineer_R56622
   location: Austin, TX / Bangalore, India
@@ -2009,7 +1956,7 @@
     https://cadence.wd1.myworkdayjobs.com/External_Careers/job/AUSTIN/Principal-Design-Engineer_R56619;
     https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Principal-Design-Engineer_R54817-1.
   posted: '2026-10-01'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-253
   company: Cadence Design Systems
@@ -2029,7 +1976,7 @@
     https://cadence.wd1.myworkdayjobs.com/External_Careers/job/MOUNT-ROYAL-Montreal/Lead-Digital-Verification-Engineer_R56134;
     https://cadence.wd1.myworkdayjobs.com/External_Careers/job/MOUNT-ROYAL-Montreal/Lead-Digital-Verification-Engineer_R54714.
   posted: '2026-11-03'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-040
   company: Cajal
@@ -2046,7 +1993,7 @@
     that each version behaves like the original. To apply, open a PR to Talos
     (their open-source Lean Wasm interpreter), then email careers@caj.al. They
     say they do not look at CVs.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-559
   company: CARIAD
@@ -2065,7 +2012,7 @@
     Deep experience with assertion-based and formal verification is required;
     13+ years. CARIAD is the Volkswagen Group's software company.
   posted: '2026-11-20'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-167
   company: Carnegie Mellon University (ICARM)
@@ -2081,7 +2028,7 @@
     Research on formal methods and AI for mathematics, and helping
     mathematicians use interactive theorem provers. Rolling until filled.
   posted: '2026-10-01'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-602
   company: CCC Intelligent Solutions
@@ -2098,7 +2045,7 @@
     FV is a nice-to-have: an "even better" bullet names formal methods such as
     Lean or TLA+. Posted on EvolutionIQ's Greenhouse board.
   posted: '2026-11-03'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-168
   company: CEA-List
@@ -2116,7 +2063,7 @@
     jointly with Inria Rennes. The stated start date, 2026-10-01, has passed
     but applications are open.
   posted: '2026-08-24'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-254
   company: CEA-List
@@ -2131,7 +2078,7 @@
   notes: >-
     Permanent (CDI) research engineer on the quantum software stack, delivering
     proof artefacts for quantum algorithms and error-correcting codes.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-255
   company: CEA-List
@@ -2147,7 +2094,7 @@
     18-month fixed-term contract, renewable once, on CEA-List's formally
     verified quantum programming environment Qbricks. Reference 2025-36045, so
     first posted in 2025.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-256
   company: CEA-List
@@ -2164,37 +2111,7 @@
     Master's internship (about EUR 1,400/month) with a possible PhD
     continuation. The page gives a start of 01/03/2026, probably a typo for
     2027. Title as posted reads 'cirtical'.
-  last_verified: 2026-12-03
-
-- id: FV-258
-  company: CEA-List
-  role: Stage en cryptologie et méthodes formelles-Saclay-H/F
-  category: academic
-  url: https://www.emploi.cea.fr/job/job-stage-en-cryptologie-et-methodes-formelles-saclay-h-f_42141.aspx
-  location: Saclay, France
-  remote: onsite
-  stack: [formal tool (to be chosen)]
-  domain: [homomorphic encryption security]
-  seniority: intern
-  notes: >-
-    Six-month M2 internship combining cryptology and formal methods, starting
-    February 2027.
-  last_verified: 2026-12-03
-
-- id: FV-259
-  company: CEA-List
-  role: Stage IA de confiance - Abstraction bilinéaires pour les RNN et Transformers -Saclay-H/F
-  category: academic
-  url: https://www.emploi.cea.fr/job/job-stage-ia-de-confiance-abstraction-bilineaires-pour-les-rnn-et-transformers-saclay-h-f_41450.aspx
-  location: Saclay, France
-  remote: onsite
-  stack: [Python, PyRAT]
-  domain: [neural-network verification]
-  seniority: intern
-  notes: >-
-    4–6 month internship on neural-network verification in PyRAT, starting
-    February 2027.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-260
   company: CEA-List
@@ -2210,7 +2127,7 @@
     FV is a nice-to-have. Internship on experimentally grounded fault models for
     pre-silicon security verification (CEA-List with CEA-Leti), starting
     February 2027.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-511
   company: CEA-List
@@ -2226,7 +2143,7 @@
     Extends HQbricks, the Qbricks team's framework for verifying hybrid quantum
     programs, to unbounded loops. A six-month M2 internship that can lead to a
     PhD.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-512
   company: CEA-List
@@ -2241,7 +2158,7 @@
   notes: >-
     Differential abstract domains in PyRAT to formally verify neural-network
     safety. 4–6 months from 2027-02-01; a sibling of FV-259.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-041
   company: CertiK
@@ -2256,7 +2173,7 @@
   compensation: USD 115,000–230,000 (US)
   notes: Wants model checking (BMC, CEGAR, IC3/PDR); publications at POPL/CAV/TACAS preferred.
   posted: '2022-07-30'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-042
   company: CertiK
@@ -2277,7 +2194,7 @@
     theorem provers. Sits alongside CertiK's Formal Methods SWE role, which is
     already on the board.
   posted: '2025-10-20'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-589
   company: Certora
@@ -2295,7 +2212,7 @@
     specifying properties and proving them with SMT. Strong juniors are
     considered. The posting dates from 2026-02-17 and reappeared in November.
   posted: '2026-02-17'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-403
   company: Ceva
@@ -2311,7 +2228,7 @@
     Joins the AI division's Formal Verification team: FV strategy through
     sign-off, formal testbenches and SVA properties. 3–5 years of experience;
     Jasper is an advantage. The page shows no posting date.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-404
   company: Ceva
@@ -2326,7 +2243,7 @@
   notes: >-
     FV is a nice-to-have: formal verification experience is listed under
     advantages. 7+ years of experience.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-603
   company: Ceva
@@ -2342,7 +2259,7 @@
     Leads Ceva's FV team from formal strategy to sign-off and writes formal
     testbenches. Asks for 5+ years of FV and SVA; JasperGold is an advantage.
     Comeet gives no posted date (updated 2026-11-24).
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-261
   company: ChainSecurity
@@ -2359,7 +2276,7 @@
     FV is a nice-to-have. DeFi audits in Zurich; apply by email
     (jobs@chainsecurity.com). Found in HN Who is hiring, November 2026.
   posted: '2026-09-21'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-263
   company: ChipAgents (Alpha Design AI)
@@ -2376,7 +2293,7 @@
     FV is a nice-to-have. Agentic AI for chip verification; USD 180,000–300,000
     plus equity.
   posted: '2026-10-29'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-590
   company: ChipAgents (Alpha Design AI)
@@ -2394,7 +2311,7 @@
     formal verification workflows: properties, abstraction, convergence and
     closure.
   posted: '2026-10-12'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-591
   company: ChipAgents (Alpha Design AI)
@@ -2411,7 +2328,7 @@
     FV is a nice-to-have: exposure to formal verification or emulation earns
     bonus points in this customer-facing role.
   posted: '2026-06-01'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-462
   company: Ciena
@@ -2429,7 +2346,7 @@
     Validates digital subsystems with simulation, formal verification and
     coverage.
   posted: '2026-11-02'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-464
   company: Ciena
@@ -2447,7 +2364,7 @@
     Applies formal verification, writing assertions and properties. The posting
     is marked "Future Vacancy".
   posted: '2026-11-04'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-465
   company: Ciena
@@ -2464,23 +2381,7 @@
   notes: >-
     Leads verification of FEC blocks, including formal verification test plans.
   posted: '2026-11-05'
-  last_verified: 2026-12-03
-
-- id: FV-466
-  company: Ciena
-  role: DSP ASIC Verification Engineer - Optical Transmission Systems
-  category: hardware
-  url: https://ciena.wd5.myworkdayjobs.com/Careers/job/Germany--Braunschweig/DSP-ASIC-Verification-Engineer---Optical-Transmission-Systems_R030543
-  location: Braunschweig, Germany
-  remote: onsite
-  stack: [formal methods, SystemVerilog, UVM]
-  domain: [optical transmission DSP]
-  seniority: engineer
-  tags: [big-company]
-  notes: >-
-    Validation strategies using simulation, formal methods and coverage.
-  posted: '2026-06-26'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-633
   company: Ciena
@@ -2498,7 +2399,7 @@
     Familiarity with digital verification methods, including formal, is a
     must-have for this client-IP design role.
   posted: '2026-11-02'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-405
   company: Cirrus Logic
@@ -2516,7 +2417,7 @@
     and mentors engineers in FV. Asks for an MS and 8+ years, or a PhD and 5+
     years, of FV.
   posted: '2026-01-21'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-406
   company: Cirrus Logic
@@ -2533,7 +2434,7 @@
     Internship on the Formal Verification team for master's or PhD students.
     The title says 2027, but the body still says "Fall 2026 intern".
   posted: '2026-10-27'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-407
   company: Cirrus Logic
@@ -2551,7 +2452,7 @@
     Folds the Newbury (NWB) posting, which shares the text. Other requisitions:
     https://jobs.eu.lever.co/cirrus/805db2a1-dd05-4340-862a-8ac3ce6d7ad3.
   posted: '2026-02-06'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-408
   company: Cirrus Logic
@@ -2568,7 +2469,7 @@
     FV is a nice-to-have: formal verification is a preferred qualification.
     Manages a design verification team.
   posted: '2026-03-23'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-592
   company: Cirrus Logic
@@ -2586,7 +2487,7 @@
     FV is a nice-to-have: formal verification and verification qualification
     techniques are preferred; SVA is required. INVENTVM, Cirrus's Pavia site.
   posted: '2026-11-05'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-264
   company: Cisco
@@ -2605,7 +2506,7 @@
     requisitions:
     https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/ASIC-Design-Verification-Engineer_2006886.
   posted: '2026-10-14'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-409
   company: Cisco
@@ -2623,7 +2524,7 @@
     FV is a nice-to-have: prior formal verification experience is preferred.
     Applications close 2027-01-18.
   posted: '2026-11-04'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-410
   company: Cisco
@@ -2640,7 +2541,7 @@
     FV is a nice-to-have: formal verification knowledge (IEV, VC Formal) is
     preferred. 10+ years of experience.
   posted: '2026-09-03'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-266
   company: Cisco
@@ -2658,7 +2559,7 @@
     FV is a nice-to-have: formal tools such as IEV or VC Formal are preferred.
     Networking ASICs; reposted under requisition 2026916 on 2026-11-18.
   posted: '2026-10-21'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-265
   company: Cisco
@@ -2676,7 +2577,7 @@
     FV is a nice-to-have. Live again at the same URL since 2026-12-01;
     closes 2026-12-21.
   posted: '2026-10-01'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-513
   company: CISPA Helmholtz Center for Information Security (Cremers group)
@@ -2693,7 +2594,7 @@
     Security protocol analysis and formal verification in the Tamarin group. A
     standing call with no deadline; its text still names an October 2025 start.
   posted: '2026-08-20'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-043
   company: CLEARSY
@@ -2708,7 +2609,7 @@
   notes: >-
     Develops and modernises Atelier B (C/C++ back end, Qt front end). Published
     May 11, 2026. Lyon copy: https://clearsy.nos-recrutements.fr/job/5895.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-044
   company: CLEARSY
@@ -2727,7 +2628,7 @@
     https://clearsy.nos-recrutements.fr/job/5914. French-language posting; Bac+5
     engineering profile. Teleworking agreement available.
   posted: '2026-08-17'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-045
   company: CLEARSY
@@ -2743,7 +2644,7 @@
     Long-running posting (published July 22, 2025) still listed; formal
     validation of safety constraints on railway project data. Lyon copy:
     https://clearsy.nos-recrutements.fr/job/5902.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-169
   company: CLEARSY
@@ -2760,7 +2661,7 @@
     for CLEARSY's provers, plus design verification, test scenarios and
     safety analyses. Related to FV-045. French-language posting.
   posted: '2025-07-22'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-467
   company: ClickHouse
@@ -2777,7 +2678,7 @@
     FV is a nice-to-have: TLA+/PlusCal, Alloy or Lean among the bonus
     qualifications.
   posted: '2026-10-02'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-468
   company: Codasip
@@ -2794,7 +2695,7 @@
     Builds formal verification setups for Codasip's RISC-V platforms and applies
     formal verification techniques.
   posted: '2026-11-10'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-604
   company: Codasip
@@ -2810,7 +2711,7 @@
     FV is a nice-to-have: "practical application of formal verification
     techniques".
   posted: '2026-11-27'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-046
   company: Code Metal
@@ -2825,7 +2726,7 @@
   work_authorization: US Top Secret clearance eligibility listed as required
   compensation: USD 180,000–266,800 plus equity
   posted: '2026-05-22'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-267
   company: Code Metal
@@ -2844,7 +2745,7 @@
     requisitions, which share one text and both pay tiers. Other requisitions:
     https://jobs.ashbyhq.com/code-metal/cdaf3cfe-477a-4194-9d9e-477e5a211e49.
   posted: '2026-11-04'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-268
   company: Code Metal
@@ -2863,7 +2764,7 @@
     the product: the role brings formal verification into Code Metal's pipeline
     with specialists. Same company as FV-046.
   posted: '2026-05-22'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-269
   company: Code Metal
@@ -2880,7 +2781,7 @@
     FV is a nice-to-have. Compiler and systems validation for Code Metal's
     code-translation product.
   posted: '2026-10-06'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-469
   company: Cogent Security
@@ -2897,7 +2798,7 @@
     Research fellowship for recent PhDs at the intersection of AI and formal
     methods, such as AI-assisted proof in Lean.
   posted: '2026-05-05'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-047
   company: Cognichip
@@ -2915,7 +2816,7 @@
     mentorship and structured ramp-up into formal methods offered. Listing also
     at cognichip.ai/careers, which lists Toronto as a separate posting of the
     same role ("Formal Verification Engineer - AI - Toronto, Canada").
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-470
   company: Columbia University
@@ -2933,7 +2834,7 @@
     properties of agentic AI with interactive theorem provers; Lean FRO named as
     a collaborator. Rolling, no deadline.
   posted: '2026-10-07'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-553
   company: Convergent Research
@@ -2952,7 +2853,7 @@
     communities together. Hands-on experience in formal methods, a quantitative
     science, scientific infrastructure or AI for math is asked for. An unlisted
     Lever posting, submitted in issue #49.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-048
   company: Cornell University
@@ -2984,7 +2885,7 @@
     Hourly contract with benefits through a DV contracting firm; the client is
     not named. Asks for 8+ years and a strong background in formal
     verification. Open to remote. Job ID 1062.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-270
   company: CWI (Centrum Wiskunde & Informatica)
@@ -3000,7 +2901,7 @@
   notes: >-
     PhD in CWI's Computer Security group; model checking, SAT/SMT or theorem
     proving an advantage. Deadline 2026-12-31, evaluated on a rolling basis.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-514
   company: Delos Data
@@ -3017,7 +2918,7 @@
     FV is a nice-to-have: experience with formal verification techniques and
     tools is desired.
   posted: '2026-10-16'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-170
   company: DensityAI
@@ -3035,7 +2936,7 @@
     Block- and SoC-level formal verification and proof convergence, plus AI
     agents that guide proofs.
   posted: '2026-06-02'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-271
   company: DensityAI
@@ -3053,7 +2954,7 @@
     FV is a nice-to-have. AI-core datapath verification; USD 180,000–275,000;
     sponsors visas.
   posted: '2026-06-02'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-634
   company: Dolphin Semiconductor
@@ -3070,7 +2971,7 @@
     assumptions, drive proofs to convergence, run formal property and formal
     safety verification. Contract role; 5+ years of experience.
   posted: '2026-09-11'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-471
   company: Draper
@@ -3087,7 +2988,7 @@
   notes: >-
     Writes and runs verification plans with UVM and formal analysis tools.
   posted: '2026-09-02'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-516
   company: Efficient Computer
@@ -3104,7 +3005,7 @@
     FV is a nice-to-have: formal verification with JasperGold under "Ways to
     stand out".
   posted: '2026-10-14'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-517
   company: Efficient Computer
@@ -3121,7 +3022,7 @@
     FV is a nice-to-have: formal verification of flow-control logic, deadlock
     freedom or bus protocol compliance is desired.
   posted: '2026-04-30'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-635
   company: Efficient Computer
@@ -3138,7 +3039,7 @@
     FV is a nice-to-have: exposure to formal verification (JasperGold or
     similar) is a way to stand out.
   posted: '2026-10-21'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-049
   company: eleQtron
@@ -3151,7 +3052,7 @@
   domain: [quantum, compilers]
   seniority: engineer
   posted: '2026-09-22'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-273
   company: Eliyan
@@ -3166,7 +3067,7 @@
   notes: >-
     Director of DV for chiplet interconnect IP (UCIe, D2D).
   posted: '2026-02-16'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-274
   company: Eliyan
@@ -3181,7 +3082,7 @@
   notes: >-
     FV is a nice-to-have. AMS modelling DV for chiplet PHY IP (Bay Area, Vancouver, Toronto).
   posted: '2026-05-20'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-275
   company: Eliyan
@@ -3196,7 +3097,7 @@
   notes: >-
     FV is a nice-to-have. SerDes IP DV (Bay Area, Vancouver, Toronto).
   posted: '2026-04-08'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-518
   company: Emergence AI
@@ -3213,7 +3114,7 @@
     specifications validated with theorem provers, SAT solving and model
     checking.
   posted: '2026-11-11'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-519
   company: Emergence AI
@@ -3229,7 +3130,7 @@
     GPU kernels that emit compact certificates a Lean proof verifies; working
     knowledge of proof assistants, ideally Lean 4, is required.
   posted: '2026-11-12'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-636
   company: EnSilica
@@ -3245,7 +3146,7 @@
     Verification lead using constrained-random, coverage-driven, assertion-based
     and formal methods. Evergreen: first published 2026-03-11.
   posted: '2026-03-11'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-051
   company: EPFL
@@ -3262,7 +3163,7 @@
     engine (contact: Nate Foster). 1-year renewable contract, start 2026-12-01
     or later. The EPFL page states no deadline; one third-party aggregator
     listed 3 Nov 2026, so treat it as urgent.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-052
   company: EPFL
@@ -3278,7 +3179,7 @@
     Nate Foster's lab: languages and formal reasoning tools for networks
     (NetKAT, routing algebras, packet scheduling). 1-year renewable, start
     2026-12-01. No deadline stated.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-053
   company: EPFL
@@ -3294,7 +3195,7 @@
     Engineering role on the same ARIA-funded verified-inference project. Prior
     formal verification experience is welcome but not required. 1-year
     renewable, start 2026-12-01. No deadline stated.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-473
   company: Ericsson
@@ -3309,7 +3210,7 @@
   tags: [big-company]
   notes: FV is a nice-to-have. 10+ years.
   posted: '2026-10-27'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-520
   company: Ericsson
@@ -3326,7 +3227,7 @@
     Verification of digital radio ASICs; asks for verification methodologies
     such as formal, with formal connectivity and power verification preferred.
   posted: '2026-11-17'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-521
   company: Ericsson
@@ -3343,7 +3244,7 @@
     Builds verification methodology across assertions, formal and coverage
     closure; experience with formal or lint/CDC tools is required.
   posted: '2026-11-10'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-637
   company: Ericsson
@@ -3361,7 +3262,7 @@
     among the required skills. The lead-level counterpart of a Bangalore
     engineer role that closed on 2026-12-03.
   posted: '2026-12-02'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-054
   company: Etched
@@ -3377,7 +3278,7 @@
     Covers the full ASIC (compute arrays, NoC, PCIe, Ethernet). Includes a
     housing subsidy for living near the office.
   posted: '2026-06-10'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-276
   company: Etched
@@ -3395,7 +3296,7 @@
     Austin (2026-04-16) requisitions. Other requisitions:
     https://jobs.ashbyhq.com/etched/77f0497f-086e-4d89-bbcd-bac7a79bf9a1.
   posted: '2025-06-11'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-277
   company: Etched
@@ -3410,7 +3311,7 @@
   notes: >-
     FV is a nice-to-have. DV internship in San Jose.
   posted: '2026-02-07'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-411
   company: Etched
@@ -3427,7 +3328,7 @@
     DFT for a transformer ASIC; applies simulation-based and formal
     verification to DFT logic.
   posted: '2026-02-28'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-475
   company: Fidus Systems
@@ -3444,7 +3345,7 @@
     Builds UVM, formal and assertion-based verification environments for
     client designs.
   posted: '2026-09-18'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-522
   company: Formal
@@ -3461,7 +3362,7 @@
     Writes mechanized Rocq specifications and proofs for a Rust-like kernel
     language with a certifying compiler. Evergreen: first published 2025-09-08.
   posted: '2025-09-08'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-523
   company: Formal
@@ -3477,7 +3378,7 @@
   notes: >-
     Mechanized theorems and proofs in Rocq; needs a term of 21 weeks or more.
   posted: '2025-12-01'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-524
   company: Formal
@@ -3494,7 +3395,7 @@
     Formally verifies language properties and implementations; experience with
     model checking, theorem provers or SMT is required.
   posted: '2025-12-01'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-278
   company: Fractile
@@ -3509,7 +3410,7 @@
   notes: >-
     FV is a nice-to-have. AI inference chips (London or Bristol).
   posted: '2026-10-28'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-055
   company: Galois
@@ -3526,7 +3427,7 @@
     Leads externally funded research programs; PhD or equivalent with a
     publication record in FV.
   posted: '2026-04-13'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-056
   company: Galois
@@ -3544,7 +3445,7 @@
     published per posting. A near-identical posting, DF61ADAF3A (2026-10-29),
     adds one bullet on formal methods for AI.
   posted: '2026-01-05'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-171
   company: GE Aerospace
@@ -3564,7 +3465,7 @@
     to requirements, architecture and functional correctness of flight
     systems. Expected to close around 2026-12-30.
   posted: '2026-10-22'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-057
   company: General Diffusion
@@ -3581,7 +3482,7 @@
     AI-proposed compute actions: machine-checkable safety invariants,
     refinement/semantic-equivalence validation of generated kernels, runtime
     monitors. Apply by email (careers@generaldiffusion.com).
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-412
   company: General Dynamics Mission Systems
@@ -3600,7 +3501,7 @@
     Idaho Scientific unit. Plans and runs simulation, regression, formal
     verification and emulation; FV experience is also preferred.
   posted: '2026-11-03'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-413
   company: General Dynamics Mission Systems
@@ -3619,7 +3520,7 @@
     Supports formal verification, including property, connectivity and
     equivalence checking.
   posted: '2026-09-17'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-414
   company: General Dynamics Mission Systems
@@ -3639,7 +3540,7 @@
     preferred. Folds the Scottsdale (hybrid) posting. Other requisitions:
     https://careers-gdms.icims.com/jobs/75739/advanced-asic-fpga-verification-engineer-%28sign-on-bonus-available%29/job.
   posted: '2026-10-22'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-280
   company: GlobalFoundries
@@ -3656,7 +3557,7 @@
   notes: >-
     Design manager for power-management IP in Pavia; FV understanding required.
   posted: '2026-10-29'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-415
   company: GlobalFoundries
@@ -3674,7 +3575,7 @@
     Summer 2027 internship; contributes to formal verification of foundation
     IP and analyses the results.
   posted: '2026-10-16'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-416
   company: GlobalFoundries
@@ -3694,7 +3595,7 @@
     Other requisitions:
     https://globalfoundries.wd1.myworkdayjobs.com/External/job/Netherlands/MTS---IP-Engineering_JR-2605517.
   posted: '2026-09-15'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-417
   company: GlobalFoundries
@@ -3711,7 +3612,7 @@
     FV is a nice-to-have: knowledge of formal verification techniques is
     preferred.
   posted: '2026-09-28'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-476
   company: GlobalFoundries
@@ -3729,24 +3630,7 @@
     FV is a nice-to-have: knowledge of formal verification tools and techniques
     is preferred. For new graduates.
   posted: '2026-07-20'
-  last_verified: 2026-12-03
-
-- id: FV-059
-  company: Google
-  role: ASIC Formal Verification Engineer, TPU Compute
-  category: hardware
-  url: https://www.google.com/about/careers/applications/jobs/results/93401021752976070-asic-formal-verification-engineer-tpu-compute
-  location: Sunnyvale, CA
-  remote: onsite
-  stack: [SystemVerilog, SVA, Jasper, VC Formal, Questa Formal]
-  domain: [hardware, AI accelerators]
-  seniority: senior
-  tags: [big-company]
-  compensation: USD 163,000–237,000 base + 15% bonus target + equity
-  notes: >-
-    The work includes formally proving floating-point adders and multipliers.
-    Requires 8 years of experience, although Google labels the level "Mid".
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-478
   company: Google
@@ -3764,7 +3648,7 @@
     Evolves Google's Rust verification tools with Lean and concurrent separation
     logic; 2 years of formal verification experience preferred.
   posted: '2026-11-10'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-479
   company: Google
@@ -3783,7 +3667,7 @@
     across Google (retitled 2026-11-19); Lean or Dafny experience is
     preferred.
   posted: '2026-11-12'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-561
   company: Google
@@ -3801,7 +3685,7 @@
     SVA and formal tools. Folds the same-title requisitions 94896832429073094 and
     84988172420686534.
   posted: '2026-10-27'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-562
   company: Google
@@ -3821,7 +3705,7 @@
     interactive theorem proving experience is required. The staff-level
     counterpart of FV-479.
   posted: '2026-11-19'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-172
   company: Google
@@ -3838,7 +3722,7 @@
     Leads formal property verification strategy and sign-off for Edge-AI SoC
     blocks; 8 years of formal verification required. Reposted under a new
     requisition on 2026-11-19.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-477
   company: Google
@@ -3857,7 +3741,7 @@
     formal and design verification. Reposted under a new requisition on
     2026-11-26 (the old one closed on 2026-11-28).
   posted: '2026-11-11'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-060
   company: Google
@@ -3874,7 +3758,7 @@
     Google's Israel team for custom server chips; pure FPV sign-off.
     Reposted under a new requisition on 2026-11-24.
   posted: '2026-11-24'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-607
   company: Google
@@ -3892,7 +3776,7 @@
     sequential RTL equivalence checking and builds solver-backed verification
     and RL harnesses for Gemini's RTL rewrites.
   posted: '2026-11-26'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-061
   company: Google DeepMind
@@ -3911,7 +3795,7 @@
     Requires a PhD or equivalent, 3 years with Lean and 3 years using AI agents.
     The work formalizes C/C++/Rust semantics and correctness specs in Lean with
     AI help, and builds infrastructure for proof search at scale.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-282
   company: Graphcore
@@ -3926,7 +3810,7 @@
   notes: >-
     Director of silicon verification in Bristol. First published 2025-12-10.
   posted: '2025-12-10'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-062
   company: Harmonic
@@ -3940,7 +3824,7 @@
   seniority: engineer
   notes: Customer-facing; scope properties, run proofs with Aristotle, diagnose failures.
   posted: '2026-08-13'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-063
   company: Harmonic
@@ -3957,7 +3841,7 @@
     for mathematical theorem proving behind Aristotle (Lean 4). Separate from
     the two Harmonic roles already on the board.
   posted: '2025-07-10'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-064
   company: Harmonic
@@ -3970,7 +3854,7 @@
   domain: [AI for mathematics, theorem proving]
   seniority: research-engineer
   posted: '2026-08-24'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-283
   company: Hewlett Packard Enterprise
@@ -3987,7 +3871,7 @@
   notes: >-
     Manager of networking-ASIC verification; USD 174,000–352,500.
   posted: '2026-09-16'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-284
   company: Hewlett Packard Enterprise
@@ -4004,7 +3888,7 @@
   notes: >-
     ASIC verification; USD 158,500–321,000.
   posted: '2026-10-08'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-285
   company: Hewlett Packard Enterprise
@@ -4023,7 +3907,7 @@
     requisitions:
     https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/VLSI-Logic-Design-Intern_1213411.
   posted: '2026-10-12'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-286
   company: Hewlett Packard Enterprise
@@ -4040,7 +3924,7 @@
   notes: >-
     FV is a nice-to-have. USD 153,500–310,500.
   posted: '2026-09-16'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-287
   company: Hewlett Packard Enterprise
@@ -4057,7 +3941,7 @@
   notes: >-
     FV is a nice-to-have. ASIC methodology; USD 174,000–352,500.
   posted: '2026-09-16'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-175
   company: Huawei (Hilbert Research Center, Dresden)
@@ -4075,7 +3959,7 @@
     focused on systems and formal methods. Evergreen: first published
     2023-02-01, still in the live feed.
   posted: '2023-02-01'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-288
   company: Huawei (Hilbert Research Center, Dresden)
@@ -4092,7 +3976,7 @@
     Web-engine and compiler work at the Dresden research centre, with
     formal-methods tooling in the duties. Same centre as FV-175.
   posted: '2026-08-04'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-176
   company: Huawei (Zurich Research Center)
@@ -4111,7 +3995,7 @@
     checking) so agent-proposed RTL edits are committed only once proven.
     Employment type: contract.
   posted: '2026-10-13'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-608
   company: Humboldt-Universität zu Berlin
@@ -4129,7 +4013,7 @@
     formalized mathematical reasoning and theorem proving is one of six
     possible directions; expertise in algebraic geometry is required. Ref
     DR/178/26. Deadline 2026-12-30.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-418
   company: IBM
@@ -4142,12 +4026,13 @@
   domain: [AI foundations, model inference]
   seniority: research-scientist
   tags: [big-company]
+  compensation: USD 150,000–188,000
   notes: >-
     Asks for a record of leading projects in compilers, programming languages,
     formal verification or similar, including proving properties of formal
     systems; POPL, PLDI and CAV are named venues.
   posted: '2026-06-02'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-290
   company: Imagination Technologies
@@ -4162,7 +4047,7 @@
   notes: >-
     FV is a nice-to-have. GPU IP in Bristol.
   posted: '2026-09-23'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-292
   company: Imagination Technologies
@@ -4178,7 +4063,7 @@
     FV is a nice-to-have. GPU IP. Re-advertised on 2026-11-30 as Staff
     (it was Principal).
   posted: '2026-06-11'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-293
   company: Imagination Technologies
@@ -4194,7 +4079,7 @@
     FV is a nice-to-have. GPU IP; folds the Hyderabad twin (502609). Other
     requisitions: https://careers.pageuppeople.com/774/cw/en/job/502609.
   posted: '2026-09-23'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-294
   company: Imagination Technologies
@@ -4209,7 +4094,7 @@
   notes: >-
     FV is a nice-to-have. GPU IP.
   posted: '2026-09-24'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-419
   company: Imagination Technologies
@@ -4225,7 +4110,7 @@
     FV is a nice-to-have: experience with computer-assisted proof or automated
     theorem provers is desired. Early-career and experienced applicants.
   posted: '2026-08-03'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-420
   company: Infineon Technologies
@@ -4242,24 +4127,7 @@
     Applying formal verification methodologies is part of the profile; the
     duties name formal verification among best-in-class methods.
   posted: '2026-11-06'
-  last_verified: 2026-12-03
-
-- id: FV-422
-  company: Infineon Technologies
-  role: Working Student - Digital Functional Verification (f/m/div)
-  category: hardware
-  url: https://jobs.infineon.com/careers/job/563808972249019
-  location: Dresden, Germany
-  remote: hybrid
-  stack: [UVM, formal verification, AI for verification]
-  domain: [IC verification]
-  seniority: intern
-  tags: [big-company]
-  notes: >-
-    Working-student role; researches formal verification and AI-based methods
-    for functional and formal verification.
-  posted: '2026-10-20'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-423
   company: Infineon Technologies
@@ -4275,7 +4143,7 @@
   notes: >-
     Develops UVM testbenches and formal verification environments.
   posted: '2026-10-06'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-424
   company: Infineon Technologies
@@ -4292,7 +4160,7 @@
     Expected expertise includes formal property checking and sequential
     equivalence, "knowing when formal beats simulation".
   posted: '2026-11-02'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-563
   company: Infineon Technologies
@@ -4309,7 +4177,7 @@
     Verification methodology role; one duty is to develop SystemVerilog
     assertions for formal verification.
   posted: '2026-11-17'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-480
   company: Inria (CASH team, Lyon)
@@ -4326,7 +4194,7 @@
   notes: >-
     Implements Rocq extensions for formal proof libraries (Liberabaci). 12
     months from 2027-02-01. Deadline 2026-12-10.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-526
   company: Inria (DEVINE team, Rennes)
@@ -4343,7 +4211,7 @@
   notes: >-
     With Mitsubishi Electric R&D Centre Europe, in the FRAIME project on AI and
     formal methods. Apply by 2026-12-31; starts 2027-02-01.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-527
   company: Inria (Startup Studio, Rennes)
@@ -4361,7 +4229,7 @@
     TimeCert, a verified real-time compiler written in Rocq that works with
     CompCert; interfaces with SMT solvers and proof assistants. Apply by
     2027-01-16.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-178
   company: Institute of Science and Technology Austria (ISTA)
@@ -4377,7 +4245,7 @@
     Foundational verification of realistic low-level code with Iris. PhD
     applicants go through the ISTA graduate school, whose deadline is
     2027-01-08; postdoc applications are rolling.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-068
   company: Intel
@@ -4392,7 +4260,7 @@
   tags: [big-company]
   notes: Intel Networking (Ethernet) team.
   posted: '2026-10-06'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-069
   company: Intel
@@ -4408,7 +4276,7 @@
   work_authorization: 'Position of Trust: extended background investigation required'
   compensation: USD 220,920–311,890
   posted: '2026-02-20'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-179
   company: Intel
@@ -4427,7 +4295,7 @@
     Despite the title, the description is a formal verification engineer role:
     model checking, equivalence checking, abstraction and formal proofs.
   posted: '2026-10-27'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-295
   company: Intel
@@ -4444,7 +4312,7 @@
   notes: >-
     Interconnect, cache and memory verification; USD 164,470–311,890.
   posted: '2026-07-16'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-609
   company: Intelligence Security Laboratories
@@ -4463,7 +4331,7 @@
     Lean, Rocq or Isabelle, is preferred. Owns the path from formal
     specification to RTL and works with the company's FV lead.
   posted: '2026-11-24'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-610
   company: Intelligence Security Laboratories
@@ -4482,7 +4350,7 @@
     firmware, protocols), writes and audits proofs, and leads FV contractors.
     Lean 4 preferred; 6+ years of FV.
   posted: '2026-11-24'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-481
   company: Invisible Technologies (Meridial)
@@ -4499,7 +4367,7 @@
     Contract AI-training work that turns mathematics into Lean 4. Posted under
     Invisible's Meridial brand.
   posted: '2025-12-12'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-528
   company: IT University of Copenhagen
@@ -4516,7 +4384,7 @@
     An algebraic theory combining compiler calculation with separation logic,
     implemented in a proof assistant. Supervisor Patrick Bahr; apply by
     2027-01-01, start 2027-04-01.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-070
   company: Jane Street
@@ -4530,7 +4398,7 @@
   seniority: engineer
   compensation: USD 250,000–300,000 (New York posting)
   notes: New team; no OCaml or functional programming experience required.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-297
   company: Jane Street
@@ -4548,7 +4416,7 @@
     requisitions. First published 2025-10-29. Other requisitions:
     https://www.janestreet.com/join-jane-street/apply/8213653002.
   posted: '2025-10-29'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-298
   company: Jane Street
@@ -4567,7 +4435,7 @@
     a formal methods team (FV-070). Other requisitions:
     https://www.janestreet.com/join-jane-street/apply/8922042002.
   posted: '2026-11-03'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-425
   company: Jane Street
@@ -4586,7 +4454,7 @@
     posting. Other requisitions:
     https://www.janestreet.com/join-jane-street/apply/8927083002.
   posted: '2026-11-09'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-299
   company: Jito Labs
@@ -4603,7 +4471,7 @@
     FV is a nice-to-have. Solana MEV infrastructure security; remote in the US
     or Europe.
   posted: '2026-10-02'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-071
   company: Johns Hopkins Applied Physics Laboratory
@@ -4619,7 +4487,7 @@
   compensation: USD 105,000–245,000
   notes: For PhD graduates (2027 start). Rolling applications.
   posted: '2026-09-01'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-301
   company: Johns Hopkins Applied Physics Laboratory
@@ -4637,7 +4505,7 @@
     FV is a nice-to-have. Internship for Bachelor's or Master's students (3.0
     GPA); US citizenship and an Interim Secret clearance by start.
   posted: '2026-10-26'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-529
   company: Johns Hopkins Applied Physics Laboratory
@@ -4655,7 +4523,7 @@
     Applies formal methods tools to software assurance; interactive theorem
     provers are preferred. The experienced counterpart of FV-071.
   posted: '2026-11-16'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-426
   company: JPMorganChase
@@ -4673,7 +4541,7 @@
     FV is a nice-to-have: formal verification tools (Coq, Isabelle, Lean,
     TLA+, Alloy, Z3) are preferred, depending on specialisation.
   posted: '2026-08-13'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-427
   company: JPMorganChase
@@ -4691,7 +4559,7 @@
     FV is a nice-to-have: formal verification tools are preferred; formal
     logic, solvers and neuro-symbolic approaches are among the research areas.
   posted: '2026-08-13'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-428
   company: JPMorganChase
@@ -4711,7 +4579,7 @@
     posting. Other requisitions:
     https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800615.
   posted: '2026-10-14'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-180
   company: Jump Trading
@@ -4727,7 +4595,7 @@
     Formal verification is a nice-to-have: a "bonus points" item in a
     simulation-based verification role on Jump's ASIC team.
   posted: '2026-09-18'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-530
   company: K2 Space
@@ -4745,7 +4613,7 @@
     Develops an end-to-end formal verification methodology, from RTL to layout
     (equivalence checking), for K2's satellite ASICs.
   posted: '2026-11-11'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-531
   company: K2 Space
@@ -4764,7 +4632,7 @@
     Seattle requisition. Other requisitions:
     https://job-boards.greenhouse.io/k2spacecorporation/jobs/5287999008.
   posted: '2026-06-30'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-532
   company: K2 Space
@@ -4783,7 +4651,7 @@
     Seattle requisition. Other requisitions:
     https://job-boards.greenhouse.io/k2spacecorporation/jobs/5287990008.
   posted: '2026-06-30'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-181
   company: Karlsruhe Institute of Technology (André Platzer group)
@@ -4799,7 +4667,7 @@
   notes: >-
     A standing group ad, last edited 2026-11-17, with no dated vacancy.
     Requires a strong background in logic, theorem proving or formal methods.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-183
   company: Kry10
@@ -4835,7 +4703,7 @@
     verified countermeasures, building on HolBA. Supervisor Hamed Nemati; ref
     PA-2026-4174. Deadline 2027-01-29.
   posted: '2026-12-03'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-639
   company: KTH Royal Institute of Technology
@@ -4853,7 +4721,7 @@
     Lean) is a merit. Supervisor Marco Chiesa; ref PA-2026-4002. Deadline
     2027-01-15.
   posted: '2026-12-03'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-564
   company: LambdaClass
@@ -4869,7 +4737,7 @@
     Listed under "Work with us" on LambdaClass's home page with no separate job
     description; apply by email to hello@lambdaclass.com. Evergreen: listed
     since at least July 2026.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-534
   company: Lattice Semiconductor
@@ -4885,7 +4753,7 @@
     Verifies design blocks with assertion-based and formal verification among
     other methods. Folds the India requisition R-101078.
   posted: '2026-06-16'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-535
   company: Lattice Semiconductor
@@ -4901,7 +4769,7 @@
     FV is a nice-to-have: SystemVerilog Assertions and formal verification are
     preferred.
   posted: '2026-09-23'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-593
   company: Lattice Semiconductor
@@ -4918,7 +4786,7 @@
     The entry-level counterpart of FV-534: verifies blocks with assertion-based
     and formal verification among other methods. 0–2 years.
   posted: '2026-11-25'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-594
   company: Lightmatter
@@ -4937,7 +4805,7 @@
     the Mountain View posting. Other requisitions:
     https://job-boards.greenhouse.io/lightmatter/jobs/5474684008.
   posted: '2026-11-24'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-429
   company: LMU Munich (Software and Computational Systems Lab)
@@ -4953,7 +4821,7 @@
   notes: >-
     Dirk Beyer's group; two standing doctoral calls, rolling, apply by email.
     Remote work by prior agreement.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-072
   company: LUBIS EDA
@@ -4967,7 +4835,7 @@
   seniority: engineer
   notes: Formal verification consultancy for clients' RTL.
   posted: '2026-03-23'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-073
   company: LUBIS EDA
@@ -4980,7 +4848,7 @@
   domain: [hardware, EDA services]
   seniority: senior
   posted: '2026-05-20'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-074
   company: LUBIS EDA
@@ -4996,7 +4864,7 @@
     Leads a team of 10–15 formal verification engineers. This is a people and
     customer management role.
   posted: '2026-09-23'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-185
   company: LUBIS EDA
@@ -5013,7 +4881,7 @@
     consulting business and its Verification Managers, rather than doing
     verification hands-on.
   posted: '2026-09-23'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-430
   company: Lucid Computing
@@ -5029,7 +4897,7 @@
   notes: >-
     FV is a nice-to-have: "Formal methods or verification tooling" is a bonus.
   posted: '2026-08-07'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-483
   company: Lumilens
@@ -5046,7 +4914,7 @@
     requisition:
     https://jobs.ashbyhq.com/lumilens/b6a08465-22c2-4df7-833f-db4d751568c0.
   posted: '2026-06-24'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-536
   company: Lumilens
@@ -5062,7 +4930,7 @@
     FV is a nice-to-have: formal verification for control and interlock logic,
     as in FV-483.
   posted: '2026-07-06'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-611
   company: Lund University
@@ -5079,7 +4947,7 @@
     machine-verifiable proofs. Two years, starting September 2027. Ref
     PA2026/3472. Deadline 2027-01-22.
   posted: '2026-11-27'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-075
   company: Marvell
@@ -5094,7 +4962,7 @@
   tags: [big-company]
   notes: CAD role owning company-wide RTL-to-gate and gate-to-gate equivalence checking flows.
   posted: '2026-10-14'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-302
   company: Marvell
@@ -5112,7 +4980,7 @@
     CAD role building agentic AI flows for ASIC design verification; formal
     verification experience required.
   posted: '2026-09-28'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-076
   company: Math, Inc.
@@ -5129,7 +4997,7 @@
     software (C semantics, the Linux kernel, WireGuard, with refinement proofs
     in Lean); a general application form asks what you want to work on and for
     links to your work. Location and remote policy are not stated.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-077
   company: Mathlib Initiative
@@ -5146,7 +5014,7 @@
     contract reviewers and a part-time autoformalization expert on the Formal
     Frontier team. Successful applicants usually already contribute to major
     formal-math libraries. The published contact is info@mathlib-initiative.org.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-078
   company: MatX
@@ -5164,7 +5032,7 @@
     Combines RTL model checking with HDL embeddings in interactive theorem
     provers and machine-checked compiler-lowering proofs.
   posted: '2026-05-19'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-186
   company: MatX
@@ -5184,7 +5052,7 @@
     verified-compiler experience are bonuses. Formal is one of four areas of
     the job.
   posted: '2026-10-23'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-304
   company: MatX
@@ -5202,7 +5070,7 @@
     FV is a nice-to-have; a separate MatX team does the FV. Differential testing
     of RTL against the simulator in Rust.
   posted: '2026-04-13'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-187
   company: Max Planck Institute for Software Systems (MPI-SWS)
@@ -5217,7 +5085,7 @@
   notes: >-
     A standing postdoc call that names programming languages and verification
     first; not a project-specific ad. Rolling.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-188
   company: MediaTek
@@ -5235,7 +5103,7 @@
     abstraction and state-space reduction; 8+ years of experience. The
     requisition dates from 2025-03-25 and was republished on 2025-11-18.
   posted: '2025-11-18'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-305
   company: MediaTek
@@ -5252,7 +5120,7 @@
     GPU and DSP IP verification in Hsinchu, with exploring formal technology
     among the duties.
   posted: '2026-11-02'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-306
   company: MediaTek
@@ -5268,7 +5136,7 @@
   notes: >-
     2027 campus hire in Singapore; formal verification is one of the DV duties.
   posted: '2026-08-25'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-307
   company: MediaTek
@@ -5285,7 +5153,7 @@
     Builds AI tooling for chip design, including formal testbench generation; FV
     knowledge required.
   posted: '2026-03-17'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-308
   company: MediaTek
@@ -5302,7 +5170,7 @@
     FV is a nice-to-have (assertions and formal verification, optional).
     Data-centre SerDes and SoC DV in Hsinchu.
   posted: '2026-02-23'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-149
   company: Mercor
@@ -5323,7 +5191,7 @@
     posting no longer states an hourly rate (it said USD 60–80 until
     2026-11-30). Unlike Mercor's Lean listing, it names no proof assistant.
   posted: '2026-02-27'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-484
   company: Mercor
@@ -5341,7 +5209,7 @@
     Writes, checks and repairs formal proofs in Lean, Coq or Isabelle for an
     unnamed AI lab.
   posted: '2026-11-09'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-189
   company: Meta
@@ -5360,7 +5228,7 @@
     X-prop, connectivity); 5+ years of formal verification. Bangalore is a
     separate requisition, 873697069067092, posted 2026-10-05.
   posted: '2026-10-20'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-309
   company: Meta
@@ -5377,7 +5245,7 @@
   notes: >-
     DFT verification for data-centre ASICs, with formal proofs of DFT logic.
   posted: '2026-10-13'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-311
   company: Meta
@@ -5395,7 +5263,7 @@
     Reality Labs accelerators; formal is one of the options the verification
     strategy draws on.
   posted: '2026-11-03'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-312
   company: Meta
@@ -5414,7 +5282,7 @@
     2026-09-02). Other requisitions:
     https://www.metacareers.com/profile/job_details/1489379243208886.
   posted: '2026-10-19'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-537
   company: Meta
@@ -5432,7 +5300,7 @@
     FV is a nice-to-have: formal is a preferred area, and the team uses formal
     and emulation alongside simulation.
   posted: '2026-07-02'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-640
   company: micro1
@@ -5452,7 +5320,7 @@
     and https://jobs.micro1.ai/post/16a30c0f-7cb0-4587-82e1-0de5c2762cd7.
     Recruiters (Weekday AI, OpenTrain AI) repost the same gigs unnamed.
   posted: '2026-11-23'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-432
   company: Microchip Technology
@@ -5471,7 +5339,7 @@
     same-text req R2774-25. Other requisitions:
     https://microchiphr.wd5.myworkdayjobs.com/External/job/AZ---Chandler/Technical-Staff-Engineer---Verification_R2774-25.
   posted: '2026-08-26'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-433
   company: Microchip Technology
@@ -5487,7 +5355,7 @@
   notes: >-
     Expertise in formal verification methodologies is required.
   posted: '2026-08-13'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-434
   company: Microchip Technology
@@ -5503,7 +5371,7 @@
   notes: >-
     Formal verification methodologies are required; 2+ years of experience.
   posted: '2026-08-13'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-435
   company: Microchip Technology
@@ -5520,7 +5388,7 @@
     Verifies designs with assertion-based and formal verification; JasperGold
     or VC Formal is preferred.
   posted: '2026-06-17'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-313
   company: Micron
@@ -5538,7 +5406,7 @@
     FV is a nice-to-have. Memory and storage controller ASICs; USD
     186,000–407,000.
   posted: '2026-09-24'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-436
   company: Micron
@@ -5557,7 +5425,7 @@
     text. Other requisitions:
     https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Principal-Engineer--HBM-Design-Verification_JR109967.
   posted: '2026-09-30'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-485
   company: Micron
@@ -5575,7 +5443,7 @@
     Owns formal equivalence checking (LEC) and low-power formal signoff for HBM
     SoC physical design.
   posted: '2026-11-12'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-641
   company: Micron
@@ -5591,7 +5459,7 @@
   notes: >-
     FV is a nice-to-have: formal verification experience is preferred.
   posted: '2026-11-27'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-080
   company: Microsoft
@@ -5608,7 +5476,7 @@
     Req 200049580. FoSSE team works on code migration, translation and static
     analysis "using AI and formal methods".
   posted: '2026-08-20'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-082
   company: Microsoft
@@ -5623,7 +5491,7 @@
   tags: [big-company]
   work_authorization: 'Export-controlled information: proof of citizenship/residency for eligibility assessment; Microsoft Cloud Background Check'
   posted: '2026-10-15'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-086
   company: Microsoft
@@ -5640,7 +5508,7 @@
     Req 200063310 (posting title is just "Senior Software Engineer"). Same team
     as req 200063311.
   posted: '2026-10-23'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-314
   company: Microsoft
@@ -5659,7 +5527,7 @@
     Microsoft silicon DV; export-control eligibility required; three days a week
     in the office.
   posted: '2026-10-12'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-317
   company: Microsoft
@@ -5677,7 +5545,7 @@
   notes: >-
     FV is a nice-to-have. Export-control eligibility required.
   posted: '2026-10-16'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-318
   company: Microsoft
@@ -5695,7 +5563,7 @@
     FV is a nice-to-have. Research internship on foundation models and agents
     (Applied Sciences Group).
   posted: '2026-11-02'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-565
   company: Microsoft
@@ -5714,7 +5582,7 @@
     FV is a nice-to-have: hands-on formal property verification and formal
     verification of data-path designs are preferred.
   posted: '2026-11-16'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-612
   company: Microsoft
@@ -5732,7 +5600,7 @@
     CoreAI team as FV-084 and FV-086 (Verus-backed specification extraction).
     Onsite at least 3 days a week.
   posted: '2026-11-28'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-642
   company: Microsoft
@@ -5752,7 +5620,7 @@
     side-channel analysis. SVA or formal verification preferred. Three days a
     week in the office.
   posted: '2026-12-01'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-319
   company: Mirafra Technologies
@@ -5767,7 +5635,7 @@
   notes: >-
     Hardware services firm; the role sits in a modal on the careers page with no
     per-job URL. Hyderabad only; a Bengaluru LinkedIn card was not confirmed.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-087
   company: Mistral AI
@@ -5784,7 +5652,7 @@
     software-verification datasets, evaluators and benchmarks. RL from Lean
     verifiable rewards is a plus. The posting does not state a workplace type.
   posted: '2026-10-20'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-566
   company: MIT CSAIL (FLAME lab)
@@ -5802,7 +5670,7 @@
     hardware-software contracts. Rolling; apply through the form on the lab's
     page (announced on TYPES-announce 2026-11-18).
   posted: '2026-11-18'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-567
   company: Mitsubishi Electric R&D Centre Europe (MERCE)
@@ -5820,22 +5688,7 @@
     Combines LLMs with model checkers and SMT solvers to formalize and verify
     business procedures. Six months from February or March 2027 (ref INSIN063).
   posted: '2026-10-02'
-  last_verified: 2026-12-03
-
-- id: FV-088
-  company: Mobileye
-  role: Experienced Formal Verification Engineer
-  category: hardware
-  url: https://careers.mobileye.com/jobs/formal-verification-engineer/422fa926-abc4-4da0-ba57-57ad102f2754
-  location: Haifa, Israel
-  remote: hybrid
-  stack: [JasperGold, SystemVerilog]
-  domain: [hardware, automotive, autonomous driving]
-  seniority: senior
-  tags: [big-company]
-  notes: Automated Driving Hardware group; 5+ years of formal verification experience required.
-  posted: '2024-03-25'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-320
   company: Mysten Labs
@@ -5851,7 +5704,7 @@
   notes: >-
     FV is a nice-to-have. DeFi security on Sui; remote in the US or Canada.
   posted: '2026-09-23'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-321
   company: Mythic
@@ -5866,7 +5719,7 @@
   notes: >-
     FV is a nice-to-have. Evergreen: first published 2025-10-08.
   posted: '2025-10-08'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-322
   company: Mythic
@@ -5881,7 +5734,7 @@
   notes: >-
     FV is a nice-to-have. First published 2025-12-12.
   posted: '2025-12-12'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-089
   company: National University of Singapore
@@ -5915,7 +5768,7 @@
     FV is a nice-to-have: formal verification and low-power formal flows are
     preferred.
   posted: '2026-08-04'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-437
   company: Neurophos
@@ -5931,7 +5784,7 @@
     Owns testbench architecture, formal verification and coverage; 8–15 years
     of experience.
   posted: '2026-09-16'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-323
   company: Normal Computing
@@ -5947,7 +5800,7 @@
   notes: >-
     USD 200,000–400,000 plus equity.
   posted: '2026-08-10'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-324
   company: Normal Computing
@@ -5963,7 +5816,7 @@
   notes: >-
     RTL lead for AI ASICs; USD 274,000–350,000 plus equity.
   posted: '2026-10-29'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-325
   company: Normal Computing
@@ -5979,7 +5832,7 @@
   notes: >-
     FV is a nice-to-have. USD 200,000–400,000 plus equity.
   posted: '2026-07-15'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-539
   company: Normal Computing
@@ -5996,7 +5849,7 @@
     Owns the FV tools and methodology: property verification, C-to-RTL and
     RTL-to-gate equivalence. Lean experience is a bonus.
   posted: '2026-11-17'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-212
   company: Northeastern University
@@ -6018,7 +5871,7 @@
     Research Laboratory (PRL), which hopes to grow through this search. Review
     starts 2026-11-15 and runs until the posts are filled.
   posted: '2026-09-24'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-613
   company: NTT DATA AIVista
@@ -6037,7 +5890,7 @@
     development; hands-on experience with a proof assistant, model checker or
     similar is required. NTT DATA subsidiary.
   posted: '2026-11-24'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-614
   company: NTT DATA AIVista
@@ -6055,7 +5908,7 @@
     taking formal specifications, autoformalization or verification methods
     into production.
   posted: '2026-11-22'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-090
   company: Nuvacore
@@ -6072,7 +5925,7 @@
     CPU startup; Senior (4+ yrs) to Principal (15+ yrs); cache coherence, memory
     consistency, speculation. Theorem proving listed as a plus.
   posted: '2026-09-18'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-326
   company: Nuvacore
@@ -6089,7 +5942,7 @@
     New-college-grad CPU design and verification role with formal methods in the
     duties.
   posted: '2026-09-30'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-327
   company: Nuvacore
@@ -6105,7 +5958,7 @@
   notes: >-
     FV is a nice-to-have. CPU fabric and interconnect verification.
   posted: '2026-09-18'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-328
   company: Nuvacore
@@ -6121,7 +5974,7 @@
   notes: >-
     FV is a nice-to-have. x86 CPU verification.
   posted: '2026-09-18'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-091
   company: NVIDIA
@@ -6139,7 +5992,7 @@
     lowerings, using AI and semantic verification. A strong formal-methods
     background (preferably a PhD) is expected.
   posted: '2026-10-20'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-093
   company: NVIDIA
@@ -6152,9 +6005,9 @@
   domain: [hardware, GPU, CPU]
   seniority: engineer
   tags: [big-company]
-  compensation: USD 100,000–166,750 (L1) / 116,000–189,750 (L2) base + equity
+  compensation: USD 97,500–195,000 (L1) / 116,250–227,500 (L2) base + equity
   posted: '2026-10-06'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-094
   company: NVIDIA
@@ -6172,7 +6025,7 @@
     Tegra user-mode compute drivers, and defines a company-wide formal
     verification process.
   posted: '2026-09-21'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-096
   company: NVIDIA
@@ -6191,7 +6044,7 @@
     requisitions are open, JR2012478 and JR2012546 (remote US and remote
     Canada).
   posted: '2026-07-06'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-097
   company: NVIDIA
@@ -6210,7 +6063,7 @@
     synthesis to design and verify secure hardware and software, including
     building and checking proofs.
   posted: '2026-10-22'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-190
   company: NVIDIA
@@ -6229,7 +6082,7 @@
     equivalence checking) and LLM agents around them, rather than applying
     formal to designs.
   posted: '2026-10-30'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-329
   company: NVIDIA
@@ -6246,7 +6099,7 @@
   notes: >-
     Architect for the Halos core and robotics platform.
   posted: '2026-10-30'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-330
   company: NVIDIA
@@ -6263,23 +6116,7 @@
     Automotive PCIe/NVMe driver team in Bengaluru; Workday also lists India
     remote.
   posted: '2026-09-02'
-  last_verified: 2026-12-03
-
-- id: FV-331
-  company: NVIDIA
-  role: Senior System Software Engineer - DRIVEOS Platform Team
-  category: software
-  url: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-System-Software-Engineer---DRIVEOS-Platform-Team_JR2014621
-  location: Bengaluru, India
-  remote: onsite
-  stack: [TLA+, Ada/SPARK]
-  domain: [automotive]
-  seniority: senior
-  tags: [big-company]
-  notes: >-
-    DRIVE OS platform team in Bengaluru.
-  posted: '2026-09-02'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-332
   company: NVIDIA
@@ -6292,13 +6129,13 @@
   domain: [automotive and robotics safety (ISO 26262, ISO 21434)]
   seniority: senior
   tags: [big-company]
-  compensation: USD 184,000–287,500 (L4); 224,000–356,500 (L5)
+  compensation: USD 187,500–364,000 (L4); 232,500–442,000 (L5)
   notes: >-
     Halos safety platform for automotive and robotics. The same role is posted
     as JR2021313, JR2021341, JR2021297 (Santa Clara) and JR2025421 (Bengaluru,
     2026-09-29); fold them.
   posted: '2026-10-30'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-334
   company: NVIDIA
@@ -6315,7 +6152,7 @@
   notes: >-
     FV is a nice-to-have. 2027 systems software internships in Santa Clara.
   posted: '2026-10-30'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-336
   company: NVIDIA
@@ -6333,7 +6170,7 @@
     FV is a nice-to-have. Agentic compiler systems (LLVM/MLIR); US remote
     possible.
   posted: '2026-11-03'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-337
   company: NVIDIA
@@ -6350,7 +6187,7 @@
   notes: >-
     FV is a nice-to-have. GPU firmware security.
   posted: '2026-10-30'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-338
   company: NVIDIA
@@ -6367,7 +6204,7 @@
   notes: >-
     FV is a nice-to-have. RTOS and virtualization security; US remote possible.
   posted: '2026-10-30'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-339
   company: NVIDIA
@@ -6383,7 +6220,7 @@
   notes: >-
     FV is a nice-to-have. Functional-safety engineer for Halos in Bengaluru.
   posted: '2026-09-29'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-595
   company: NVIDIA
@@ -6401,7 +6238,7 @@
     Uses formal verification to prove the correctness of hardware designs; for
     new graduates. Counted over the cap since 2026-11-02; NVIDIA has a free
     slot after today's re-check.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-615
   company: NVIDIA
@@ -6421,7 +6258,7 @@
     required. The text says applications are accepted at least until
     2026-11-29; Workday still accepts them.
   posted: '2026-11-25'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-340
   company: NXP Semiconductors
@@ -6437,7 +6274,7 @@
   notes: >-
     PMIC digital-control verification in Chandler.
   posted: '2026-09-16'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-341
   company: NXP Semiconductors
@@ -6453,7 +6290,7 @@
   notes: >-
     Principal digital verification for automotive and secure ICs in Gratkorn.
   posted: '2026-09-02'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-342
   company: NXP Semiconductors
@@ -6469,7 +6306,7 @@
   notes: >-
     Digital IP design internship in Toulouse.
   posted: '2026-10-05'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-343
   company: NXP Semiconductors
@@ -6486,7 +6323,7 @@
     Engineering internship on automotive SoC interconnect verification in
     Toulouse.
   posted: '2026-10-05'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-344
   company: NXP Semiconductors
@@ -6504,7 +6341,7 @@
     which share one text. Other requisitions:
     https://nxp.myworkdayjobs.com/careers/job/Austin-Oakhill-Office/Senior-Verification-Engineer_R-10066102.
   posted: '2026-10-13'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-098
   company: Oath Technologies
@@ -6522,7 +6359,7 @@
     or a record of moving formal methods into deployed systems. Hiring runs
     through Convergent Research's board.
   posted: '2026-09-09'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-487
   company: OLIX
@@ -6540,7 +6377,7 @@
     Applies property checking, assertions and equivalence checking; deep Jasper
     formal experience is a plus.
   posted: '2026-06-08'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-540
   company: onsemi
@@ -6557,7 +6394,7 @@
     Combines simulation with advanced formal techniques on a RISC-V CPU IP team;
     formal verification experience is required.
   posted: '2026-09-03'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-541
   company: onsemi
@@ -6574,7 +6411,7 @@
     SoC verification lead; one duty is to apply formal verification techniques
     where appropriate.
   posted: '2026-06-18'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-542
   company: onsemi
@@ -6592,7 +6429,7 @@
     advantageous. Folds twin requisition 2506066. Other requisitions:
     https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506066.
   posted: '2026-09-07'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-346
   company: OpenAI
@@ -6611,7 +6448,7 @@
     FV is a nice-to-have. The 2026-11-02 rule names OpenAI chip design as now in
     scope; export-control status may apply.
   posted: '2026-09-11'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-347
   company: OpenAI
@@ -6629,7 +6466,7 @@
   notes: >-
     FV is a nice-to-have. Export-control status may apply.
   posted: '2026-09-08'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-569
   company: Openchip & Software Technologies
@@ -6645,7 +6482,7 @@
     Defines and leads the formal verification strategy for CPU, NoC, memory
     controller and cache blocks; 5+ years of formal verification. The board
     shows no posting date.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-570
   company: Openchip & Software Technologies
@@ -6660,7 +6497,7 @@
   notes: >-
     Formal verification experience is a required skill; 15+ years of
     verification.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-571
   company: Openchip & Software Technologies
@@ -6676,7 +6513,7 @@
     Formal verification experience is a required qualification. Folds the
     Barcelona "Functional Verification Engineer" posting. Other requisitions:
     https://openchip.factorial.com/job_posting/functional-verification-engineer-204832.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-348
   company: OpenZeppelin
@@ -6692,13 +6529,13 @@
     FV is a nice-to-have. Evergreen: first published 2021-01-05. Remote
     worldwide.
   posted: '2021-01-05'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-350
   company: Oracle (OCI)
   role: Director, Core Infrastructure Engineering - OCI Planning & Capacity
   category: software
-  url: https://careers.oracle.com/en/sites/jobsearch/job/348599
+  url: https://careers.oracle.com/en/sites/jobsearch/job/350949
   location: Nashville, TN
   remote: onsite
   stack: [distributed systems, formal verification]
@@ -6708,10 +6545,10 @@
   compensation: USD 169,800–355,400
   notes: >-
     Management of OCI core infrastructure teams that are expected to use formal
-    verification. Folds 342865, 346021 and 350949 (Nashville, posted
-    2026-11-18).
+    verification. Requisition 350949 (Nashville, posted 2026-11-18) replaces
+    348599, which closed by 2026-12-07; folds 346021 (Seattle).
   posted: '2026-10-28'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-351
   company: Oracle (OCI)
@@ -6735,7 +6572,7 @@
     351216 (Nashville, posted 2026-11-23), 351907 (Nashville, posted
     2026-11-30) and 352090 (Bengaluru, posted 2026-12-01).
   posted: '2026-10-27'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-352
   company: Oracle (OCI)
@@ -6751,7 +6588,7 @@
   notes: >-
     FV is a nice-to-have. OCI network telemetry in Bengaluru.
   posted: '2026-10-19'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-353
   company: Oracle (OCI)
@@ -6770,7 +6607,7 @@
     requisitions 347415 and 347416 were unposted by 2026-11-22; this Nashville
     twin is still open.
   posted: '2026-10-14'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-488
   company: Palo Alto Networks
@@ -6789,7 +6626,7 @@
     Designers verify their blocks with simulation, emulation and formal
     methods; formal-verification ownership is preferred.
   posted: '2026-11-09'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-489
   company: Palo Alto Networks
@@ -6808,7 +6645,7 @@
     FV is a nice-to-have: formal verification (e.g. VC Formal) applied to FPGA
     module verification.
   posted: '2026-11-09'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-596
   company: Palo Alto Networks
@@ -6827,7 +6664,7 @@
     Plans verification across simulation, emulation and formal; formal property
     verification is preferred. Four office days a week.
   posted: '2026-11-23'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-643
   company: Peraton
@@ -6840,14 +6677,14 @@
   domain: [cybersecurity, compilers, defence]
   seniority: research-scientist
   tags: [big-company]
-  work_authorization: US citizen; TS/SCI clearance required
+  work_authorization: US citizen, able to obtain TS/SCI clearance
   compensation: USD 135,000–216,000
   notes: >-
     Peraton Labs research in programming languages, compilers and formal
     verification for cyber; interactive theorem provers (Lean, Coq/Rocq, ACL2),
     SMT and TLA+ or Alloy are required. MS plus 3 years or a PhD.
   posted: '2026-11-19'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-616
   company: pereq
@@ -6863,7 +6700,7 @@
     Formerly Cryspen. A standing call for engineers (CV and statement by
     email) that names no specific role; the company builds hax (Rust to
     Lean/F*) and verified cryptography.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-491
   company: Positron AI
@@ -6879,7 +6716,7 @@
   compensation: USD 200,000–300,000
   notes: FV is a nice-to-have, for property checking and design assertions.
   posted: '2026-09-29'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-490
   company: Positron AI
@@ -6898,7 +6735,7 @@
     Restored on 2026-11-30 with this twin requisition after the posting it
     pointed at (fc5a0002) closed.
   posted: '2026-07-31'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-100
   company: Pramaana Labs
@@ -6915,7 +6752,7 @@
     the formal-methods engineers. The posting says prior formal verification
     experience is not required.
   posted: '2026-10-26'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-101
   company: Pramaana Labs
@@ -6932,7 +6769,7 @@
     and benchmarks. Includes designing harnesses for autoformalization and
     prover systems.
   posted: '2026-09-23'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-102
   company: Pramaana Labs
@@ -6949,7 +6786,7 @@
     autoformalizer and prover. Works with formal-methods experts on whether
     model outputs are faithful to the source.
   posted: '2026-10-26'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-103
   company: Pramaana Labs
@@ -6967,7 +6804,7 @@
     model". This role scales RLVR with the Lean kernel as reward and pushes
     autoformalization and proof search.
   posted: '2026-08-24'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-191
   company: Pramaana Labs
@@ -6984,7 +6821,7 @@
     output to proof viewers. Asks for QA or LLM-evaluation experience, not
     formal verification.
   posted: '2026-10-22'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-354
   company: Pramaana Labs
@@ -7001,7 +6838,7 @@
     legal, tax and other regulated workflows. Same employer as FV-100 to FV-103
     and FV-191.
   posted: '2026-11-04'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-356
   company: Prover Technology
@@ -7018,7 +6855,7 @@
     for railway signalling. Apply by email (jobs@prover.com). Same employer as
     FV-192.
   posted: '2026-03-10'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-192
   company: Prover Technology
@@ -7037,7 +6874,7 @@
     needed. Evergreen: first published 2023-03-18 as "Formal methods developer
     – rail and metro", retitled 2026-11-17.
   posted: '2023-03-18'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-572
   company: Pure Silicon Solutions
@@ -7053,7 +6890,7 @@
     Architects and drives formal verification methodology across IP, subsystem
     and SoC designs for a formal sign-off services firm. Apply by email to
     jobs@puresiliconsolutions.com; the page gives no date.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-105
   company: Qualcomm
@@ -7070,7 +6907,7 @@
     Requires 2+ years of FV experience. DPV and C2RTL/RTL2RTL sequential
     equivalence experience is a plus.
   posted: '2026-09-04'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-106
   company: Qualcomm
@@ -7086,7 +6923,7 @@
   compensation: USD 203,700–305,500
   notes: Adreno GPU.
   posted: '2026-09-17'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-194
   company: Qualcomm
@@ -7104,7 +6941,7 @@
     apps, convergence strategies and methodology work; 2+ years of formal
     verification.
   posted: '2026-09-28'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-439
   company: Qualcomm
@@ -7121,7 +6958,7 @@
     Architects and deploys formal verification flows (property, equivalence
     and model checking) and evaluates formal tools.
   posted: '2026-09-24'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-104
   company: Qualcomm
@@ -7142,7 +6979,7 @@
     requisition. Other requisitions:
     https://careers.qualcomm.com/careers/job/446720393657.
   posted: '2026-09-17'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-358
   company: Quantinuum
@@ -7158,7 +6995,7 @@
     FV is a nice-to-have. A new Cambridge requisition, separate from FV-107
     (Broomfield).
   posted: '2026-11-04'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-195
   company: Queen's University (CritLab)
@@ -7193,7 +7030,7 @@
     FV is a nice-to-have: formal verification or contract static analysis
     (Certora, Halmos, Slither) as a bonus.
   posted: '2026-11-17'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-644
   company: Rambus
@@ -7210,7 +7047,7 @@
     verification. Folds the twin requisition
     https://careers-rambus.icims.com/jobs/22999/job (posted 2026-07-30).
   posted: '2026-11-04'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-359
   company: Reasonable AI
@@ -7226,7 +7063,7 @@
     Works with partner engineering teams on verification deployments (Verus,
     Dafny, Viper, TLA+, Lean, Rocq, Isabelle).
   posted: '2026-06-03'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-360
   company: Reasonable AI
@@ -7244,7 +7081,7 @@
     The UK-only and US talent-pool postings it used to fold were taken down
     by 2026-11-18.
   posted: '2026-04-14'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-440
   company: Reasonable AI
@@ -7262,7 +7099,7 @@
     work in machine learning and formal verification; open-source Lean, Dafny
     or Verus work is a bonus.
   posted: '2026-11-09'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-493
   company: Reasonable AI
@@ -7278,7 +7115,7 @@
     Builds the SFT and RL training and evaluation pipeline for formal
     verification of software. A separate role from FV-360.
   posted: '2026-11-12'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-554
   company: Reasonable AI
@@ -7298,25 +7135,7 @@
     research career focused on FV, or deep industry FV tooling experience.
     Submitted in issue #48.
   posted: '2026-11-18'
-  last_verified: 2026-12-03
-
-- id: FV-441
-  company: Renesas Electronics
-  role: Senior Digital Verification Engineer
-  category: hardware
-  url: https://jobs.smartrecruiters.com/RenesasElectronics/744000162463024
-  location: Athens (Kallithea), Greece
-  remote: onsite
-  stack: [UVM, SVA, formal verification]
-  domain: [mixed-signal and power ICs]
-  seniority: senior
-  tags: [big-company]
-  compensation: EUR 35,000–47,000
-  notes: >-
-    Uses constrained-random testing, SVA and formal methods to prove design
-    correctness.
-  posted: '2026-08-25'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-442
   company: Renesas Electronics
@@ -7333,24 +7152,7 @@
     Designs assertion-based and formal verification test scenarios; SVA or FV
     experience is a plus.
   posted: '2026-10-20'
-  last_verified: 2026-12-03
-
-- id: FV-444
-  company: Renesas Electronics
-  role: Senior Staff Digital Verification Engineer (f/m/d)
-  category: hardware
-  url: https://jobs.smartrecruiters.com/RenesasElectronics/744000136747860
-  location: Dresden, Germany
-  remote: onsite
-  stack: [SVA, formal verification, UVM, AMS]
-  domain: [mixed-signal ICs]
-  seniority: senior
-  tags: [big-company]
-  notes: >-
-    Mainly UVM and AMS verification; at least basic formal verification and
-    SVA knowledge is required.
-  posted: '2026-07-09'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-445
   company: Renesas Electronics
@@ -7367,7 +7169,7 @@
     FV is a nice-to-have: formal verification with JasperGold or VC Formal is
     preferred. The posting is in Japanese; 3+ years of experience.
   posted: '2026-09-18'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-573
   company: Renesas Electronics
@@ -7385,7 +7187,7 @@
     value and drives its adoption; property checking and X-propagation with
     JasperGold are preferred.
   posted: '2026-11-13'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-108
   company: Resolution
@@ -7406,7 +7208,7 @@
     scale. The posting says the job is mostly not writing Lean by hand. Based in
     Berkeley; remote only in exceptional cases.
   posted: '2026-10-06'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-361
   company: Resolution
@@ -7425,7 +7227,7 @@
     track builds autoformalization tooling. Same employer as FV-108; Resolution
     sponsors visas for relocation to Berkeley.
   posted: '2026-06-27'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-362
   company: River AI
@@ -7441,7 +7243,7 @@
   notes: >-
     AI hardware DV; USD 200,000–420,000.
   posted: '2026-05-15'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-363
   company: Riverlane
@@ -7457,7 +7259,7 @@
   notes: >-
     FV is a nice-to-have. Quantum error-correction hardware; GBP 60,000–88,000.
   posted: '2026-02-04'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-494
   company: Riverlane
@@ -7473,26 +7275,7 @@
   notes: >-
     FV is a nice-to-have. The staff-level sibling of FV-363.
   posted: '2026-02-03'
-  last_verified: 2026-12-03
-
-- id: FV-197
-  company: Riverside Research
-  role: Research Scientist – Cryptography
-  category: software
-  url: https://careers-riversideresearch.icims.com/jobs/4383/research-scientist-%e2%80%93-cryptography/job
-  location: Lexington, MA
-  remote: onsite
-  stack: [Rust]
-  domain: [cryptography, security]
-  seniority: research-scientist
-  work_authorization: US citizenship required; must obtain and keep a US security clearance
-  compensation: USD 120,000–180,000
-  notes: >-
-    Designs cryptographic protocols and proves their security, alongside
-    Riverside's formal methods researchers. Experience formally verifying
-    cryptographic implementations is a nice-to-have.
-  posted: '2026-09-17'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-365
   company: RTX (Raytheon)
@@ -7510,7 +7293,7 @@
   notes: >-
     FV is a nice-to-have. Defence FPGA firmware verification. Same Workday tenant as RTX BBN.
   posted: '2026-09-14'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-109
   company: RTX BBN Technologies
@@ -7529,7 +7312,7 @@
     Same title as req 01878215 but a different BBN group. Since 2026-12-03 the
     posting asks for a Top Secret clearance, obtainable within a year.
   posted: '2026-04-01'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-110
   company: RTX BBN Technologies
@@ -7546,7 +7329,7 @@
   compensation: USD 86,800–165,200
   notes: The title says Hybrid but the posting body lists the role type as onsite.
   posted: '2026-09-29'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-111
   company: Runtime Verification
@@ -7558,7 +7341,7 @@
   stack: [K framework, executable semantics]
   domain: [blockchain, language semantics]
   seniority: any
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-112
   company: RWTH Aachen University (Chair for Quantum Information Systems)
@@ -7575,7 +7358,7 @@
     Dominique Unruh's group. The soft deadline (end of September 2026) has
     passed; the pages say later applications are considered only if the position
     is still unfilled.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-544
   company: SambaNova Systems
@@ -7592,7 +7375,7 @@
     Owns the test plan, coverage model, formal verification and sign-off for an
     RDU subsystem. The typo in the title is the posting's.
   posted: '2026-11-13'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-366
   company: Samsung (Samsung Semiconductor India Research)
@@ -7609,21 +7392,7 @@
     IP DV for high-speed serial and security IP in Bangalore; FV expertise
     required (5–6 years).
   posted: '2026-05-18'
-  last_verified: 2026-12-03
-
-- id: FV-115
-  company: Sandia National Laboratories
-  role: Intern, R&D Graduate Year Round - Formal Verification
-  category: software
-  url: https://sandia.jobs/livermore-ca/intern-rd-graduate-year-round-formal-verification/B58BD1E76FCB47C886C291BFE0A6E633/job/
-  location: Livermore, CA
-  remote: onsite
-  stack: [Rocq, CompCert, VST, Flocq, separation logic, Isabelle/HOL]
-  domain: [compilers, firmware, hardware, numerical software]
-  seniority: intern
-  work_authorization: US citizens, permanent residents, asylees or refugees; nationals of China, Iran, North Korea or Russia barred unless also US citizens; no clearance required
-  notes: Req 699392. Enrolled full-time graduate students; up to 30 hours/week during term.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-574
   company: Sandisk
@@ -7639,7 +7408,7 @@
   notes: >-
     Performs functional and formal verification of digital designs for flash
     and storage ASICs.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-617
   company: Sandisk
@@ -7655,7 +7424,7 @@
     Mainly UVM verification of NAND flash controllers; hands-on JasperGold
     formal verification is among the required skills, and formal and
     assertion-based verification is also preferred.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-618
   company: Sandisk
@@ -7673,7 +7442,7 @@
     properties; TLA+ experience required. Entry level (0–2 years). Folds the
     twin requisition
     https://avature.sandisk.com/Careers/JobDetail/Software-Engineer/2932.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-645
   company: Sandisk
@@ -7689,7 +7458,7 @@
     FV is a nice-to-have: RTL and formal verification in the skills, with Jasper
     and VC Formal preferred.
   posted: '2026-11-23'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-446
   company: SASH
@@ -7707,7 +7476,7 @@
     FV is a nice-to-have: formal verification of a verifier codebase or
     protocol is listed among strong extras.
   posted: '2026-09-22'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-496
   company: Semidynamics
@@ -7723,7 +7492,7 @@
     Drives formal verification of memory-ordering and coherence properties;
     JasperGold preferred.
   posted: '2026-10-01'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-497
   company: Semidynamics
@@ -7737,7 +7506,7 @@
   seniority: lead
   notes: FV is a nice-to-have.
   posted: '2026-10-30'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-498
   company: Semidynamics
@@ -7751,7 +7520,7 @@
   seniority: senior
   notes: FV is a nice-to-have.
   posted: '2026-10-05'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-597
   company: Semidynamics
@@ -7767,7 +7536,7 @@
     FV is a nice-to-have: formal verification of processor blocks or ISA-level
     properties; SVA assume/guarantee contracts are required. 10+ years.
   posted: '2026-11-25'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-646
   company: Semtech
@@ -7783,7 +7552,7 @@
     "Knowledge of formal verification techniques" is a minimum qualification for
     this LoRa SoC verification role.
   posted: '2026-10-20'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-647
   company: Semtech
@@ -7798,7 +7567,7 @@
   notes: >-
     Runs digital and mixed-signal simulations as well as formal verification.
   posted: '2026-10-20'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-648
   company: Semtech
@@ -7815,7 +7584,7 @@
     FV is a nice-to-have: formal property checking, FSM verification and
     protocol compliance with JasperGold or VC Formal are desired.
   posted: '2026-09-15'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-499
   company: Sequent
@@ -7830,7 +7599,7 @@
   notes: >-
     Combines autonomous proving agents with HOL4 to verify real-world
     compilers, virtual machines and ISAs. Apply by email.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-116
   company: SF Tensor
@@ -7849,7 +7618,7 @@
     low-precision formalisation. PhD in maths strongly recommended but not
     required.
   posted: '2026-09-27'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-367
   company: SF Tensor
@@ -7866,7 +7635,7 @@
     GPU compiler role whose duties include the formal correctness proofs behind
     aggressive search. Same team family as FV-116.
   posted: '2026-08-29'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-368
   company: SF Tensor
@@ -7883,7 +7652,7 @@
     FV is a nice-to-have: formal methods, SMT solvers or verified compilation.
     The optimiser's reward includes a formal correctness proof.
   posted: '2026-08-29'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-369
   company: SF Tensor
@@ -7900,7 +7669,7 @@
     FV is a nice-to-have; the kernels this role writes are proved correct by the
     formal correctness team (FV-116).
   posted: '2026-08-29'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-117
   company: SiFive
@@ -7918,7 +7687,7 @@
     Functional programming (Scala/OCaml/Haskell) and theorem-prover familiarity
     are nice-to-haves.
   posted: '2026-09-21'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-118
   company: SiFive
@@ -7931,7 +7700,7 @@
   domain: [hardware, CPU, RISC-V]
   seniority: senior
   posted: '2026-10-26'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-119
   company: SiFive
@@ -7949,7 +7718,7 @@
     issue/commit and the load-store unit. Three identical reqs are open
     (R-101462, R-101463, R-101466).
   posted: '2026-09-13'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-198
   company: SiFive
@@ -7966,7 +7735,7 @@
     RISC-V blocks; 7+ years of formal verification. Requisition R-101233 is a
     twin with the same text.
   posted: '2026-09-02'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-199
   company: SiFive
@@ -7982,7 +7751,7 @@
     Formal verification of RISC-V IP (IOMMU), with properties written in
     Chisel and Scala; 7+ years of formal verification.
   posted: '2026-09-16'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-370
   company: SiFive
@@ -7999,7 +7768,7 @@
     FV is a nice-to-have (SPARK, Frama-C named). A software role, so SiFive's
     hardware cap doesn't apply.
   posted: '2026-07-23'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-649
   company: Silicon Labs
@@ -8015,7 +7784,7 @@
     Applies formal verification techniques to mixed-signal IP integration;
     formal experience also listed among the qualifications.
   posted: '2026-11-11'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-500
   company: SiPearl
@@ -8032,7 +7801,7 @@
     FV is a nice-to-have: formal methodologies and SVA are a plus. First
     published 2025-09-29.
   posted: '2025-09-29'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-545
   company: SkyLabs AI
@@ -8048,7 +7817,7 @@
     FV is a nice-to-have: proof assistants are a bonus; turns formal
     specifications into runtime checks (training provided).
   posted: '2026-01-19'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-546
   company: SkyLabs AI
@@ -8064,7 +7833,7 @@
     FV is a nice-to-have: exposure to formal methods, SMT solvers or proof
     assistants is preferred.
   posted: '2026-06-01'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-547
   company: SkyLabs AI
@@ -8080,7 +7849,7 @@
     Leads an AI-powered platform for formalizing and proving mathematics in
     Lean 4 and Rocq.
   posted: '2026-02-09'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-501
   company: STMicroelectronics
@@ -8097,7 +7866,7 @@
     Manages a DV team and champions formal verification; JasperGold experience
     required. 12+ years.
   posted: '2026-09-11'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-502
   company: STMicroelectronics
@@ -8115,7 +7884,7 @@
     requisition with the same text:
     https://stmicroelectronics.eightfold.ai/careers/job/563637173405993.
   posted: '2026-09-11'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-503
   company: STMicroelectronics
@@ -8133,7 +7902,7 @@
     FV is a nice-to-have: knowledge of formal techniques such as property
     checking. First published 2026-03-25, re-dated 2026-11-05.
   posted: '2026-03-25'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-504
   company: STMicroelectronics
@@ -8152,7 +7921,7 @@
     requisition, which adds Toulouse:
     https://stmicroelectronics.eightfold.ai/careers/job/563637171055887.
   posted: '2025-09-24'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-505
   company: STMicroelectronics
@@ -8168,7 +7937,7 @@
   notes: >-
     Industrial PhD whose duties include formal verification with Lean.
   posted: '2026-08-12'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-371
   company: Swarm Aero
@@ -8186,7 +7955,7 @@
     Flight-software systems engineering for autonomous military aircraft; DO-333
     is DO-178C's formal-methods supplement. US clearance eligibility required.
   posted: '2026-10-02'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-122
   company: Synopsys
@@ -8200,7 +7969,7 @@
   seniority: principal
   tags: [big-company]
   posted: '2026-09-20'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-123
   company: Synopsys
@@ -8218,7 +7987,7 @@
     Customer-facing VC Formal deployment role covering property checking, DPV,
     SEQ and connectivity.
   posted: '2026-09-27'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-372
   company: Synopsys
@@ -8235,23 +8004,7 @@
   notes: >-
     Synthesis and Formality applications engineering; USD 129,000–193,000.
   posted: '2026-10-21'
-  last_verified: 2026-12-03
-
-- id: FV-373
-  company: Synopsys
-  role: VC Formal Staff Application Engineer
-  category: hardware
-  url: https://careers.synopsys.com/job/bengaluru/vc-formal-staff-application-engineer/44408/100930292928
-  location: Bengaluru, India
-  remote: onsite
-  stack: [VC Formal, FPV, SEC, connectivity, formal coverage]
-  domain: [EDA]
-  seniority: senior
-  tags: [big-company]
-  notes: >-
-    Staff level next to FV-122 (Principal AE, also Bengaluru).
-  posted: '2026-09-20'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-447
   company: Synopsys
@@ -8269,7 +8022,7 @@
     FV is a nice-to-have: formal and assertion-based verification experience
     and VC Formal are preferred.
   posted: '2026-11-04'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-203
   company: Systerel
@@ -8286,7 +8039,7 @@
     development, and formal-methods processes that meet rail standards.
     French-language posting; permanent contract.
   posted: '2026-09-17'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-204
   company: Systerel
@@ -8304,7 +8057,7 @@
     partly in B: proof obligations, automatic and interactive proof, model
     rework. French-language posting.
   posted: '2026-10-09'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-205
   company: Systerel
@@ -8321,7 +8074,7 @@
     for formal methods (analysers, translators, provers); the rest is client
     Eclipse tools and scripting. French-language posting.
   posted: '2026-09-17'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-206
   company: Systerel
@@ -8339,7 +8092,7 @@
     modelling language for formal validation, then functional and formal
     validation of a safety PLC. French-language posting.
   posted: '2026-10-09'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-650
   company: Systerel
@@ -8356,7 +8109,7 @@
     Six-month internship: formalise the safety layer of the RaSTA railway
     protocol in HLL and prove its safety invariants.
   posted: '2026-11-26'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-449
   company: Tendrils
@@ -8377,7 +8130,7 @@
     is one of ten listed projects alongside RTL design, FPGA prototyping,
     physical design and compiler work. Relocation costs covered; apply by
     emailing the address on the page.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-124
   company: Tenstorrent
@@ -8393,7 +8146,7 @@
   compensation: USD 100k–500k company-wide engineer range (base + variable); role-specific band not given
   notes: Posting says candidates at various experience levels are welcome; 6+ years listed.
   posted: '2026-10-05'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-374
   company: Tenstorrent
@@ -8411,7 +8164,7 @@
     Verification leadership for RISC-V high-performance CPUs; FV is a required
     strand. Export-controlled.
   posted: '2026-05-28'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-375
   company: Tenstorrent
@@ -8427,7 +8180,7 @@
     Lead-level DV for automotive and robotics SoCs in Munich; FV familiarity is
     required.
   posted: '2026-03-02'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-376
   company: Tenstorrent
@@ -8443,7 +8196,7 @@
   notes: >-
     FV is a nice-to-have. Evergreen: first published 2023-10-25 and still open.
   posted: '2023-10-25'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-506
   company: Tenstorrent
@@ -8461,7 +8214,7 @@
     DFT planning, silicon debug and formal verification and signoff of inserted
     DFT logic.
   posted: '2026-06-30'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-577
   company: Texas Instruments
@@ -8479,7 +8232,7 @@
     Hands-on formal property verification, connectivity checks and
     unreachability analysis are must-haves; 12+ years of experience.
   posted: '2026-09-22'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-578
   company: Texas Instruments
@@ -8497,7 +8250,7 @@
     Formal property verification, connectivity checks and unreachability
     analysis are among the minimum competencies; 5+ years of experience.
   posted: '2026-09-22'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-580
   company: Texas Instruments
@@ -8515,7 +8268,7 @@
     A design role; one duty is to run JasperGold auto-formal verification
     checks.
   posted: '2026-07-10'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-581
   company: Texas Instruments
@@ -8534,7 +8287,7 @@
     FV is a nice-to-have: experience with formal verification methods and tools
     is preferred.
   posted: '2026-10-16'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-125
   company: Thales
@@ -8551,7 +8304,7 @@
     Master's-level (Bac+4/5) internship. Despite the AI title, the task is a
     data filter developed and proved correct in Coq, then extracted to OCaml.
   posted: '2026-10-26'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-651
   company: Thales
@@ -8569,7 +8322,7 @@
     components, and uses and builds verification and proof tools. Asks for
     hands-on experience of formal verification tools.
   posted: '2026-11-25'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-652
   company: Thales
@@ -8586,7 +8339,7 @@
     Six-month internship on the formal verification of software code generated
     by AI, including writing formal specifications.
   posted: '2026-11-17'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-653
   company: The Aerospace Corporation
@@ -8604,7 +8357,7 @@
     Graduate internship; hands-on experience with formal methods is a minimum
     requirement. On site at least four days a week. Closes 2026-12-18.
   posted: '2026-12-02'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-127
   company: Theorem (Theorem Labs)
@@ -8618,7 +8371,7 @@
   seniority: any
   compensation: USD 200,000–500,000 plus equity; fellowship USD 125,000/yr pro rata
   notes: Built lf-lean, an AI-assisted verified Rocq-to-Lean translation.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-150
   company: Topos Institute
@@ -8638,7 +8391,7 @@
     Client-driven work plus CatColab, a Rust and TypeScript platform for
     modelling in domain-specific categorical logics. Apply by email with a CV
     and cover letter; applications are reviewed on a rolling basis.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-450
   company: Topos Institute
@@ -8658,7 +8411,7 @@
     non-profit's open-source modelling platform, working with the Oxford team.
     PhD preferred; apply by email with a CV and a cover letter naming two
     references; applications are reviewed on a rolling basis.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-619
   company: Topos Institute
@@ -8676,7 +8429,7 @@
     verification, aimed at formal modelling in CatColab; no proof assistant
     required. 18 months, start as soon as possible; no deadline. Visa
     sponsorship possible for exceptional candidates. Ref CA-2026-Postdoc-03.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-128
   company: Trail of Bits
@@ -8693,7 +8446,7 @@
     Attacks formally verified systems by mapping what a proof does and does not
     establish, then demonstrating gaps with working exploits.
   posted: '2026-09-02'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-129
   company: TrustInSoft
@@ -8709,7 +8462,7 @@
     Joins the 15-person R&D team behind TrustInSoft Analyzer (a Frama-C
     derivative); OCaml can be learned on the job. The posting promises a
     "flexible working environment" but states no remote policy.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-130
   company: TU Braunschweig
@@ -8725,7 +8478,7 @@
   notes: >-
     New group led by Clemens Dubslaff, several full-time PhD positions. Apply by
     email. Deadline 2026-12-07.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-550
   company: Télécom Paris (IMT)
@@ -8743,7 +8496,7 @@
     specification by a trusted verification kernel. The ad is in French; apply
     by 2027-01-15.
   posted: '2026-11-16'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-551
   company: u-blox
@@ -8759,7 +8512,7 @@
   notes: >-
     Owns the formal verification methodology and flow for u-blox's GNSS chips.
   posted: '2026-10-07'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-582
   company: u-blox
@@ -8776,7 +8529,7 @@
     FV is a nice-to-have: formal verification experience is an advantage, and
     the duties include formal verification where appropriate.
   posted: '2026-11-19'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-207
   company: University of Alberta
@@ -8794,7 +8547,7 @@
     formalization of mathematics in Lean and automated theorem proving.
     Review begins 2026-12-01; the posting closes 2027-01-20.
   posted: '2026-10-19'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-448
   company: University of East Anglia
@@ -8813,7 +8566,7 @@
     Langlands correspondence in Lean 4 with AI tools. Supervisor Christopher
     Birkbeck; separate from FV-132, his self-funded studentship.
   posted: '2026-11-09'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-134
   company: University of Exeter
@@ -8831,7 +8584,7 @@
     One of several projects competing in the EPSRC DLA studentship round for
     September 2027 entry. Deadline 2026-12-08 (midday).
   posted: '2026-10-27'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-209
   company: University of Exeter
@@ -8849,7 +8602,7 @@
     proof assistants. The same EPSRC DLA competition as FV-134. Deadline
     2026-12-08.
   posted: '2026-10-27'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-378
   company: Upscale AI
@@ -8865,7 +8618,7 @@
   notes: >-
     AI networking ASICs in Santa Clara; USD 212,000–246,000.
   posted: '2026-07-01'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-379
   company: Upscale AI
@@ -8881,7 +8634,7 @@
     AI networking SoCs in Bengaluru; a twin posting dated 2026-07-14 has the
     same text.
   posted: '2026-10-14'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-137
   company: Velaura
@@ -8898,7 +8651,7 @@
     Physical-AI SoC startup; formal for CPUs, FPUs (IEEE-754), vector/SIMD; 10+
     years expected.
   posted: '2026-07-25'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-381
   company: Velaura
@@ -8916,7 +8669,7 @@
     requisitions:
     https://jobs.lever.co/velaura/4d82a6d6-2567-426a-b974-ca15cce88c1e.
   posted: '2026-08-19'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-382
   company: Velaura
@@ -8934,7 +8687,7 @@
     Other requisitions:
     https://jobs.lever.co/velaura/3fa02429-41fe-451b-b048-5be1f8e04aa2.
   posted: '2026-07-16'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-383
   company: Velaura
@@ -8952,7 +8705,7 @@
     Other requisitions:
     https://jobs.lever.co/velaura/34011ac5-096f-442e-ad2a-07d6fb07d588.
   posted: '2026-07-15'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-384
   company: Velaura
@@ -8970,7 +8723,7 @@
     Other requisitions:
     https://jobs.lever.co/velaura/7ae9ae54-dd22-4171-b572-6c53266d2157.
   posted: '2026-08-19'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-138
   company: Veridise
@@ -8984,7 +8737,7 @@
   seniority: research-scientist
   notes: PhD or equivalent professional research experience requested.
   posted: '2026-01-21'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-385
   company: Voltai
@@ -8999,7 +8752,7 @@
   notes: >-
     FV is a nice-to-have. First published 2025-11-12.
   posted: '2025-11-12'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-386
   company: Voltai
@@ -9014,7 +8767,7 @@
   notes: >-
     FV is a nice-to-have. Takes Voltai to the cap of 5.
   posted: '2026-10-19'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-387
   company: Voltai
@@ -9029,7 +8782,7 @@
   notes: >-
     FV is a nice-to-have.
   posted: '2026-10-19'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-388
   company: Voltai
@@ -9044,7 +8797,7 @@
   notes: >-
     Core hardware FV. Evergreen: first published 2025-11-12.
   posted: '2025-11-12'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-389
   company: Voltai
@@ -9060,7 +8813,7 @@
     Voltai builds AI agents that design chips; this research role builds their
     formal engines.
   posted: '2026-07-23'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-620
   company: Voyager Technologies
@@ -9079,7 +8832,7 @@
     proofs for DO-178C/DO-330 certification. Hands-on formal methods required;
     travel to Los Angeles, Washington D.C. and Seattle.
   posted: '2026-11-24'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-621
   company: Voyager Technologies
@@ -9097,7 +8850,7 @@
     FV is a nice-to-have: "exposure to formal methods" is one preferred
     qualification.
   posted: '2026-11-24'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-622
   company: Washington State University
@@ -9132,7 +8885,7 @@
     Postdoc in Huayi Chen's group; applications reviewed on receipt. The ad asks
     for applicants under 35. Folds the older MathJobs listing #27884.
   posted: '2026-10-13'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-654
   company: Westlake University (Institute for Theoretical Sciences)
@@ -9151,7 +8904,7 @@
     Mathlib or automated-reasoning experience is required. Rolling; listed until
     2027-12-01.
   posted: '2026-12-01'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-623
   company: Xanadu
@@ -9167,7 +8920,7 @@
   notes: >-
     Proof assistants (Lean/mathlib or Coq) are one of three accepted
     backgrounds, with computer algebra or functional programming. 4+ years.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-624
   company: zeroRISC
@@ -9183,7 +8936,7 @@
     Requires "UVM and SystemVerilog or formal verification-based techniques",
     so formal is one route in. Evergreen: first published 2025-12-02.
   posted: '2025-12-02'
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-145
   company: Zeroth Research
@@ -9199,7 +8952,7 @@
   notes: >-
     Fixed-term until November 2027, funded by ARIA's Safeguarded AI programme.
     Mostly remote, with periodic meetups in Birmingham.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-146
   company: Zeroth Research
@@ -9215,7 +8968,7 @@
   notes: >-
     Fixed-term until August 2027, renewable with the project; funded by ARIA's
     Scaling Trust programme. Mostly remote, with periodic meetups in Birmingham.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-147
   company: Zeroth Research
@@ -9232,7 +8985,7 @@
     One posting for two hires: neural certificate learning and LLM-based
     certificate generation. Fixed-term until November 2027, funded by ARIA's
     Safeguarded AI programme; mostly remote, with periodic meetups in Birmingham.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07
 
 - id: FV-391
   company: Zhejiang University (FICTION formal verification group)
@@ -9247,4 +9000,4 @@
   notes: >-
     Group of Mingshuai Chen; apply by email. The September 2026 PhD intake is
     closed; postdoc, RA and later PhD intakes are open.
-  last_verified: 2026-12-03
+  last_verified: 2026-12-07

@@ -27,7 +27,15 @@ REMOTE_LABEL = {
     "onsite": "On-site",
     "hybrid": "Hybrid",
     "remote": "Remote",
-    "remote-worldwide": "Remote (worldwide)",
+    "remote-worldwide": "Remote (anywhere)",
+}
+# The "Work arrangement" filter, from least to most flexible. "Some countries"
+# and "anywhere" keep these apart from the Region filter.
+ARRANGEMENT_LABEL = {
+    "onsite": "On-site",
+    "hybrid": "Hybrid",
+    "remote": "Remote (some countries)",
+    "remote-worldwide": "Remote (anywhere)",
 }
 SENIORITY_LABEL = {
     "intern": "Intern",
@@ -164,6 +172,17 @@ def categories(jobs):
     )
 
 
+def arrangements(jobs):
+    """The Work arrangement radios, with how many open roles each has."""
+    def option(value, label, n, checked=""):
+        return (f'<label><input type="radio" name="remote" value="{value}"{checked}>'
+                f'<span>{esc(label)}<small>{n}</small></span></label>')
+    counts = {a: sum(e["remote"] == a for e in jobs) for a in ARRANGEMENT_LABEL}
+    return option("", "Any", len(jobs), " checked") + "".join(
+        option(a, label, counts[a]) for a, label in ARRANGEMENT_LABEL.items() if counts[a]
+    )
+
+
 def region_options(jobs):
     """The Region radios, with how many open roles each shows. A role open to
     remote workers anywhere counts in every region."""
@@ -255,6 +274,7 @@ def main():
         .replace("{{latest}}", latest)
         .replace("{{categories}}", categories(jobs))
         .replace("{{regions}}", region_options(jobs))
+        .replace("{{arrangements}}", arrangements(jobs))
         .replace("{{repo}}", REPO)
         .replace("{{jobs}}", "".join(job(e) for e in jobs))
         .replace("{{archive_count}}", str(len(archive)))

@@ -2454,24 +2454,6 @@
   posted: '2026-11-02'
   last_verified: 2026-12-07
 
-- id: FV-405
-  company: Cirrus Logic
-  role: Senior Formal Verification Engineer (CH-64001149)
-  category: hardware
-  url: https://jobs.eu.lever.co/cirrus/37d8ca48-3156-422f-ad6a-183e8f67d2f0
-  location: Austin, TX
-  remote: hybrid
-  stack: [SVA, formal property verification, model checking]
-  domain: [audio and mixed-signal ICs]
-  seniority: senior
-  work_authorization: No visa sponsorship or export licences for this role
-  notes: >-
-    Builds formal environments for complex IP, rolls out formal methodology
-    and mentors engineers in FV. Asks for an MS and 8+ years, or a PhD and 5+
-    years, of FV.
-  posted: '2026-01-21'
-  last_verified: 2026-12-07
-
 - id: FV-406
   company: Cirrus Logic
   role: 2027 Internship - Formal Verification Engineer
@@ -2904,25 +2886,6 @@
     properties of agentic AI with interactive theorem provers; Lean FRO named as
     a collaborator. Rolling, no deadline.
   posted: '2026-10-07'
-  last_verified: 2026-12-07
-
-- id: FV-553
-  company: Convergent Research
-  role: Fellow
-  category: academic
-  url: https://jobs.lever.co/convergentresearch/cc4d6241-2817-45dc-8e17-46f07a725433
-  location: United States
-  remote: remote
-  stack: [proof assistants, formalized mathematics, program verification, Lean]
-  domain: [verification in science, formalization of physics]
-  seniority: any
-  notes: >-
-    A part- to full-time fellowship of up to six months mapping the future of
-    formalization and verification in science (physics first), and organizing a
-    workshop that brings Lean, formal methods and scientific-verification
-    communities together. Hands-on experience in formal methods, a quantitative
-    science, scientific infrastructure or AI for math is asked for. An unlisted
-    Lever posting, submitted in issue #49.
   last_verified: 2026-12-07
 
 - id: FV-048
@@ -3608,26 +3571,6 @@
     Supports formal verification, including property, connectivity and
     equivalence checking.
   posted: '2026-09-17'
-  last_verified: 2026-12-07
-
-- id: FV-414
-  company: General Dynamics Mission Systems
-  role: Advanced ASIC FPGA Verification Engineer (Remote/ Sign-on Bonus Available)
-  category: hardware
-  url: https://careers-gdms.icims.com/jobs/75738/advanced-asic-fpga-verification-engineer-%28sign-on-bonus-available%29/job
-  location: US telework / Scottsdale, AZ
-  remote: remote
-  stack: [UVM, SVA, formal verification tools]
-  domain: [defence ASICs/FPGAs]
-  seniority: engineer
-  tags: [big-company]
-  work_authorization: US citizenship required; TS/SCI clearance (obtainable)
-  compensation: USD 122,785–136,215
-  notes: >-
-    FV is a nice-to-have: familiarity with formal verification tools is
-    preferred. Folds the Scottsdale (hybrid) posting. Other requisitions:
-    https://careers-gdms.icims.com/jobs/75739/advanced-asic-fpga-verification-engineer-%28sign-on-bonus-available%29/job.
-  posted: '2026-10-22'
   last_verified: 2026-12-07
 
 - id: FV-280
@@ -4472,7 +4415,7 @@
     An algebraic theory combining compiler calculation with separation logic,
     implemented in a proof assistant. Supervisor Patrick Bahr; apply by
     2027-01-01, start 2027-04-01.
-  last_verified: 2026-12-07
+  last_verified: 2026-12-10
 
 - id: FV-070
   company: Jane Street
@@ -7362,25 +7305,6 @@
     scale. The posting says the job is mostly not writing Lean by hand. Based in
     Berkeley; remote only in exceptional cases.
   posted: '2026-10-06'
-  last_verified: 2026-12-07
-
-- id: FV-361
-  company: Resolution
-  role: Research Engineer
-  category: ai-for-proof
-  url: https://jobs.ashbyhq.com/resolution/ee8f984b-dc19-46e6-93a6-ad4ba66f69ae
-  location: Berkeley, CA (remote only in exceptional cases)
-  remote: hybrid
-  stack: [Python, PyTorch/JAX, Lean, autoformalization]
-  domain: [AI alignment]
-  seniority: research-engineer
-  work_authorization: visa sponsorship for relocation to Berkeley
-  compensation: USD 141,000–930,000 by level (L3 $141k remote / $236k in-person up to L7 $558k / $930k)
-  notes: >-
-    FV is a nice-to-have: most of the job is ML research infrastructure, and one
-    track builds autoformalization tooling. Same employer as FV-108; Resolution
-    sponsors visas for relocation to Berkeley.
-  posted: '2026-06-27'
   last_verified: 2026-12-07
 
 - id: FV-362

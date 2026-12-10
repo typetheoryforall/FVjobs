@@ -10,13 +10,15 @@ about those, so add the missing place here when it does.
 """
 import re
 
-# In the order the filter offers them. Only regions with roles are shown.
+# In the order the filter offers them: a fixed order, roughly the size of each
+# region on the board in December 2026, so the buttons don't move as counts
+# change. Only regions with roles are shown.
 REGION_LABEL = {
     "north-america": "North America",
-    "latin-america": "Latin America",
     "europe": "Europe",
-    "middle-east": "Middle East",
     "asia": "Asia",
+    "middle-east": "Middle East",
+    "latin-america": "Latin America",
     "oceania": "Oceania",
     "africa": "Africa",
 }

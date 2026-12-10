@@ -2,7 +2,8 @@
 """Validate data/jobs.yml and data/archive.yml against data/schema.json.
 
 Also checks for duplicate URLs and IDs, implausible dates, entries that have
-not been verified recently, and issue forms GitHub would refuse to show.
+not been verified recently, locations the Region filter cannot place, and issue
+forms GitHub would refuse to show.
 Exits non-zero on error.
 
     python3 scripts/validate.py --assign-ids
@@ -17,6 +18,8 @@ import sys
 
 import yaml
 from jsonschema import Draft202012Validator
+
+from regions import regions
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 STALE_DAYS = 60
@@ -155,6 +158,12 @@ def main():
                         f"{e.get('company')} — {e.get('role')}: not verified for "
                         f"{(today - d).days} days"
                     )
+
+            if name == "jobs.yml" and e.get("location") and not regions(e):
+                warnings.append(
+                    f"{what}: location {e['location']!r} matches no region, so the Region "
+                    "filter shows it only under Anywhere; add the place to scripts/regions.py"
+                )
 
     errors += check_forms()
 

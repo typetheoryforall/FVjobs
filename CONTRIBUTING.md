@@ -30,7 +30,7 @@ CI runs the same validator and builds a preview of the site for every PR.
 | `role` | yes | The posting's own title |
 | `category` | yes | The kind of verification: `hardware`, `software`, `ai-for-proof` (AI for proof and autoformalization), `academic` (university and research-institute posts), or `cryptocurrency` (blockchain, smart contracts, ZK). Industry labs such as Microsoft Research go under the kind of work they do |
 | `url` | yes | Link to the posting itself where one exists; a careers page is acceptable for speculative or open applications |
-| `location` | yes | As the posting states it. "Anywhere" for genuinely unrestricted roles |
+| `location` | yes | As the posting states it. "Anywhere" for genuinely unrestricted roles. Name the country, or the US state or Canadian province (e.g. "Austin, TX", "Toronto, ON", "Munich, Germany"): the board's Region filter reads it, and `validate.py` warns when it cannot place a location |
 | `remote` | yes | `onsite`, `hybrid`, `remote` (within a stated region) or `remote-worldwide` |
 | `stack` | yes | Verification tools the posting names: Lean, Rocq, Isabelle, Agda, SMT, TLA+, F\*, K, SystemVerilog, hax, Verus, … |
 | `domain` | yes | Where the work lands: hardware, cryptography, compilers, blockchain, AI safety, aerospace, finance, … |

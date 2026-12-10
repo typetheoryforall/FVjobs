@@ -68,6 +68,7 @@
     const text = q.value.trim().toLowerCase();
     const category = picked("category");
     const remote = picked("remote");
+    const region = picked("region");
     const big = picked("big");
     const stacks = [...stackBox.querySelectorAll("input:checked")].map((i) => i.value);
     matching = [...list.children].filter((j) => {
@@ -76,6 +77,8 @@
         (!text || j.dataset.text.includes(text)) &&
         (!category || j.dataset.category === category) &&
         (!remote || j.dataset.remote === remote) &&
+        // A role open to remote workers anywhere ("*") shows under every region.
+        (!region || j.dataset.regions === "*" || j.dataset.regions.split("|").includes(region)) &&
         (!big || (j.dataset.big === "1") === (big === "yes")) &&
         stacks.every((s) => has.includes(s))
       );
@@ -165,7 +168,7 @@
   // Back to every open role. The order stays, as it hides nothing.
   function clearFilters() {
     q.value = "";
-    for (const name of ["category", "remote", "big"]) {
+    for (const name of ["category", "region", "remote", "big"]) {
       document.querySelector(`input[name="${name}"][value=""]`).checked = true;
     }
     for (const i of stackBox.querySelectorAll("input:checked")) i.checked = false;

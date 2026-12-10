@@ -21,6 +21,7 @@ import xml.etree.ElementTree as ET
 import yaml
 
 import analytics
+from regions import REGION_LABEL, WORLDWIDE, regions as region_set
 
 REMOTE_LABEL = {
     "onsite": "On-site",
@@ -119,6 +120,7 @@ def job(e, closed=False):
     data = {
         "stack": "|".join(dict.fromkeys(STACK_ALIAS.get(s, s) for s in e["stack"])),
         "remote": e["remote"],
+        "regions": "|".join(sorted(region_set(e))),
         "seniority": e["seniority"],
         "category": e["category"],
         "big": "1" if "big-company" in e.get("tags", []) else "0",
@@ -159,6 +161,21 @@ def categories(jobs):
     counts = {c: sum(e["category"] == c for e in jobs) for c in CATEGORY_LABEL}
     return option("", "All", len(jobs), " checked") + "".join(
         option(c, label, counts[c]) for c, label in CATEGORY_LABEL.items() if counts[c]
+    )
+
+
+def region_options(jobs):
+    """The Region radios, with how many open roles each shows. A role open to
+    remote workers anywhere counts in every region."""
+    def option(value, label, n, checked=""):
+        return (f'<label><input type="radio" name="region" value="{value}"{checked}>'
+                f'<span>{esc(label)}<small>{n}</small></span></label>')
+    sets = [region_set(e) for e in jobs]
+    counts = {r: sum(r in s or WORLDWIDE in s for s in sets) for r in REGION_LABEL}
+    placed = any(s - {WORLDWIDE} for s in sets)
+    return option("", "Anywhere", len(jobs), " checked") + "".join(
+        option(r, label, counts[r]) for r, label in REGION_LABEL.items()
+        if placed and any(r in s for s in sets)
     )
 
 
@@ -237,6 +254,7 @@ def main():
         .replace("{{companies}}", str(len({e["company"] for e in jobs})))
         .replace("{{latest}}", latest)
         .replace("{{categories}}", categories(jobs))
+        .replace("{{regions}}", region_options(jobs))
         .replace("{{repo}}", REPO)
         .replace("{{jobs}}", "".join(job(e) for e in jobs))
         .replace("{{archive_count}}", str(len(archive)))

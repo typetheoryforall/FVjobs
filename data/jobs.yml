@@ -2524,6 +2524,25 @@
   posted: '2026-11-05'
   last_verified: 2026-12-07
 
+- id: FV-405
+  company: Cirrus Logic
+  role: Senior Staff Formal Verification Engineer (CH-64000123)
+  category: hardware
+  url: https://jobs.eu.lever.co/cirrus/5949dc08-1924-4bf6-98d2-17394a538cf0
+  location: Austin, TX
+  remote: hybrid
+  stack: [SVA, formal property verification, model checking]
+  domain: [audio and mixed-signal ICs]
+  seniority: senior
+  work_authorization: No visa sponsorship or export licences for this role
+  notes: >-
+    Builds formal environments for complex IP, rolls out formal methodology
+    and mentors engineers in FV. Asks for an MS and 8+ years, or a PhD and 5+
+    years, of FV. Reposted on 2026-12-09 as Senior Staff under requisition
+    CH-64000123, with the same text; first posted as CH-64001149.
+  posted: '2026-01-21'
+  last_verified: 2026-12-10
+
 - id: FV-264
   company: Cisco
   role: ASIC Design Verification Engineer

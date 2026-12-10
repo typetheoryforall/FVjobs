@@ -11,6 +11,10 @@
   const pager = document.getElementById("pager");
   const per = document.getElementById("per");
   const stackBox = document.getElementById("stacks");
+  const orderBox = document.getElementById("order");
+  const more = document.getElementById("more");
+  const moreCount = document.getElementById("more-count");
+  const active = document.getElementById("active");
   const MAX_TOOLS = 16;
   const PER_KEY = "fvjobs-per-page";
   let matching = []; // rows that pass the filters, in the order shown
@@ -51,7 +55,7 @@
   // Sort by the employer's posting date. Roles without one go last either way;
   // the sort is stable, so ties stay in company order.
   function order() {
-    const how = picked("order");
+    const how = orderBox.value;
     const dir = how === "newest" ? -1 : 1;
     const sorted = !how
       ? jobs
@@ -85,6 +89,43 @@
     });
     page = 1;
     paginate();
+    showActive();
+  }
+
+  // The filters folded under "More filters" that are on, as tags that switch
+  // them off, so a closed panel never hides why roles are missing. The
+  // summary counts them.
+  function showActive() {
+    const tags = [];
+    for (const i of stackBox.querySelectorAll("input:checked")) {
+      tags.push([i.value, () => { i.checked = false; buildStacks(); }]);
+    }
+    for (const name of ["region", "remote", "big"]) {
+      const i = document.querySelector(`input[name="${name}"]:checked`);
+      if (!i.value) continue;
+      const label = i.nextElementSibling.firstChild.textContent.trim();
+      tags.push([label, () => { document.querySelector(`input[name="${name}"][value=""]`).checked = true; }]);
+    }
+    active.replaceChildren(
+      ...tags.map(([label, clear]) => {
+        const li = document.createElement("li");
+        const b = document.createElement("button");
+        b.type = "button";
+        b.textContent = label;
+        b.setAttribute("aria-label", `Remove filter: ${label}`);
+        b.insertAdjacentHTML("beforeend", `<span class="x" aria-hidden="true">×</span>`);
+        b.addEventListener("click", () => {
+          clear();
+          apply();
+          // The tag is gone; keep focus on what is left of the list.
+          (active.querySelector("button") || more.querySelector("summary")).focus();
+        });
+        li.append(b);
+        return li;
+      })
+    );
+    active.hidden = moreCount.hidden = tags.length === 0;
+    moreCount.innerHTML = `${tags.length}<span class="visually-hidden"> on</span>`;
   }
 
   // Show one page of the matching rows, and the pager to reach the others.
@@ -162,7 +203,10 @@
 
   document.querySelector(".filters").addEventListener("input", (event) => {
     if (event.target.name === "category") buildStacks();
-    if (event.target.name === "order") order();
+    apply();
+  });
+  orderBox.addEventListener("change", () => {
+    order();
     apply();
   });
   // Back to every open role. The order stays, as it hides nothing.
@@ -200,6 +244,7 @@
   addEventListener("popstate", reveal);
 
   buildStacks();
+  order(); // a reload can bring back the last order chosen
   apply();
   reveal();
 })();

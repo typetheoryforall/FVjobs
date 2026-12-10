@@ -138,6 +138,48 @@ legend { font-weight: 600; font-size: .9rem; margin-bottom: .5rem; padding: 0; }
 
 .shown, .undated { color: var(--muted); font-size: .92rem; margin: 0 0 .5rem; }
 
+/* "More filters": the secondary groups fold away so roles start sooner; tags
+   for the ones that are on stay visible below it. */
+.more > summary {
+  display: inline-flex; align-items: center; gap: .45rem; width: fit-content;
+  cursor: pointer; list-style: none; user-select: none;
+  font-weight: 600; font-size: .92rem;
+  padding: .35rem .85rem; border: 1px solid var(--rule); border-radius: 999px; background: var(--raised);
+}
+.more > summary::-webkit-details-marker { display: none; }
+.more > summary::after { content: "▾"; color: var(--muted); font-weight: 400; }
+.more[open] > summary::after { content: "▴"; }
+.more > summary:hover { border-color: var(--accent); }
+.more > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.more-count {
+  min-width: 1.35rem; padding: 0 .4rem; border-radius: 999px; text-align: center;
+  background: var(--ink); color: var(--paper); font-size: .78rem; line-height: 1.35rem;
+}
+.more-count[hidden] { display: none; }
+.more-body { display: grid; gap: 1.25rem; margin-top: 1.1rem; }
+.active-filters { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+.active-filters[hidden] { display: none; }
+.active-filters button {
+  font: inherit; font-size: .88rem; color: var(--ink); cursor: pointer;
+  padding: .25rem .55rem .25rem .75rem; border: 1px solid var(--accent); border-radius: 999px;
+  background: var(--accent-soft);
+}
+.active-filters button:hover { background: var(--raised); }
+.active-filters .x { margin-left: .4rem; color: var(--muted); }
+
+/* The result count, with the sort order beside it. */
+.results-bar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: .5rem 1rem; margin-bottom: .6rem;
+}
+.results-bar .shown { margin: 0; }
+.sort { display: flex; align-items: center; gap: .5rem; color: var(--muted); font-size: .92rem; }
+.sort select {
+  font: inherit; color: var(--ink); cursor: pointer;
+  background: var(--raised); border: 1px solid var(--rule); border-radius: 6px;
+  padding: .3rem .5rem;
+}
+
 /* Job list: rows under rules, not cards. */
 .jobs { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
 .job {

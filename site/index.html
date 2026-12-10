@@ -84,42 +84,49 @@
       <legend>Kind of verification</legend>
       <div class="seg counted">{{categories}}</div>
     </fieldset>
-    <fieldset class="stack-filter" hidden>
-      <legend>Proof stack</legend>
-      <div id="stacks"></div>
-    </fieldset>
-    <fieldset>
-      <legend>Region</legend>
-      <div class="seg counted">{{regions}}</div>
-    </fieldset>
-    <fieldset>
-      <legend>Where</legend>
-      <div class="seg">
-        <label><input type="radio" name="remote" value="" checked><span>Anywhere</span></label>
-        <label><input type="radio" name="remote" value="remote-worldwide"><span>Remote, worldwide</span></label>
-        <label><input type="radio" name="remote" value="remote"><span>Remote, regional</span></label>
-        <label><input type="radio" name="remote" value="hybrid"><span>Hybrid</span></label>
-        <label><input type="radio" name="remote" value="onsite"><span>On-site</span></label>
+    <details class="more" id="more">
+      <summary>More filters <span class="more-count" id="more-count" hidden></span></summary>
+      <div class="more-body">
+        <fieldset class="stack-filter" hidden>
+          <legend>Proof stack</legend>
+          <div id="stacks"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Region</legend>
+          <div class="seg counted">{{regions}}</div>
+        </fieldset>
+        <fieldset>
+          <legend>Where</legend>
+          <div class="seg">
+            <label><input type="radio" name="remote" value="" checked><span>Anywhere</span></label>
+            <label><input type="radio" name="remote" value="remote-worldwide"><span>Remote, worldwide</span></label>
+            <label><input type="radio" name="remote" value="remote"><span>Remote, regional</span></label>
+            <label><input type="radio" name="remote" value="hybrid"><span>Hybrid</span></label>
+            <label><input type="radio" name="remote" value="onsite"><span>On-site</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Employer</legend>
+          <div class="seg">
+            <label><input type="radio" name="big" value="" checked><span>Any</span></label>
+            <label><input type="radio" name="big" value="yes"><span>Big companies</span></label>
+            <label><input type="radio" name="big" value="no"><span>Not big companies</span></label>
+          </div>
+        </fieldset>
       </div>
-    </fieldset>
-    <fieldset>
-      <legend>Employer</legend>
-      <div class="seg">
-        <label><input type="radio" name="big" value="" checked><span>Any</span></label>
-        <label><input type="radio" name="big" value="yes"><span>Big companies</span></label>
-        <label><input type="radio" name="big" value="no"><span>Not big companies</span></label>
-      </div>
-    </fieldset>
-    <fieldset>
-      <legend>Order</legend>
-      <div class="seg">
-        <label><input type="radio" name="order" value="" checked><span>Company A–Z</span></label>
-        <label><input type="radio" name="order" value="newest"><span>Newest first</span></label>
-        <label><input type="radio" name="order" value="oldest"><span>Oldest first</span></label>
-      </div>
-    </fieldset>
+    </details>
+    <ul class="active-filters" id="active" aria-label="Active filters" hidden></ul>
   </form>
-  <p class="shown" id="shown" tabindex="-1" aria-live="polite"></p>
+  <div class="results-bar">
+    <p class="shown" id="shown" tabindex="-1" aria-live="polite"></p>
+    <label class="sort">Order
+      <select id="order">
+        <option value="">Company A–Z</option>
+        <option value="newest">Newest first</option>
+        <option value="oldest">Oldest first</option>
+      </select>
+    </label>
+  </div>
   <p class="undated" id="undated" hidden>Roles whose posting gives no date are listed last.</p>
   <ol class="jobs" id="jobs">{{jobs}}
   </ol>

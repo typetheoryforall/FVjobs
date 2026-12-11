@@ -132,6 +132,7 @@ def job(e, closed=False):
         "seniority": e["seniority"],
         "category": e["category"],
         "big": "1" if "big-company" in e.get("tags", []) else "0",
+        "company": e["company"],
         "posted": e.get("posted", ""),
         "text": " ".join([e["id"], e["company"], e["role"], kind, e["location"], *e["stack"], *e["domain"]]).lower(),
     }
@@ -196,6 +197,14 @@ def region_options(jobs):
         option(r, label, counts[r]) for r, label in REGION_LABEL.items()
         if placed and any(r in s for s in sets)
     )
+
+
+def newest_first(jobs):
+    """Open roles by the employer's posting date, newest first, as the board
+    shows them by default. Roles with no posting date go last. The sort is
+    stable, so roles posted the same day stay in company order."""
+    dated = sorted((e for e in jobs if e.get("posted")), key=lambda e: e["posted"], reverse=True)
+    return dated + [e for e in jobs if not e.get("posted")]
 
 
 def rfc822(day):
@@ -276,7 +285,7 @@ def main():
         .replace("{{regions}}", region_options(jobs))
         .replace("{{arrangements}}", arrangements(jobs))
         .replace("{{repo}}", REPO)
-        .replace("{{jobs}}", "".join(job(e) for e in jobs))
+        .replace("{{jobs}}", "".join(job(e) for e in newest_first(jobs)))
         .replace("{{archive_count}}", str(len(archive)))
         .replace("{{archive}}", "".join(job(e, closed=True) for e in archive))
     )

@@ -3,7 +3,7 @@
 // match or are not on the current page.
 (function () {
   const list = document.getElementById("jobs");
-  const jobs = [...list.querySelectorAll(".job")]; // rendered A–Z by company
+  const jobs = [...list.querySelectorAll(".job")]; // rendered newest first, undated last
   const undated = document.getElementById("undated");
   const q = document.getElementById("q");
   const shown = document.getElementById("shown");
@@ -52,20 +52,25 @@
     stackBox.parentElement.hidden = offer.length === 0;
   }
 
-  // Sort by the employer's posting date. Roles without one go last either way;
-  // the sort is stable, so ties stay in company order.
+  // The page arrives newest first, which is the default. The other orders sort
+  // a copy; the sort is stable, so ties keep the rendered order. Roles with no
+  // posting date stay last unless the order is by company.
   function order() {
     const how = orderBox.value;
-    const dir = how === "newest" ? -1 : 1;
-    const sorted = !how
-      ? jobs
-      : [...jobs].sort((a, b) => {
-          const pa = a.dataset.posted, pb = b.dataset.posted;
-          if (!pa || !pb) return !pa - !pb;
-          return pa < pb ? -dir : pa > pb ? dir : 0;
-        });
+    let sorted = jobs;
+    if (how === "oldest") {
+      sorted = [...jobs].sort((a, b) => {
+        const pa = a.dataset.posted, pb = b.dataset.posted;
+        if (!pa || !pb) return !pa - !pb;
+        return pa < pb ? -1 : pa > pb ? 1 : 0;
+      });
+    } else if (how === "az") {
+      sorted = [...jobs].sort((a, b) =>
+        a.dataset.company.localeCompare(b.dataset.company, undefined, { sensitivity: "base" })
+      );
+    }
     list.append(...sorted);
-    undated.hidden = !how;
+    undated.hidden = how === "az";
   }
 
   function apply() {

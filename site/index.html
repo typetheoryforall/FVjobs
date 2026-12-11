@@ -116,11 +116,14 @@
     <label class="sort">Order
       <select id="order">
         <option value="">Company A–Z</option>
+        <option value="relevance" selected>Most FV-related</option>
         <option value="newest">Newest first</option>
         <option value="oldest">Oldest first</option>
       </select>
     </label>
   </div>
+  <p class="ranking-note">Relevance is a metadata-based heuristic, not a measure of fit.
+    <a href="{{repo}}/blob/main/docs/relevance-ranking.md">How scores are calculated</a>.</p>
   <p class="undated" id="undated" hidden>Roles whose posting gives no date are listed last.</p>
   <ol class="jobs" id="jobs">{{jobs}}
   </ol>

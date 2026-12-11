@@ -3,7 +3,7 @@
 // match or are not on the current page.
 (function () {
   const list = document.getElementById("jobs");
-  const jobs = [...list.querySelectorAll(".job")]; // rendered A–Z by company
+  const jobs = [...list.querySelectorAll(".job")]; // rendered by FV relevance
   const undated = document.getElementById("undated");
   const q = document.getElementById("q");
   const shown = document.getElementById("shown");
@@ -52,20 +52,33 @@
     stackBox.parentElement.hidden = offer.length === 0;
   }
 
-  // Sort by the employer's posting date. Roles without one go last either way;
-  // the sort is stable, so ties stay in company order.
+  function companyOrder(a, b) {
+    const compare = (x, y) => {
+      const left = x.toLowerCase(), right = y.toLowerCase();
+      return left < right ? -1 : left > right ? 1 : 0;
+    };
+    return compare(a.dataset.company, b.dataset.company) ||
+      compare(a.dataset.role, b.dataset.role) ||
+      compare(a.id, b.id);
+  }
+
+  // Date orders keep undated roles last; relevance ties and date ties use
+  // the same deterministic company, role, and ID order.
   function order() {
     const how = orderBox.value;
     const dir = how === "newest" ? -1 : 1;
-    const sorted = !how
-      ? jobs
-      : [...jobs].sort((a, b) => {
+    const sorted = how === "relevance"
+      ? [...jobs].sort((a, b) =>
+          Number(b.dataset.relevance) - Number(a.dataset.relevance) || companyOrder(a, b))
+      : !how
+        ? [...jobs].sort(companyOrder)
+        : [...jobs].sort((a, b) => {
           const pa = a.dataset.posted, pb = b.dataset.posted;
-          if (!pa || !pb) return !pa - !pb;
-          return pa < pb ? -dir : pa > pb ? dir : 0;
+          if (!pa || !pb) return (!pa - !pb) || companyOrder(a, b);
+          return (pa < pb ? -dir : pa > pb ? dir : 0) || companyOrder(a, b);
         });
     list.append(...sorted);
-    undated.hidden = !how;
+    undated.hidden = how !== "newest" && how !== "oldest";
   }
 
   function apply() {

@@ -44,6 +44,10 @@ To hear about new roles, subscribe to the
 [RSS feed](https://jobs.typetheoryforall.com/feed.xml) in any feed
 reader; it lists every open role, newest listing first.
 
+The board starts with roles most central to formal verification. Its
+deterministic metadata-based score and limitations are documented in
+[docs/relevance-ranking.md](docs/relevance-ranking.md).
+
 If you want inspiration for using the board with AI in your own job search,
 [Keeping Track of My Job Search with Claude and Notion](https://pedroabreu0.github.io/blog/2026/11/02/AI-Job-Search-With-Notion)
 shows one setup: an agent reads the feed, matches new roles against a checked

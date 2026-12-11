@@ -21,6 +21,7 @@ import xml.etree.ElementTree as ET
 import yaml
 
 import analytics
+from relevance import relevance_score, sort_by_relevance
 from regions import REGION_LABEL, WORLDWIDE, regions as region_set
 
 REMOTE_LABEL = {
@@ -135,6 +136,10 @@ def job(e, closed=False):
         "posted": e.get("posted", ""),
         "text": " ".join([e["id"], e["company"], e["role"], kind, e["location"], *e["stack"], *e["domain"]]).lower(),
     }
+    if not closed:
+        data["company"] = e["company"]
+        data["role"] = e["role"]
+        data["relevance"] = str(relevance_score(e))
     attrs = " ".join(f'data-{k}="{esc(v)}"' for k, v in data.items())
     when = (
         f'Closed <time datetime="{e["closed"]}">{e["closed"]}</time>'
@@ -264,6 +269,7 @@ def sitemap(updated):
 
 def main():
     jobs, archive = load("jobs.yml"), load("archive.yml")
+    ranked_jobs = sort_by_relevance(jobs)
     latest = max((e["last_verified"] for e in jobs), default="")
     updated = max([latest, *(e["closed"] for e in archive)])
     template = (SRC / "index.html").read_text(encoding="utf-8")
@@ -276,7 +282,7 @@ def main():
         .replace("{{regions}}", region_options(jobs))
         .replace("{{arrangements}}", arrangements(jobs))
         .replace("{{repo}}", REPO)
-        .replace("{{jobs}}", "".join(job(e) for e in jobs))
+        .replace("{{jobs}}", "".join(job(e) for e in ranked_jobs))
         .replace("{{archive_count}}", str(len(archive)))
         .replace("{{archive}}", "".join(job(e, closed=True) for e in archive))
     )

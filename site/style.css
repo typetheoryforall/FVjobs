@@ -137,6 +137,7 @@ legend { font-weight: 600; font-size: .9rem; margin-bottom: .5rem; padding: 0; }
 .seg input:focus-visible + span, #stacks input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 .shown, .undated { color: var(--muted); font-size: .92rem; margin: 0 0 .5rem; }
+.ranking-note { color: var(--muted); font-size: .88rem; margin: 0 0 .6rem; }
 
 /* "More filters": the secondary groups fold away so roles start sooner; tags
    for the ones that are on stay visible below it. */

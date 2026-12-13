@@ -248,6 +248,20 @@
   addEventListener("hashchange", reveal);
   addEventListener("popstate", reveal);
 
+  // The page is rebuilt only when the data changes, so the age of the last deep
+  // search is worked out here. Past a week, the line asks for the next run.
+  const searches = document.querySelector(".searches");
+  if (searches) {
+    const day = searches.dataset.last;
+    const days = Math.floor((Date.now() - Date.parse(day + "T00:00:00Z")) / 86400000);
+    if (days > 7) {
+      searches.classList.add("due");
+      searches.querySelector(".when").innerHTML =
+        `The last deep search was ${days} days ago, on <time datetime="${day}">${day}</time>.`;
+      searches.querySelector(".next").textContent = "Help by running the next one with your AI";
+    }
+  }
+
   buildStacks();
   order(); // a reload can bring back the last order chosen
   apply();

@@ -486,17 +486,17 @@ universities.
 
 ## Run log
 
-| Date | Candidates | Recommended | Added to the board | Run file |
-|---|---|---|---|---|
-| 2026-10-27 | 149 | 100 (+25 your call) | 125 (all recommended and your call; 2 archived) | [2026-10-27](search-runs/2026-10-27.md) |
-| 2026-11-02 | 73 | 25 (+17 your call, 12 over the cap) | 61 (all recommended and your call, 17 filling the new cap of 5, 2 under the nice-to-have rule; 1 archived) | [2026-11-02](search-runs/2026-11-02.md) |
-| 2026-11-05 | 297 | 179: 88 core FV, 91 FV as a nice-to-have (+43 your call, 51 over the cap) | 179 (all recommended; FV-213 to FV-391) | [2026-11-05](search-runs/2026-11-05.md) |
-| 2026-11-09 | 116 (57 + 27 your call + 23 over the cap + 9 skip) | 57: 37 core FV, 20 FV as a nice-to-have (+27 your call, 23 over the cap) | 57 (all recommended; FV-392 to FV-448) | [2026-11-09](search-runs/2026-11-09.md) |
-| 2026-11-13 | 114 (58 + 33 your call + 23 skip; over-the-cap roles counted) | 58: 40 core FV, 18 FV as a nice-to-have (+33 your call) | 58 (all recommended; FV-451 to FV-506, and FV-249 and FV-250 restored) | [2026-11-13](search-runs/2026-11-13.md) |
-| 2026-11-18 | 97 (49 + 22 your call + 26 skip; over-the-cap roles counted) | 49: 35 core FV, 14 FV as a nice-to-have (+22 your call) | 49 (all recommended; FV-507 to FV-552, FV-192 and FV-228 restored, one folded into FV-351) | [2026-11-18](search-runs/2026-11-18.md) |
-| 2026-11-22 | 70 (34 + 25 your call + 11 skip; over-the-cap roles counted) | 34: 27 core FV, 7 FV as a nice-to-have (+25 your call) | 34 (all recommended, in one PR with the re-check; FV-555 to FV-583, and FV-104, FV-172, FV-213, FV-225 and FV-266 restored) | [2026-11-22](search-runs/2026-11-22.md) |
-| 2026-11-28 | 250 read of 579 untriaged sweep matches (watchlist triage only) | 15: 9 core FV, 6 FV as a nice-to-have (+5 your call) | 15 (FV-584 to FV-597, and FV-226 restored) | [2026-11-28](search-runs/2026-11-28.md) |
-| 2026-11-30 | 43 (19 + 11 your call + 13 skip rows; over-the-cap roles counted) | 19: 12 core FV, 7 FV as a nice-to-have (+11 your call) | 30 (all recommended and your call; FV-598 to FV-624, and FV-060, FV-477 and FV-490 restored) | [2026-11-30](search-runs/2026-11-30.md) |
-| 2026-12-03 | 58 (32 + 26 your call; skips and over-the-cap roles counted) | 32: 25 core FV, 7 FV as a nice-to-have (+26 your call) | 32 (all recommended, in one PR with the re-check; FV-625 to FV-654, and FV-018 and FV-265 restored) | [2026-12-03](search-runs/2026-12-03.md) |
-| 2026-12-07 | 44 (16 + 9 your call + 19 over the cap; skips counted) | 16: 13 core FV, 3 FV as a nice-to-have (+9 your call) | 16 (all recommended, in one PR with the re-check; FV-655 to FV-670) | [2026-12-07](search-runs/2026-12-07.md) |
-| 2026-12-11 | 90 (24 + 22 your call + 44 over the cap; skips counted) | 24: 20 core FV, 4 FV as a nice-to-have (+22 your call) | 24 (all recommended; FV-671 to FV-694) | [2026-12-11](search-runs/2026-12-11.md) |
+| Date | Run by | Candidates | Recommended | Added to the board | Run file |
+|---|---|---|---|---|---|
+| 2026-10-27 | pedrotst | 149 | 100 (+25 your call) | 125 (all recommended and your call; 2 archived) | [2026-10-27](search-runs/2026-10-27.md) |
+| 2026-11-02 | pedrotst | 73 | 25 (+17 your call, 12 over the cap) | 61 (all recommended and your call, 17 filling the new cap of 5, 2 under the nice-to-have rule; 1 archived) | [2026-11-02](search-runs/2026-11-02.md) |
+| 2026-11-05 | pedrotst | 297 | 179: 88 core FV, 91 FV as a nice-to-have (+43 your call, 51 over the cap) | 179 (all recommended; FV-213 to FV-391) | [2026-11-05](search-runs/2026-11-05.md) |
+| 2026-11-09 | pedrotst | 116 (57 + 27 your call + 23 over the cap + 9 skip) | 57: 37 core FV, 20 FV as a nice-to-have (+27 your call, 23 over the cap) | 57 (all recommended; FV-392 to FV-448) | [2026-11-09](search-runs/2026-11-09.md) |
+| 2026-11-13 | pedrotst | 114 (58 + 33 your call + 23 skip; over-the-cap roles counted) | 58: 40 core FV, 18 FV as a nice-to-have (+33 your call) | 58 (all recommended; FV-451 to FV-506, and FV-249 and FV-250 restored) | [2026-11-13](search-runs/2026-11-13.md) |
+| 2026-11-18 | pedrotst | 97 (49 + 22 your call + 26 skip; over-the-cap roles counted) | 49: 35 core FV, 14 FV as a nice-to-have (+22 your call) | 49 (all recommended; FV-507 to FV-552, FV-192 and FV-228 restored, one folded into FV-351) | [2026-11-18](search-runs/2026-11-18.md) |
+| 2026-11-22 | pedrotst | 70 (34 + 25 your call + 11 skip; over-the-cap roles counted) | 34: 27 core FV, 7 FV as a nice-to-have (+25 your call) | 34 (all recommended, in one PR with the re-check; FV-555 to FV-583, and FV-104, FV-172, FV-213, FV-225 and FV-266 restored) | [2026-11-22](search-runs/2026-11-22.md) |
+| 2026-11-28 | pedrotst | 250 read of 579 untriaged sweep matches (watchlist triage only) | 15: 9 core FV, 6 FV as a nice-to-have (+5 your call) | 15 (FV-584 to FV-597, and FV-226 restored) | [2026-11-28](search-runs/2026-11-28.md) |
+| 2026-11-30 | pedrotst | 43 (19 + 11 your call + 13 skip rows; over-the-cap roles counted) | 19: 12 core FV, 7 FV as a nice-to-have (+11 your call) | 30 (all recommended and your call; FV-598 to FV-624, and FV-060, FV-477 and FV-490 restored) | [2026-11-30](search-runs/2026-11-30.md) |
+| 2026-12-03 | pedrotst | 58 (32 + 26 your call; skips and over-the-cap roles counted) | 32: 25 core FV, 7 FV as a nice-to-have (+26 your call) | 32 (all recommended, in one PR with the re-check; FV-625 to FV-654, and FV-018 and FV-265 restored) | [2026-12-03](search-runs/2026-12-03.md) |
+| 2026-12-07 | pedrotst | 44 (16 + 9 your call + 19 over the cap; skips counted) | 16: 13 core FV, 3 FV as a nice-to-have (+9 your call) | 16 (all recommended, in one PR with the re-check; FV-655 to FV-670) | [2026-12-07](search-runs/2026-12-07.md) |
+| 2026-12-11 | pedrotst | 90 (24 + 22 your call + 44 over the cap; skips counted) | 24: 20 core FV, 4 FV as a nice-to-have (+22 your call) | 24 (all recommended; FV-671 to FV-694) | [2026-12-11](search-runs/2026-12-11.md) |

@@ -58,17 +58,18 @@
     checked that it was open.</p>
     <p class="stats">{{count}} open roles at {{companies}} companies. Maintained alongside
     <a href="https://typetheoryforall.com">Type Theory Forall</a>.</p>
+    {{last_search}}
     <div class="ask">
       <p><b>FVjobs is maintained by the community, and you are very welcome to help.</b></p>
       <ul>
-        <li><a href="{{repo}}/issues/new">Submit a new job</a> you have
-        seen posted. Its link is enough.</li>
+        <li id="run-search"><b>Run the deep search with your AI.</b> Open the repository in
+        Claude Code, type <code>/fv-deep-search</code>, and send the list of new roles it
+        finds as a pull request. A run uses about 40% of a Claude subscription's 5-hour
+        limit. <a href="{{repo}}/blob/main/CONTRIBUTING.md#running-the-deep-search-with-your-ai">How
+        it works</a>.</li>
         <li>Press <b>Report a problem</b> on any card whose posting has closed, moved or
         changed. One report is enough.</li>
-        <li><a href="{{repo}}/issues/new">Suggest a change to the
-        site</a>: a filter, the layout, anything that would make it more useful.</li>
       </ul>
-      <p>Each one is a short GitHub issue.</p>
     </div>
   </div>
 </section>

@@ -21,6 +21,34 @@ maintainer checks it before it reaches the board.
 
 CI runs the same validator and builds a preview of the site for every PR.
 
+## Running the deep search with your AI
+
+**Pull requests that simply run the deep search are very welcome.** You don't
+need to find a role yourself: let your AI do the searching.
+
+The repository ships the search as a Claude Code skill,
+[`fv-deep-search`](.claude/skills/fv-deep-search/SKILL.md). It works from the
+method in [`docs/search-playbook.md`](docs/search-playbook.md): it sweeps the
+watchlist employers' job boards, looks for roles and employers that earlier runs
+missed, and writes an audit list of candidates to `docs/search-runs/`.
+
+1. Check the newest file in [`docs/search-runs/`](docs/search-runs/) to see when
+   the last run was. A run a few days after the previous one still finds new
+   roles.
+2. Open the repository in Claude Code, on a new branch from `main`, and type
+   `/fv-deep-search`.
+3. The skill stops once the audit list is written, and commits nothing. Open a
+   pull request with the run file and the updates it made to
+   `scripts/watchlist.yml` and `docs/search-playbook.md`. Check that the new
+   row in the playbook's run log has your GitHub username under "Run by": the
+   front page of the board credits every search to the person who ran it.
+4. A maintainer will reply on the pull request with the roles to add. Then ask
+   your AI to finish the run (phase 5 of the skill): it adds those roles to
+   `data/jobs.yml`, assigns their IDs and rebuilds the site.
+
+A full run takes a few hours and uses a fair amount of tokens: about 40% of a
+Claude subscription's 5-hour usage limit in our runs.
+
 ## The fields
 
 | Field | Required | Notes |

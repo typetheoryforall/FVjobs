@@ -137,6 +137,10 @@ def job(e, closed=False):
         "posted": e.get("posted", ""),
         "text": " ".join([e["id"], e["company"], e["role"], kind, e["location"], *e["stack"], *e["domain"]]).lower(),
     }
+    if not closed:
+        data["company"] = e["company"]
+        data["role"] = e["role"]
+        data["focus"] = e.get("fv_focus", "")
     attrs = " ".join(f'data-{k}="{esc(v)}"' for k, v in data.items())
     when = (
         f'Closed <time datetime="{e["closed"]}">{e["closed"]}</time>'

@@ -17,6 +17,7 @@
   const active = document.getElementById("active");
   const MAX_TOOLS = 16;
   const PER_KEY = "fvjobs-per-page";
+  const FOCUS_ORDER = { core: 0, mixed: 1, peripheral: 2 };
   let matching = []; // rows that pass the filters, in the order shown
   let page = 1;
   const picked = (name) => document.querySelector(`input[name="${name}"]:checked`).value;
@@ -52,25 +53,44 @@
     stackBox.parentElement.hidden = offer.length === 0;
   }
 
-  // The page arrives newest first, which is the default. The other orders sort
-  // a copy; the sort is stable, so ties keep the rendered order. Roles with no
-  // posting date stay last unless the order is by company.
+  const FOCUS_ORDER = { core: 0, mixed: 1, peripheral: 2 };
+
+  function companyOrder(a, b) {
+    const compare = (x, y) => {
+      const left = x.toLowerCase(), right = y.toLowerCase();
+      return left < right ? -1 : left > right ? 1 : 0;
+    };
+    return compare(a.dataset.company, b.dataset.company) ||
+      compare(a.dataset.role, b.dataset.role) ||
+      compare(a.id, b.id);
+  }
+
+  // Focus tiers and date orders keep undated roles last; ties use company,
+  // role, and ID so ordering is deterministic in every browser.
   function order() {
     const how = orderBox.value;
-    let sorted = jobs;
-    if (how === "oldest") {
-      sorted = [...jobs].sort((a, b) => {
-        const pa = a.dataset.posted, pb = b.dataset.posted;
-        if (!pa || !pb) return !pa - !pb;
-        return pa < pb ? -1 : pa > pb ? 1 : 0;
-      });
-    } else if (how === "az") {
-      sorted = [...jobs].sort((a, b) =>
-        a.dataset.company.localeCompare(b.dataset.company, undefined, { sensitivity: "base" })
-      );
-    }
+    const dir = how === "newest" ? -1 : 1;
+    const sorted = how === "focus"
+      ? [...jobs].sort((a, b) => {
+          const focus = (FOCUS_ORDER[a.dataset.focus] ?? 3) - (FOCUS_ORDER[b.dataset.focus] ?? 3);
+          const pa = a.dataset.posted, pb = b.dataset.posted;
+          if (!pa || !pb) return focus || (!pa - !pb) || companyOrder(a, b);
+          return focus || (pa > pb ? -1 : pa < pb ? 1 : 0) || companyOrder(a, b);
+        })
+      : !how
+        ? [...jobs].sort(companyOrder)
+        : how === "newest"
+          ? jobs
+          : [...jobs].sort((a, b) => {
+          const pa = a.dataset.posted, pb = b.dataset.posted;
+          if (!pa || !pb) return (!pa - !pb) || companyOrder(a, b);
+          return (pa < pb ? -dir : pa > pb ? dir : 0) || companyOrder(a, b);
+        });
     list.append(...sorted);
-    undated.hidden = how === "az";
+    undated.textContent = how === "focus"
+      ? "Roles without a posting date are listed last within each focus group."
+      : "Roles whose posting gives no date are listed last.";
+    undated.hidden = how !== "focus" && how !== "newest" && how !== "oldest";
   }
 
   function apply() {

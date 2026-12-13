@@ -44,9 +44,9 @@ To hear about new roles, subscribe to the
 [RSS feed](https://jobs.typetheoryforall.com/feed.xml) in any feed
 reader; it lists every open role, newest listing first.
 
-The board starts with roles most central to formal verification. Its
-deterministic metadata-based score and limitations are documented in
-[docs/relevance-ranking.md](docs/relevance-ranking.md).
+The board starts with roles whose formal-verification focus has been curated,
+then shows unclassified roles. The focus tiers and migration policy are
+documented in [docs/fv-focus.md](docs/fv-focus.md).
 
 If you want inspiration for using the board with AI in your own job search,
 [Keeping Track of My Job Search with Claude and Notion](https://pedroabreu0.github.io/blog/2026/11/02/AI-Job-Search-With-Notion)

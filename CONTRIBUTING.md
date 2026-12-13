@@ -39,7 +39,9 @@ missed, and writes an audit list of candidates to `docs/search-runs/`.
    `/fv-deep-search`.
 3. The skill stops once the audit list is written, and commits nothing. Open a
    pull request with the run file and the updates it made to
-   `scripts/watchlist.yml` and `docs/search-playbook.md`.
+   `scripts/watchlist.yml` and `docs/search-playbook.md`. Check that the new
+   row in the playbook's run log has your GitHub username under "Run by": the
+   front page of the board credits every search to the person who ran it.
 4. A maintainer will reply on the pull request with the roles to add. Then ask
    your AI to finish the run (phase 5 of the skill): it adds those roles to
    `data/jobs.yml`, assigns their IDs and rebuilds the site.

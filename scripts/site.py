@@ -14,6 +14,7 @@ import email.utils
 import html
 import json
 import pathlib
+import re
 import shutil
 import urllib.parse
 import xml.etree.ElementTree as ET
@@ -271,6 +272,54 @@ def sitemap(updated):
     return ET.tostring(urlset, encoding="unicode", xml_declaration=True)
 
 
+def run_log():
+    """The rows of the run log table in docs/search-playbook.md, oldest first,
+    as dicts keyed by the table's own column headings."""
+    playbook = ROOT / "docs" / "search-playbook.md"
+    if not playbook.exists():
+        return []
+    _, _, section = playbook.read_text(encoding="utf-8").partition("## Run log")
+    lines = [l.strip() for l in section.splitlines() if l.startswith("|")]
+    if not lines:
+        return []
+    cells = lambda l: [c.strip() for c in l.strip("|").split("|")]
+    header = cells(lines[0])
+    rows = [dict(zip(header, cells(l))) for l in lines[1:]]
+    return sorted((r for r in rows if re.fullmatch(r"\d{4}-\d{2}-\d{2}", r.get("Date", ""))),
+                  key=lambda r: r["Date"])
+
+
+def runner(name):
+    """A GitHub username from the run log, linked to its profile."""
+    name = name.strip().lstrip("@")
+    return f'<a href="https://github.com/{urllib.parse.quote(name)}">{esc(name)}</a>'
+
+
+def last_search():
+    """The line under the role count: the last deep search, how many roles it
+    added, and who has run the searches so far. The added count is left out
+    while the maintainer has not decided on the run yet. site/app.js rewrites
+    the first sentence as a call for help once the last run is over a week old."""
+    runs = run_log()
+    if not runs:
+        return ""
+    last = runs[-1]
+    day = last["Date"]
+    added = re.match(r"\d+", last.get("Added to the board", ""))
+    tally = f", adding {added.group()} roles" if added else ""
+    names = {}
+    for r in runs:
+        name = r.get("Run by", "").strip().lstrip("@")
+        if name:
+            names[name] = names.get(name, 0) + 1
+    by = ", ".join(f"{runner(n)} ({k})" for n, k in
+                   sorted(names.items(), key=lambda nk: (-nk[1], nk[0].lower())))
+    credits = f' <span class="credits">{len(runs)} searches so far, run by {by}.</span>' if by else ""
+    return (f'<p class="stats searches" data-last="{day}">'
+            f'<span class="when">Last deep search: <time datetime="{day}">{day}</time>{tally}.</span> '
+            f'<a class="next" href="#run-search">Run the next one with your AI</a>.{credits}</p>')
+
+
 def main():
     jobs, archive = load("jobs.yml"), load("archive.yml")
     latest = max((e["last_verified"] for e in jobs), default="")
@@ -281,6 +330,7 @@ def main():
         .replace("{{count}}", str(len(jobs)))
         .replace("{{companies}}", str(len({e["company"] for e in jobs})))
         .replace("{{latest}}", latest)
+        .replace("{{last_search}}", last_search())
         .replace("{{categories}}", categories(jobs))
         .replace("{{regions}}", region_options(jobs))
         .replace("{{arrangements}}", arrangements(jobs))

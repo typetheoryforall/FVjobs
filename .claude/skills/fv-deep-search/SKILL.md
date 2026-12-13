@@ -178,7 +178,9 @@ Write `docs/search-runs/YYYY-MM-DD.md` with the sections of the last run file:
 Then update the method so the next run starts ahead:
 - add every new employer to `scripts/watchlist.yml`;
 - in `docs/search-playbook.md`, add new endpoints, sources, dead ends and
-  scope calls, and a row in the run log.
+  scope calls, and a row in the run log. Put the GitHub username of the person
+  running the search under "Run by" (ask them if you don't know it): the board's
+  front page credits each run to it.
 
 Stop here. Tell the maintainer:
 - the counts, including how many employers are new;

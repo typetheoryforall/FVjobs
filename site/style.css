@@ -109,6 +109,12 @@ h1 { font: 600 clamp(2rem, 5vw, 3rem)/1.1 var(--serif); margin: 0 0 1rem; letter
 .intro .ask ul { margin: 0; padding-left: 1.1rem; }
 .intro .ask li + li { margin-top: .2rem; }
 .intro .ask b { font-weight: 600; }
+.intro .ask code { white-space: nowrap; }
+.intro .searches.due {
+  color: var(--ink); background: var(--accent-soft);
+  border-radius: 6px; padding: .45rem .7rem;
+}
+.intro .searches.due .when { font-weight: 600; }
 
 /* Filters */
 .board { padding-top: 2rem; }

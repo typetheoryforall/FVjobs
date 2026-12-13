@@ -215,12 +215,12 @@
 - {employer: Synopsys, ats: manual, how: TalentBrew org 44408}
 - {employer: IBM, ats: manual, how: careers search API (playbook cookbook)}
 - {employer: AdaCore, ats: manual, how: AdaCore careers API with X-Requested-With}
-- {employer: Sandia, ats: manual, how: 'sandia.jobs needs a browser; detail JSON on microsites.dejobs.org'}
+- {employer: Sandia, ats: manual, how: 'sandia.jobs needs a browser; detail JSON at microsites.dejobs.org/sandia-jobs/data/{GUID}.json. A quoted search is honoured ("formal verification")'}
 - {employer: CLEARSY, ats: manual, how: 'clearsy.nos-recrutements.fr: POST /api/job/list {"page":N,"size":10} (pages start at 1; page 0 is a 500), GET /api/job/{id}'}
 - {employer: TrustInSoft, ats: manual, how: trust-in-soft.com/careers}
 - {employer: Cognichip, ats: manual, how: cognichip.ai/careers list; Octopyd detail needs a browser}
 - {employer: General Diffusion, ats: manual, how: generaldiffusion.com/careers}
-- {employer: YosysHQ, ats: manual, how: join.com/companies/yosyshqcom}
+- {employer: YosysHQ, ats: manual, how: 'join.com/companies/yosyshqcom (the JOIN public API answers 404 since 2026-12-11; the company page works)'}
 - {employer: Zeroth Research, ats: manual, how: 'zeroth.org/careers (one page, one section per role)'}
 - {employer: Topos Institute, ats: manual, how: topos.institute/community/jobs}
 - {employer: Beneficial AI Foundation, ats: manual, how: beneficialaifoundation.org/jobs}
@@ -250,7 +250,7 @@
 - {employer: AheadComputing, ats: manual, how: 'aheadcomputing.com/careers (Webflow, /career/{slug})'}
 - {employer: Oracle (OCI), ats: manual, how: 'Oracle Recruiting Cloud eeho.fa.us2.oraclecloud.com, site CX_45001; keywords TLA+ and "formal verification"; fold twin reqs'}
 - {employer: Bosch, ats: manual, how: 'SmartRecruiters API api.smartrecruiters.com/v1/companies/BoschGroup/postings?q=formal%20methods (fuzzy; grep the postings)'}
-- {employer: ServiceNow, ats: manual, how: 'SmartRecruiters API, company ServiceNow'}
+- {employer: ServiceNow, ats: manual, how: 'careers.servicenow.com/jobs/ (JBR requisitions; left SmartRecruiters in December 2026). curl gets 403; the browser works but ignores ?search= (about 940 jobs over 47 pages)'}
 - {employer: AFRY, ats: manual, how: 'SmartRecruiters API, company AFRY'}
 - {employer: Imagination Technologies, ats: manual, how: 'PageUp 774: careers.pageuppeople.com/774/cw/en/listing/?page=1&page-items=100'}
 - {employer: Codasip, ats: manual, how: 'codasip.bamboohr.com/careers/list with Accept: application/json'}
@@ -271,7 +271,7 @@
 - {employer: QEDIT, ats: manual, how: 'qed-it.com/careers/ (no openings on 2026-11-09)'}
 - {employer: Kestrel Institute, ats: manual, how: 'kestrel.edu/careers/ (reachable again, "Coming soon" on 2026-11-09)'}
 - {employer: Qubika, ats: manual, how: 'qubika.careers-page.com (Manatal); posted a hardware FV role on LinkedIn only'}
-- {employer: STMicroelectronics, ats: manual, how: 'Eightfold v2 API (PCSX answers 403): stmicroelectronics.eightfold.ai/api/apply/v2/jobs?domain=stmicroelectronics.com&query=formal (detail /api/apply/v2/jobs/{id}); postings at /careers/job/{id}'}
+- {employer: STMicroelectronics, ats: manual, how: 'stmicroelectronics.eightfold.ai: both PCSX and the v2 API answer 403 to curl since 2026-12-11; run /api/pcsx/search?query=formal from inside the browser page. Postings at /careers/job/{id}'}
 - {employer: Serokell, ats: manual, how: serokell.io/careers}
 - {employer: 'lowRISC, Sigil Logic, Capabilities Limited, Cherified Systems, Rigorous Engineering, Glaive Research, Hashberg, Adjoint Labs, Hellas AI', ats: manual, how: 'ARIA Safeguarded AI and AIVHAI performers; check their sites (lowRISC: lowrisc.applytojob.com)'}
 - {employer: 'Theoric, Veriformatics, Verilean, PulseEngine, Oraclizer', ats: manual, how: 'FV and AI-for-FV startups found via GitHub; no careers listings on 2026-11-09'}
@@ -279,7 +279,7 @@
 - {employer: Sequent, ats: manual, how: 'sequent.inc/hiring/ (JS-only; read it in a browser); apply by email'}
 - {employer: Positron AI, ats: manual, how: 'Rippling board API api.rippling.com/platform/api/ats/v1/board/positron/jobs (+ /{uuid} for text and pay)'}
 - {employer: Bronco AI, ats: manual, how: 'Rippling board api.rippling.com/platform/api/ats/v1/board/bronco-ai/jobs; bronco.ai/careers'}
-- {employer: BAE Systems (FAST Labs), ats: manual, how: 'Phenom: jobs.baesystems.com/global/en/search-results?keywords=formal%20verification (results in phApp.ddo; fuzzy, read each job page)'}
+- {employer: BAE Systems (FAST Labs), ats: manual, how: 'Phenom: POST jobs.baesystems.com/widgets with ddoKey refineSearch and keywords (the search-results HTML ignores its keyword); read each job page'}
 - {employer: SRI International, ats: manual, how: 'iCIMS careers-sri.icims.com/jobs/search?ss=1&searchKeyword=formal+methods&in_iframe=1 (nothing on 2026-11-13)'}
 - {employer: Real Intent, ats: manual, how: 'realintent.com/careers (one page, email apply)'}
 - {employer: Ndea, ats: manual, how: 'ndea.com/jobs (email apply; FLoC 2026 sponsor)'}
@@ -344,7 +344,7 @@
 - {employer: Pure Silicon Solutions, ats: manual, how: 'puresiliconsolutions.com/careers (Wix; curl returns the full text; apply by email). Formal sign-off services, Budapest and SF Bay Area'}
 - {employer: secunet Security Networks AG, ats: manual, how: 'rexx portal jobs.secunet.com (about 47 postings with JSON-LD datePosted and validThrough; grep for formal and SPARK). Ada/SPARK and the Muen separation kernel'}
 - {employer: Mitsubishi Electric R&D Centre Europe (MERCE), ats: manual, how: 'mitsubishielectric-rce.eu/jobs/ (dated list); formal methods in the Rennes Information and Network Systems team'}
-- {employer: Ubitium, ats: manual, how: 'JOIN join.com/companies/ubitium (public API company id 141906); RISC-V processor startup, Karlsruhe'}
+- {employer: Ubitium, ats: manual, how: 'JOIN join.com/companies/ubitium (the public API answers 404 since 2026-12-11; the company page works); RISC-V processor startup, Karlsruhe'}
 - {employer: Ayar Labs, ats: manual, how: 'Paycor recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883c66a3387ef016a468ba9d104e6 (lists every job; no posted dates)'}
 - {employer: Sandisk, ats: manual, how: 'Avature avature.sandisk.com/Careers/SearchJobs/{query} in the browser (curl fails the TLS handshake; folderOffset paging does not work)'}
 - {employer: Lawrence Livermore National Laboratory, ats: manual, how: 'SmartRecruiters company LLNL: api.smartrecruiters.com/v1/companies/LLNL/postings (about 190 postings; grep each jobAd)'}
@@ -386,11 +386,35 @@
 - {employer: Atlas Ignota, ats: greenhouse, slug: atlasignotacareers}
 - {employer: Asymmetric Research, ats: ashby, slug: asymmetric.re}
 - {employer: National Laboratory of the Rockies (NLR), ats: workday, host: nrel.wd5.myworkdayjobs.com, site: NLR, queries: [formal verification, Isabelle, formal methods]}
-- {employer: Realtek, ats: manual, how: 'recruit.realtek.com, in the browser (curl gets the JS shell): /Job/GetAllJobList (JSON, capped at 200 items) and /Job/GetVacancyDetail?JobOppId={id}; grep 正規, formal, JasperGold'}
-- {employer: 'Alibaba (DAMO Academy, T-Head)', ats: manual, how: 'talent.alibaba.com posting pages in the browser; the list URL ignores its keyword; grep VC Formal, JasperGold, 形式验证'}
+- {employer: Realtek, ats: manual, how: 'recruit.realtek.com, in the browser (curl gets the JS shell): POST /Job/GetFilterList (form-encoded keyword, or job_type_id from /Job/GetAllTypeList; /Job/GetAllJobList is capped at 200 and misses jobs) and /Job/GetVacancyDetail?JobOppId={id}; grep 正規, formal, JasperGold'}
+- {employer: 'Alibaba (DAMO Academy, T-Head, Alibaba Cloud)', ats: manual, how: 'talent.alibaba.com, in the browser: POST /position/search?_csrf={token from the page} with {channel:"group_official_site",language:"zh",key:"验证",pageIndex:1,pageSize:50} honours key and returns full text and publishTime; also key 形式. Grep FPV, formal, 形式'}
 - {employer: University of Oxford, ats: manual, how: 'CoreHR my.corehr.com/pls/uoxrecruit (jobspec?p_id=N, needs a browser) or its jobs.ac.uk copies (Computer Science; DiagITP project)'}
 - {employer: Linköping University, ats: manual, how: 'ReachMee web103.reachmee.com/ext/I011/853/main?site=7&lang=UK&validator=d7a66c13be778ef950c393a904293789 (one page lists every job; &job_id=N)'}
 - {employer: MathWorks, ats: manual, how: 'Polyspace Code Prover and Simulink Design Verifier teams; careers pages return 403 (Akamai) to curl and the browser on 2026-12-07'}
 - {employer: University of Miami, ats: workday, host: umiami.wd1.myworkdayjobs.com, site: UMFaculty, queries: [proof assistant, formal verification, theorem proving]}
-- {employer: Tesla, ats: manual, how: 'tesla.com/careers/search/?query=formal%20verification&site=US in the browser (curl gets 403); APAC roles on MokaHR hire-r1.mokahr.com/social-recruitment/tesla/100004099 (#/jobs?keyword=formal)'}
+- {employer: Tesla, ats: manual, how: 'tesla.com/careers/search/?query=formal%20verification&site=US in the browser (curl gets 403). From the page, /cua-api/apps/careers/state lists every job and /cua-api/careers/job/{id} returns one; Akamai blocks after about 30 quick calls, so space them by a few seconds. APAC roles on MokaHR hire-r1.mokahr.com/social-recruitment/tesla/100004099 (#/jobs?keyword=formal)'}
 - {employer: SERMA Safety and Security, ats: manual, how: 'serma.com/carrieres/offres-emploi (WordPress list backed by Zoho Recruit; only the first 100 offers are readable without the AJAX paging); grep méthodes formelles, preuve'}
+
+# Added on 2026-12-11
+- {employer: Ricursive Intelligence, ats: ashby, slug: 'Ricursive%20Intelligence'}  # the space must stay URL-encoded
+- {employer: Zoox, ats: lever, slug: zoox}
+- {employer: FICO, ats: workday, host: fico.wd1.myworkdayjobs.com, site: External, queries: [formal verification]}
+- {employer: Enflame, ats: manual, how: 'MokaHR app.mokahr.com/social-recruitment/enflame/40891, in the browser; keyword search matches titles only, so open each 验证 role and grep formal, DPV, FPV'}
+- {employer: Tachyum, ats: manual, how: 'tachyum.com/jobs (evergreen pages; Jasper and ACL2 among DV skills)'}
+- {employer: Huawei Canada, ats: manual, how: 'Recruitee API huaweicanada.recruitee.com/api/offers/ (its LLM Formal Methods research engineer role was gone on 2026-12-11)'}
+- {employer: Noeon Research, ats: manual, how: 'noeon.ai/join-us (vacancies in __NEXT_DATA__; FM 2026 sponsor; none open on 2026-12-11)'}
+- {employer: Arteris, ats: manual, how: 'arteris.com/careers/open-positions (Jobvite iframe); a LinkedIn-only Staff Hardware Security Researcher asked for formal tools on 2026-12-11'}
+- {employer: Majestic Labs, ats: manual, how: 'Comeet majesticlabs/AA.004 (list in the page COMPANY_POSITIONS_DATA); memory-first AI server silicon, pre-silicon verification roles'}
+- {employer: Intrinsic Technologies, ats: manual, how: 'intrinsictech.com (AI formal verification of crypto, binaries and ZK systems; no careers page on 2026-12-11)'}
+- {employer: Lexifina, ats: manual, how: 'lexifina.com/careers (Lean 4 formalisation of law and tax; no open roles on 2026-12-11)'}
+- {employer: Topos (Swarmageddon), ats: manual, how: 'ycombinator.com/companies/topos/jobs (YC F26; agent swarms for formal verification; 0 jobs on 2026-12-11)'}
+- {employer: Moores Lab AI, ats: manual, how: 'mooreslab.ai (agentic AI for chip verification; /careers 404 on 2026-12-11)'}
+- {employer: Ant Group, ats: manual, how: 'careers site is browser-only; Asterinas / KVerus (Verus) team'}
+- {employer: 'Functorial, InduByte, Lampson', ats: manual, how: 'functorial.inc (Lean specs), indubyte.com (PLC verification), lampson.ai (GPU-accelerated FV): no careers pages on 2026-12-11'}
+
+# Academic groups, added on 2026-12-11
+- {employer: University College London (Computer Science), ats: manual, how: 'jobs.ac.uk copies; ucl.ac.uk/about/work-at-ucl/search-jobs/details?jobId=N is Cloudflare-blocked to curl but loads in the browser (PPLV group, Zanasi)'}
+- {employer: University of Cambridge (Computer Science and Technology), ats: manual, how: 'cam.ac.uk/jobs/term/research (server-rendered; refs prefixed NR are this department); postings at jobs.cam.ac.uk/job/{id}'}
+- {employer: University of Birmingham (Computer Science), ats: manual, how: 'Oracle Recruiting Cloud edzz.fa.em3.oraclecloud.com, site CX_6001 (recruitingCEJobRequisitionDetails works with curl); also jobs.ac.uk'}
+- {employer: Chapman University, ats: manual, how: 'Interfolio (dossier-api is_open); Weinberger posts calls on TYPES-announce'}
+- {employer: University of Gothenburg (Josef Urban, NextReason), ats: manual, how: 'gu.se vacancies (URLs returned 404 on 2026-12-11; check by hand)'}

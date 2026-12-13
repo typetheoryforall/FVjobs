@@ -72,6 +72,13 @@ Leave `id` out of the new entry; `--assign-ids` gives it the next `FV-` number.
 
 To preview the site locally, run `python3 scripts/site.py` and serve `_site/`.
 
+**Pull requests that simply run the deep search are very welcome.** Open the
+repository in Claude Code and type `/fv-deep-search`: your AI searches for new
+roles and writes an audit list for a maintainer to approve. A run uses about
+40% of a Claude subscription's 5-hour usage limit.
+[CONTRIBUTING.md](CONTRIBUTING.md#running-the-deep-search-with-your-ai) has the
+steps.
+
 See [CONTRIBUTING.md](CONTRIBUTING.md) for what belongs here and what does not.
 
 ## Scope

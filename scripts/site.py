@@ -317,7 +317,7 @@ def last_search():
     credits = f' <span class="credits">{len(runs)} searches so far, run by {by}.</span>' if by else ""
     return (f'<p class="stats searches" data-last="{day}">'
             f'<span class="when">Last deep search: <time datetime="{day}">{day}</time>{tally}.</span> '
-            f'<a class="next" href="#run-search">Run the next one with your AI</a>.{credits}</p>')
+            f'<a class="next" href="{REPO}/blob/main/CONTRIBUTING.md#running-the-deep-search-with-your-ai">Run the next one with your AI</a>.{credits}</p>')
 
 
 def main():

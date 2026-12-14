@@ -123,12 +123,28 @@ Each agent returns candidates in this shape:
 
 ```
 company | role (as posted) | url (clean, no tracking parameters)
-location | remote | category | seniority | stack | domain
+location | remote | category | fv_focus | seniority | stack | domain
 posted (ATS date, never "2 weeks ago") | deadline (academic) | pay | work authorization
 evidence: how and when you confirmed it is live
-FV relevance: one line on why the core work is formal verification
+FV relevance: posting evidence for the proposed fv_focus classification
 recommendation: recommend / your call / skip, with the reason
 ```
+
+For candidates with sufficient duty evidence, propose exactly one `fv_focus`
+value:
+- `core`: formal verification is a primary responsibility.
+- `mixed`: formal verification is a substantial responsibility alongside
+  other work.
+- `peripheral`: formal verification is optional or supplementary.
+
+Base the tier on the posting's responsibilities. Qualifications may provide
+context but do not establish a tier by themselves; do not rely solely on titles,
+keywords, or tool names. If duty evidence is insufficient, write `unclassified
+(insufficient duty evidence)` in the audit's `fv_focus` column and state what
+evidence or maintainer decision is needed. This is an audit status, not a fourth
+classification value, and must never be written to `data/jobs.yml`. The
+maintainer reviews and may correct every proposed classification before
+approving additions to the board.
 
 Agents also return:
 - **new watchlist employers**, with ATS and slug;
@@ -152,9 +168,10 @@ Agents also return:
   borderline cases of a kind they don't cover.
 - **Fill in the fields.** Give each candidate an ID by category, numbered
   from 01: `HW-` (hardware), `SW-` (software), `AI-` (AI for proof), `AC-`
-  (academic), `CR-` (cryptocurrency). Then set its `category`, its
-  `big-company` tag where it applies, and its `posted` date, following the
-  playbook's "Categories and tags" section.
+  (academic), `CR-` (cryptocurrency). Then set its `category`, `fv_focus`,
+  `big-company` tag where applicable, and `posted` date, following the
+  playbook's "Categories and tags" section. Include the evidence supporting
+  `fv_focus` so the maintainer can inspect or correct it before approval.
 
 ## Phase 4: write the audit list, then stop
 
@@ -166,7 +183,7 @@ Write `docs/search-runs/YYYY-MM-DD.md` with the sections of the last run file:
    the watchlist and earlier runs, and how many earlier-run candidates were
    dropped.
 3. **Recommended additions.** Group them by category, in tables with ID,
-   company, role, location, posted, evidence and FV relevance.
+   company, role, location, posted, `fv_focus`, evidence and FV relevance.
 4. **Your call.**
 5. **Recommended skip.** Give the reason for each.
 6. **Leads not verified this run.**
@@ -193,8 +210,10 @@ Commit nothing yet.
 ## Phase 5: apply what the maintainer approved
 
 1. Add the approved roles to `data/jobs.yml`, keeping the file sorted by
-   company. Leave out `id`. Every entry needs `category`, `posted` when known,
-   and `last_verified` set to today. Quote a value that starts with `&` or `*`.
+   company. Leave out `id`. Every entry needs `category`, the maintainer-approved
+   `fv_focus`, `posted` when known, and `last_verified` set to today. Preserve
+   any correction the maintainer made to the proposed classification. Quote a
+   value that starts with `&` or `*`.
 2. If the maintainer approved anything under "Noticed on the board", make
    those changes. Leave the rest of the board to `recheck-jobs`.
 3. Run `python3 scripts/validate.py --assign-ids`, then
@@ -215,6 +234,7 @@ An entry looks like this:
 - company: Example Labs
   role: Formal Verification Engineer   # the posting's own title
   category: software
+  fv_focus: core
   url: https://jobs.ashbyhq.com/example/0000-…
   location: London, UK
   remote: hybrid

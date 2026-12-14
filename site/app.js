@@ -53,8 +53,6 @@
     stackBox.parentElement.hidden = offer.length === 0;
   }
 
-  const FOCUS_ORDER = { core: 0, mixed: 1, peripheral: 2 };
-
   function companyOrder(a, b) {
     const compare = (x, y) => {
       const left = x.toLowerCase(), right = y.toLowerCase();
@@ -77,7 +75,7 @@
           if (!pa || !pb) return focus || (!pa - !pb) || companyOrder(a, b);
           return focus || (pa > pb ? -1 : pa < pb ? 1 : 0) || companyOrder(a, b);
         })
-      : !how
+      : how === "az" || !how
         ? [...jobs].sort(companyOrder)
         : how === "newest"
           ? jobs

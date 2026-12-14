@@ -68,7 +68,7 @@ archive, the watchlist and every earlier run file in
 6. **Triage.** Merge, de-duplicate by URL, drop candidates an earlier run file
    already lists unless something material changed, re-check each candidate
    independently, sort into recommend / your call / skip, give each one a
-   [category and, where it applies, the big-company tag](#categories-and-tags),
+   [category, focus classification, and where applicable the big-company tag](#categories-and-tags),
    record the employer's posting date as `posted` (Ashby `publishedAt`, Lever
    `createdAt`, Greenhouse `first_published`, Workday `startDate`, Eightfold
    `postedTs`, Personio `createdAt`, amazon.jobs `posted_date`, or the date on
@@ -440,6 +440,23 @@ Every entry needs a `category`; CONTRIBUTING.md defines the values. How the
 - `cryptocurrency`: blockchain, smart contracts and ZK (CertiK, Runtime
   Verification, Veridise). Cryptography that is not about blockchains stays in
   `software`.
+
+Every candidate also needs an `fv_focus` classification:
+
+- `core`: formal verification is a primary responsibility.
+- `mixed`: formal verification is a substantial responsibility alongside
+  other work.
+- `peripheral`: formal verification is optional or supplementary.
+
+Base the tier on the posting's responsibilities. Qualifications may provide
+context but do not establish a tier by themselves; do not rely solely on a
+title or named tools. If duty evidence is insufficient, put
+`unclassified (insufficient duty evidence)` in the audit-list `fv_focus` column
+and state what evidence or maintainer decision is needed. This audit status is
+not a fourth classification value and must never be written to `data/jobs.yml`.
+Include the proposed `fv_focus` value and its evidence in every candidate row.
+The maintainer must be able to inspect and correct each proposed classification
+before approving additions to `data/jobs.yml`.
 
 Tag `big-company` on big tech, the major chip, EDA and aerospace groups, and
 their subsidiaries (roughly 5,000 staff or more). On 2026-10-27: Airbus,

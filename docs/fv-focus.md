@@ -12,11 +12,17 @@ Within each classification, roles with a published posting date come first,
 newest first. Roles without a posting date follow dated roles. Equal dates use
 company, role, and listing ID as deterministic tie-breakers.
 
-Existing listings without `fv_focus` are **unclassified**, not a fourth
-classification. They follow all classified roles, sorted by posting date and
-the same tie-breakers. This is a migration policy while maintainers curate the
-board; listings are not classified automatically. Until curation happens,
-current listings remain in this fallback group.
+Listings without `fv_focus` are **unclassified**, not a fourth classification.
+They follow all classified roles, sorted by posting date and the same
+tie-breakers. This is a migration fallback for records awaiting curation, not an
+automatic classification; the validator warns when an open role is missing the
+field. Maintainers can inspect and correct classifications before approving
+new roles.
+Open roles that cannot be classified from available evidence are tracked in
+[`fv-focus-review.md`](./fv-focus-review.md) and remain unclassified until
+human review.
 
-The “Hide peripheral roles” checkbox hides only explicitly classified
-peripheral roles. It does not hide unclassified listings.
+“Most relevant” is an optional sort order; “Newest first” remains the default.
+Most relevant orders `core`, `mixed`, and `peripheral` roles in that order,
+then unclassified roles. Within each group, dated roles are newest first and
+undated roles follow.

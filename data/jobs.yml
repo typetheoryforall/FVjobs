@@ -171,7 +171,7 @@
   remote: onsite
   stack: [SystemVerilog, SVA, formal verification]
   domain: [hardware, GPU]
-  seniority: staff
+  seniority: senior
   tags: [big-company]
   compensation: GBP 55,930–79,900
   notes: >-
@@ -4247,7 +4247,7 @@
   remote: hybrid
   stack: [UVM, SVA, formal verification]
   domain: [automotive and industrial ICs]
-  seniority: staff
+  seniority: senior
   tags: [big-company]
   notes: >-
     Identifies sub-modules suited to formal verification and applies it; 7+

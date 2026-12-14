@@ -108,11 +108,14 @@ archive, the watchlist and every earlier run file in
 | Avature (Sandisk) | `avature.sandisk.com/Careers/SearchJobs/{query}`, in the browser | curl fails the TLS handshake; `folderOffset` paging does not work. |
 | Rippling detail | `https://api.rippling.com/platform/api/ats/v1/board/{slug}/jobs/{uuid}` | Gives the pay range and created date (Positron, Bronco AI). |
 | Phenom | BAE Systems: `POST jobs.baesystems.com/widgets` with `ddoKey:"refineSearch"` and `keywords` | The search-results HTML ignores its keyword; the widgets call honours it. Job pages embed `phApp.ddo` JSON. Read each job. |
-| Realtek | `POST recruit.realtek.com/Job/GetFilterList` (form-encoded `keyword`, or `job_type_id` from `/Job/GetAllTypeList`; 275 jobs on 2026-12-11) and `/Job/GetVacancyDetail?JobOppId={id}`, in the browser. `/Job/GetAllJobList` is capped at 200 and missed FV-661 | Postings at `/Job/JobDetail?jobid={id}`; no posted date. Grep 正規 (formal), JasperGold. |
+| Realtek | `POST recruit.realtek.com/Job/GetFilterList` (form-encoded `keyword` plus `xp=-1`, without which `Data` comes back empty, or `job_type_id` from `/Job/GetAllTypeList`; 275 jobs on 2026-12-11) and `/Job/GetVacancyDetail?JobOppId={id}`, in the browser. `/Job/GetAllJobList` is capped at 200 and missed FV-661 | Postings at `/Job/JobDetail?jobid={id}`; no posted date. Grep 正規 (formal), JasperGold. |
 | Alibaba | From a talent.alibaba.com page in the browser: `POST /position/search?_csrf={token}` with `{channel:"group_official_site",language:"zh",key:"验证",pageIndex:1,pageSize:50}`. Postings at `/off-campus/position-detail?lang=zh&positionId={id}` | The search honours `key` and returns the full text and `publishTime` (found Alibaba Cloud's FV expert on 2026-12-11). The list URL ignores its keyword. |
 | MokaHR (Tesla APAC) | `hire-r1.mokahr.com/social-recruitment/tesla/100004099#/jobs?keyword=formal`, in the browser | tesla.com's `site=IN` search redirects here. |
 | Oxford CoreHR | `my.corehr.com/pls/uoxrecruit/erq_jobspec_version_4.jobspec?p_id={id}` | Needs a browser (the page auto-submits a form); the jobs.ac.uk copy carries the same text and deadline. |
 | SenseHQ | L&T Technology Services `ltts.sensehq.com/careers/iframe/jobs?pageSize=250` | Jobs in `__NEXT_DATA__`. |
+| GreetingHR (Korean chip startups) | `https://{org}.career.greetinghr.com/{ko\|en}` lists `openingId` and title (DEEPX `deepx`, Rebellions `rebellions`, XCENA `xcena`) | `/o/{id}` carries `__NEXT_DATA__` → `openingsInfo` with `status` (OPEN), `dueDate` and `openDate`. Plain curl, no bot check (since 2026-12-14). |
+| Jobvite | Arteris: `jobs.jobvite.com/arteris/jobs?nl=0` | Add `?nl=0` to the list and to each `/arteris/job/{id}`, or the server redirects to the employer's iframe and returns an empty body. Postings carry JobPosting ld+json with `datePosted`. |
+| Dover | `https://app.dover.com/api/v1/inbound/application-portal-job/{uuid}` (Careerflow.ai `careerflow`) | `active`, `is_private`, `created`, pay and `visa_support`. Public postings at `app.dover.com/apply/{client}/{uuid}`. |
 
 Slugs are not always the company name: `mistral.ai` (with the dot),
 `pramaana-labs`, `convergentresearch` (Oath, and historically Lean FRO),
@@ -134,7 +137,7 @@ all wrong or stale.
 | Amazon | `https://www.amazon.jobs/en/search.json?base_query=...&result_limit=100&sort=recent` | Best queries: `automated reasoning`, `formal methods`, `"formal verification"` (hardware), `Isabelle`, `Dafny`, `Lean theorem`, `neuro-symbolic`, `Zelkova`. Pay is only on the HTML page. Many twin requisitions share the same text under different IDs. |
 | IBM | `POST https://www-api.ibm.com/search/api/v2` (appId `careers`, scope `careers2`) | Posting pages sit behind a bot challenge; the search API returns the full text. |
 | Oracle Recruiting Cloud | Oracle OCI `eeho.fa.us2.oraclecloud.com/...recruitingCEJobRequisitions` (site `CX_45001`); onsemi `hctz.fa.us2.oraclecloud.com` (site `CX_1001`, since 2026-11-18); Texas Instruments `edbz.fa.us2.oraclecloud.com` (site `CX`), DTU `efzu.fa.em2.oraclecloud.com` (site `CX_1`) and SDU `fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com` (site `CX_1001`), since 2026-11-22; a null `ExternalPostedStartDate` in the detail means the requisition was unposted, even if its page still shows Apply; SDU (site `CX_1001`); JPMorganChase `jpmc.fa.oraclecloud.com` (site `CX_1001`); University of Alberta `iaejup.fa.ocs.oraclecloud.com` | OCI: `keyword="formal methods"` returns more reqs than `TLA+`. JPMC: `Isabelle` or `TLA` isolates the AI Research reqs; `formal verification` is fuzzy. Detail: `recruitingCEJobRequisitionDetails` (`ExternalPostedStartDate`, `ExternalPostedEndDate`). |
-| AdaCore | `https://www.adacore.com/api/careers` with `X-Requested-With: XMLHttpRequest` | Postings link to HelloTalent. |
+| AdaCore | `https://www.adacore.com/api/careers` with `X-Requested-With: XMLHttpRequest` | Postings link to HelloTalent. Since 2026-12-14 curl gets 400 "Request origin is invalid"; read the careers page in the browser. |
 | Meta | metacareers.com, in a browser | Plain fetches return only the page shell. LinkedIn guest search finds Meta's FV roles; confirm them in the browser pane (2 ASIC FV reqs on 2026-11-02). |
 | iCIMS | Riverside Research `careers-riversideresearch.icims.com`, Peraton `careers-peraton.icims.com`, General Dynamics Mission Systems `careers-gdms.icims.com`, Stirling Dynamics `stirlingdynamics-jobs-expleo.icims.com` | No lister in `check.py` yet; read the posting page. |
 | Avature | Siemens `jobs.siemens.com/.../SearchJobs/{query}` | Pages of 6 via `folderOffset`; Siemens, Bloomberg and Two Sigma take `?search=`, not `?keyword=`. |
@@ -338,6 +341,15 @@ Skip these, or handle them differently, next time.
   - No FV today: Majestic Labs, Ambiq, Tensordyne, Extropic, Fab2, Alice & Bob, IQM, Together AI, Zyphra, Lila Sciences, Factory, Warp, Qodo, Gauntlet, Provable, Symbiotic, Eclipse, Huawei Canada (its LLM FM role is gone), Noeon Research; no careers page: Intrinsic Technologies, Lexifina, Moores Lab AI, Functorial, InduByte, Lampson, Nectry, CratonOS, Tuple Technologies. Formal's 2026-12-08 Series A is agent access control.
   - Rosters: DVCon's new exhibitors have no FV roles; ETAPS 2027 sponsors are AWS and Axiom Math (iFM is now iFS); ICFP 2026 adds Nectry; the TLA+ Community Event adds Aneo; POPL/CPP 2027 authors add Nokia Bell Labs; YC F26/P26 adds Topos (Swarmageddon).
   - Strativ's theorem-proving FV role is a recruiter post for an unnamed "frontier AI startup", not ChipAgents; the VU Amsterdam Isabelle page is a 2021 ad. Drop both leads.
+- **On 2026-12-14:**
+  - Workday answered 429 to the sweep on all 30 tenants it queried, and to 46 of 64 board roles an hour later; a pass of single calls at 15 s spacing, 20 minutes after that, settled more. Microsoft's PCSX search answered 429 after its first page (6 tries over 18 minutes), but `position_details` at 21 s spacing drew none. Qualcomm's sweep answered 429.
+  - Google "Job not found" pages also render a sidebar of search results, so "Minimum qualifications" can appear on a closed posting's page. Settle Google closures on the "Job not found" text (in the browser, `document.body.innerText`), not on the qualifications block. One lane reported FV-061 live this way; it is closed.
+  - amazon.jobs redirects curl without a browser User-Agent to atoz; with one, live postings return 200 and closed ones 404. AMD's `/api/jobs/{id}` returns 404 even for live jobs; decide from the keyword search.
+  - Endpoints: ServiceNow's `careers.servicenow.com/sitemap.xml` lists all 927 requisitions (the list page ignores paging and search); careers.inl.gov loads without a Cloudflare check, and its Oracle REST search (site `CX_1`) works from the page; Gothenburg's vacancies link to ReachMee `I005/1035` (site 7), which curl reads; NUS posting pages answer 302 to curl, but the SuccessFactors RSS (`keywords=(formal)`, `(Mathur)`) is plain XML.
+  - Blocked: AdaCore's API (400), Kestrel (timeout), Sequent (no response), MathWorks (Akamai), DOU (Cloudflare), southampton.ac.uk (403), LinkedIn (429 for 30 minutes, then about half the calls).
+  - No FV today: Reka, Cartesia, H Company, Relace, Greptile, CodeRabbit, Endor Labs, Theori, depthfirst, Irregular, Haize Labs, Goodfire, Vercel, Fastly, Luminal, Consensys, Starknet Foundation, Plasma AI, LIMS, XCENA, Qubika, L&T Technology Services; no ATS: Blaize, Andes, Ampere, Expedera, untyped.ai, Lanyon AI; about 600 GitHub organisations with Lean, Rocq, Isabelle, Dafny, TLA+, Verus or SymbiYosys repositories gave nothing new with a careers page.
+  - Rosters: TACAS 2027 papers (notification 2026-12-22), DVCon US 2027 papers (2027-01-14) and CAV 2027 sponsors are not out yet. The Getro board jobs.ascend.vc found Athanor.
+  - Tesla's four DV leads of 2026-12-11 are live but have no formal content; Qubika's LinkedIn lead has no FV posting; INL's two formal methods roles are gone; Tenstorrent's "LinkedIn-only" Bengaluru FV role is on Greenhouse (5145059007).
 - **Google DeepMind's Greenhouse board is gone (404).** DeepMind roles are now
   only on Google Careers.
 - **The HN "Who is hiring" thread** appears around 15:00–16:00 UTC on the
@@ -439,7 +451,7 @@ GlobalFoundries, Altera, Broadcom, AFRY and ServiceNow, and the maintainer added
 Anthropic, OpenAI and Anduril. The 2026-11-09 run added Microchip, Renesas,
 Infineon, General Dynamics Mission Systems, JPMorganChase and Axis
 Communications (about 5,000 staff, the borderline). The 2026-11-13 run added
-STMicroelectronics, Ciena, Ericsson, Palo Alto Networks and BAE Systems. The 2026-12-07 run proposes Tesla, Realtek and Alibaba; the 2026-12-11 run proposes Zoox (an Amazon subsidiary). Not tagged: Draper, Semidynamics,
+STMicroelectronics, Ciena, Ericsson, Palo Alto Networks and BAE Systems. The 2026-12-07 run proposes Tesla, Realtek and Alibaba; the 2026-12-11 run proposes Zoox (an Amazon subsidiary). Not tagged: Draper, Athanor, DEEPX, Arteris, Careerflow.ai, Rebellions, Semidynamics,
 Positron AI, Codasip, OLIX, Fidus Systems, Cirrus Logic, Ceva,
 Neurophos, Baya Systems, Architect Labs and Stirling Dynamics, and also not: Jane
 Street (about 3,000 staff), Astera Labs, SiFive, Tenstorrent, Mistral,
@@ -481,6 +493,7 @@ universities.
   Enflame's AI/GPU DV role and Iravan Technologies' FV lead (LinkedIn only), and
   Noeon Research's careers.
 - **New on 2026-12-11:** the Gothenburg (Josef Urban) theorem-proving researcher post (gu.se 404), Cisco's Formal Design Engineer Lead and Arteris' hardware security researcher (LinkedIn only), Intel JR0288981, Broadcom R028151, Analog Devices R269762, NVIDIA JR2030845 and SiFive R-101353 (Workday 429), Tesla DV roles 250581, 267653, 285088 and 281127, and ServiceNow's new careers site.
+- **New on 2026-12-14:** search the Workday tenants first in the next run (none was searched this run); swap candidates Cisco 2031692 and Tenstorrent 5145059007 (core FV at employers whose board roles are nice-to-have); NUS FOCS Lab (Mathur) posts; AdaCore in the browser; Acrab's IC Verification Engineer (text not in the HTML); Axiōma Search's London "frontier AI chip design" founding engineer (recruiter, client unnamed); the TACAS 2027 and DVCon US 2027 author lists once published.
 - **Kry10 (FV-183):** its careers page lists only a Project Manager, though the
   PDF still loads; the maintainer decides.
 
@@ -500,3 +513,4 @@ universities.
 | 2026-12-03 | pedrotst | 58 (32 + 26 your call; skips and over-the-cap roles counted) | 32: 25 core FV, 7 FV as a nice-to-have (+26 your call) | 32 (all recommended, in one PR with the re-check; FV-625 to FV-654, and FV-018 and FV-265 restored) | [2026-12-03](search-runs/2026-12-03.md) |
 | 2026-12-07 | pedrotst | 44 (16 + 9 your call + 19 over the cap; skips counted) | 16: 13 core FV, 3 FV as a nice-to-have (+9 your call) | 16 (all recommended, in one PR with the re-check; FV-655 to FV-670) | [2026-12-07](search-runs/2026-12-07.md) |
 | 2026-12-11 | pedrotst | 90 (24 + 22 your call + 44 over the cap; skips counted) | 24: 20 core FV, 4 FV as a nice-to-have (+22 your call) | 24 (all recommended; FV-671 to FV-694) | [2026-12-11](search-runs/2026-12-11.md) |
+| 2026-12-14 | pedrotst | 26 (14 + 12 your call; skips and over-the-cap roles counted) | 14: 11 core FV, 3 FV as a nice-to-have (+12 your call); 8 refill cap slots freed by the same day's re-check | pending | [2026-12-14](search-runs/2026-12-14.md) |

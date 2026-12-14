@@ -63,6 +63,7 @@ Claude subscription's 5-hour usage limit in our runs.
 | `stack` | yes | Verification tools the posting names: Lean, Rocq, Isabelle, Agda, SMT, TLA+, F\*, K, SystemVerilog, hax, Verus, … |
 | `domain` | yes | Where the work lands: hardware, cryptography, compilers, blockchain, AI safety, aerospace, finance, … |
 | `seniority` | yes | One of the values in `data/schema.json` |
+| `fv_focus` | yes for open roles | How much of the job is formal verification: `core` (the job or its main duty), `mixed` (one real part of a broader job) or `peripheral` (a plus). The board's default “Most relevant” order sorts by it; [docs/fv-focus.md](docs/fv-focus.md) explains how to choose. The maintainer may correct it |
 | `tags` | no | `[big-company]` for big tech, the major chip, EDA and aerospace groups, and their subsidiaries (roughly 5,000 staff or more). Used only by the site's employer filter; it is not shown on the board |
 | `posted` | no | ISO date the employer published the posting, as the posting or its job board states it. Leave it out when no date is shown rather than guessing. The site's "newest first" order uses it |
 | `last_verified` | yes | ISO date on which you confirmed the posting was live |

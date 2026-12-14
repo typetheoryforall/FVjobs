@@ -44,6 +44,12 @@ To hear about new roles, subscribe to the
 [RSS feed](https://jobs.typetheoryforall.com/feed.xml) in any feed
 reader; it lists every open role, newest listing first.
 
+The board lists roles “Most relevant” first: roles where formal verification is
+the core of the job, then roles where it is a substantial part, then roles where
+it is a plus, newest first within each group. “Newest first” and the other
+orders are one click away. The tiers are explained in
+[docs/fv-focus.md](docs/fv-focus.md).
+
 If you want inspiration for using the board with AI in your own job search,
 [Keeping Track of My Job Search with Claude and Notion](https://pedroabreu0.github.io/blog/2026/11/02/AI-Job-Search-With-Notion)
 shows one setup: an agent reads the feed, matches new roles against a checked

@@ -18,6 +18,11 @@
         "enum": ["academic", "ai-for-proof", "software", "hardware", "cryptocurrency"],
         "description": "Kind of formal verification: academic post, AI for proof and autoformalization, software, hardware, or cryptocurrency (blockchain, smart contracts, ZK)"
       },
+      "fv_focus": {
+        "type": "string",
+        "enum": ["core", "mixed", "peripheral"],
+        "description": "Curated centrality of formal verification to the role; omit until classified"
+      },
       "url":      { "type": "string", "pattern": "^https://" },
       "location": { "type": "string", "minLength": 1 },
       "remote": {

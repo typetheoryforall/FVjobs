@@ -97,6 +97,18 @@ def check_forms():
     return errors
 
 
+def focus_warnings(entries, name):
+    """Warn about open roles awaiting curator classification, not archived roles."""
+    if name != "jobs.yml":
+        return []
+    return [
+        f"{e.get('company')} — {e.get('role')}: missing fv_focus; classify as "
+        "core, mixed, or peripheral"
+        for e in entries
+        if isinstance(e, dict) and "fv_focus" not in e
+    ]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--assign-ids", action="store_true",
@@ -112,6 +124,7 @@ def main():
 
     for name in FILES:
         entries = load(name)
+        warnings.extend(focus_warnings(entries, name))
         for err in validator.iter_errors(entries):
             if err.validator == "required" and "'id'" in err.message:
                 continue  # reported below, with the command that fixes it

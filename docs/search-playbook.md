@@ -68,7 +68,7 @@ archive, the watchlist and every earlier run file in
 6. **Triage.** Merge, de-duplicate by URL, drop candidates an earlier run file
    already lists unless something material changed, re-check each candidate
    independently, sort into recommend / your call / skip, give each one a
-   [category and, where it applies, the big-company tag](#categories-and-tags),
+   [category, focus classification, and where applicable the big-company tag](#categories-and-tags),
    record the employer's posting date as `posted` (Ashby `publishedAt`, Lever
    `createdAt`, Greenhouse `first_published`, Workday `startDate`, Eightfold
    `postedTs`, Personio `createdAt`, amazon.jobs `posted_date`, or the date on
@@ -440,6 +440,32 @@ Every entry needs a `category`; CONTRIBUTING.md defines the values. How the
 - `cryptocurrency`: blockchain, smart contracts and ZK (CertiK, Runtime
   Verification, Veridise). Cryptography that is not about blockchains stays in
   `software`.
+
+Every candidate also needs an `fv_focus` tier (`core`, `mixed` or
+`peripheral`), which the board's default "Most relevant" order sorts by.
+[`docs/fv-focus.md`](fv-focus.md) says how to choose one. It follows from the
+core / nice-to-have split in the scope calls: core-FV candidates are `core`
+when FV is the job and `mixed` when it is one part of a broader job, and
+nice-to-have candidates are `peripheral`. Put the tier and the posting line it
+rests on in every candidate row.
+
+How the 2026-12-14 review of the 35 roles left unclassified settled the hard
+cases:
+
+- Unreadable duties (Workday 429, JS-only pages) are not a reason to leave a
+  role unclassified. Use the qualifications, the title and the run file's
+  evidence: an FV title made Intel, SiFive and RTX BBN `core`, and required FV
+  methodology made Microchip, Altera and GlobalFoundries `mixed`.
+- Open applications at FV companies (Runtime Verification, &Truth, pereq,
+  Theorem) are `core`, like Math Inc and Cajal before them.
+- Broad calls that name verification among a few areas (MPI-SWS postdocs) are
+  `mixed`; calls where it is one of many (Northeastern faculty) are
+  `peripheral`.
+- Adjacent roles without FV duties (Topos's CatColab RSE, Mercor's
+  mathematician network, a design role that only asks for familiarity with
+  formal) are `peripheral`.
+- Postings with no FV content at all (two compiler roles from the scaffold)
+  were archived, not classified.
 
 Tag `big-company` on big tech, the major chip, EDA and aerospace groups, and
 their subsidiaries (roughly 5,000 staff or more). On 2026-10-27: Airbus,

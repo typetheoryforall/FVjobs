@@ -116,13 +116,16 @@
     <p class="shown" id="shown" tabindex="-1" aria-live="polite"></p>
     <label class="sort">Order
       <select id="order">
+        <option value="focus" selected>Most relevant</option>
         <option value="newest">Newest first</option>
         <option value="oldest">Oldest first</option>
         <option value="az">Company A–Z</option>
       </select>
     </label>
   </div>
-  <p class="undated" id="undated">Roles whose posting gives no date are listed last.</p>
+  <p class="undated" id="undated">Roles without a posting date are listed last within each focus group.</p>
+  <p class="ranking-note">Most relevant lists roles where formal verification is the core of the job first, then roles where it is a substantial part, then roles where it is a plus; newest first within each group.
+    <a href="{{repo}}/blob/main/docs/fv-focus.md">How FV focus is defined</a>.</p>
   <ol class="jobs" id="jobs">{{jobs}}
   </ol>
   <div class="paging">

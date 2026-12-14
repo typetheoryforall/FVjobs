@@ -1887,24 +1887,6 @@
   last_verified: 2026-12-07
   closed: 2026-12-14
 
-- id: FV-315
-  company: Microsoft
-  role: Design Verification Engineer II
-  category: hardware
-  url: https://apply.careers.microsoft.com/careers/job/1970393557051080
-  location: Bangalore / Noida, India
-  remote: hybrid
-  stack: [SVA, formal tools, UVM]
-  domain: [Microsoft silicon]
-  seniority: engineer
-  tags: [big-company]
-  notes: >-
-    A second India requisition, 1970393556957365 (India, multiple locations,
-    same title and date), may be a twin; it was not fetched.
-  posted: '2026-11-02'
-  last_verified: 2026-11-09
-  closed: 2026-11-13
-
 - id: FV-316
   company: Microsoft
   role: Principal Design Verification Engineer

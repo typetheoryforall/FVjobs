@@ -162,6 +162,43 @@
   posted: '2026-11-17'
   last_verified: 2026-12-14
 
+- id: FV-695
+  company: Advanced Micro Devices (AMD)
+  role: Staff Silicon Design Engineer
+  category: hardware
+  url: https://careers.amd.com/careers-home/jobs/102562
+  location: Cambridge, UK
+  remote: onsite
+  stack: [SystemVerilog, SVA, formal verification]
+  domain: [hardware, GPU]
+  seniority: staff
+  tags: [big-company]
+  compensation: GBP 55,930–79,900
+  notes: >-
+    Verifies AMD graphics IP "while developing expertise in formal
+    verification": builds formal environments, properties and assumptions. No
+    prior FV experience required.
+  posted: '2026-12-01'
+  last_verified: 2026-12-14
+
+- id: FV-696
+  company: Advanced Micro Devices (AMD)
+  role: Senior Silicon Design Engineer
+  category: hardware
+  url: https://careers.amd.com/careers-home/jobs/105700
+  location: Penang, Malaysia
+  remote: onsite
+  stack: [SystemVerilog, SVA, formal verification]
+  domain: [hardware]
+  seniority: senior
+  tags: [big-company]
+  compensation: MYR 87,500–125,000
+  notes: >-
+    Ports or creates the formal verification environment for a new design and
+    guides the FV team.
+  posted: '2026-12-11'
+  last_verified: 2026-12-14
+
 - id: FV-213
   company: AFRY
   role: UVM Verification specialist
@@ -479,6 +516,24 @@
     153,600–215,000). Other requisitions:
     https://www.amazon.jobs/en/jobs/10608292/formal-verification-engineer-annapurna-labs.
   posted: '2026-07-25'
+  last_verified: 2026-12-14
+
+- id: FV-697
+  company: Amazon (Annapurna Labs)
+  role: Applied Scientist II, Formal Verification
+  category: hardware
+  url: https://www.amazon.jobs/en/jobs/10623357/applied-scientist-ii-formal-verification
+  location: Cupertino, CA
+  remote: onsite
+  stack: [model checking, BMC, IC3/PDR, SAT/SMT]
+  domain: [hardware, AI accelerators, FV tools]
+  seniority: engineer
+  tags: [big-company]
+  compensation: USD 171,600–222,200
+  notes: >-
+    Builds Amazon's in-house hardware model checker, meant to outperform
+    commercial formal tools, including LLM-assisted proofs. PhD level.
+  posted: '2026-12-08'
   last_verified: 2026-12-14
 
 - id: FV-011
@@ -1240,6 +1295,22 @@
   posted: '2026-12-06'
   last_verified: 2026-12-14
 
+- id: FV-698
+  company: Arteris
+  role: Hardware Verification Engineer
+  category: hardware
+  url: https://jobs.jobvite.com/arteris/job/oCrizfwE
+  location: Kraków, Poland
+  remote: onsite
+  stack: [SystemVerilog, UVM, Python, C++]
+  domain: [NoC interconnect IP]
+  seniority: engineer
+  notes: >-
+    FV is a nice-to-have: "Experience in formal proof verification methodology
+    is a plus". First published in January 2026.
+  posted: '2026-01-14'
+  last_verified: 2026-12-14
+
 - id: FV-028
   company: Astera Labs
   role: Distinguished Formal Verification
@@ -1391,6 +1462,24 @@
     about. Folds the forward-deployed internship:
     https://jobs.ashbyhq.com/atalanta/f7625af9-5408-44bd-a707-7f4519ca41d8.
   posted: '2026-11-12'
+  last_verified: 2026-12-14
+
+- id: FV-699
+  company: Athanor
+  role: Member of Technical Staff
+  category: hardware
+  url: https://athanor-ai.com/careers/mts
+  location: Seattle, WA / remote
+  remote: remote
+  stack: [Lean 4, Rust, model checking, equivalence checking, SymbiYosys, EBMC]
+  domain: [AI for formal verification, hardware verification]
+  seniority: engineer
+  compensation: USD 100,000–250,000 plus equity
+  notes: >-
+    AI-orchestrated formal verification of hardware and software claims
+    (product Kairos), with "Lean proofs that gate customer releases". Comfort
+    with model checking, theorem proving or equivalence checking required; Lean
+    4, Verus and Dafny are nice to have.
   last_verified: 2026-12-14
 
 - id: FV-599
@@ -1978,6 +2067,25 @@
     that each version behaves like the original. To apply, open a PR to Talos
     (their open-source Lean Wasm interpreter), then email careers@caj.al. They
     say they do not look at CVs.
+  last_verified: 2026-12-14
+
+- id: FV-700
+  company: Careerflow.ai
+  role: ASIC Verification Engineer
+  category: hardware
+  url: https://app.dover.com/apply/careerflow/550b5a32-8e0d-4c54-9ff9-a8d5f8fff8ee
+  location: Remote (Argentina, Mexico, Nigeria, Philippines, Bangladesh, Sri Lanka, Brazil, Ghana, Colombia, Egypt, Turkey, India, Viet Nam)
+  remote: remote
+  stack: [SVA, JasperGold, VC Formal, Questa Formal, SymbiYosys, EBMC, Verilator]
+  domain: [AI benchmarks, hardware verification]
+  seniority: engineer
+  work_authorization: No visa support
+  compensation: USD 25/hour, 8-week full-time contract
+  notes: >-
+    Contract work writing hardware verification tasks for AI agent benchmarks,
+    including formal testbenches (assumptions, covers, proof depth, vacuity).
+    Hands-on formal property verification experience required.
+  posted: '2026-12-01'
   last_verified: 2026-12-14
 
 - id: FV-559
@@ -2875,6 +2983,22 @@
   posted: '2026-12-07'
   last_verified: 2026-12-14
 
+- id: FV-701
+  company: DEEPX
+  role: '[HW] SoC Bus Verification Engineer'
+  category: hardware
+  url: https://deepx.career.greetinghr.com/o/215736
+  location: Seongnam (Pangyo), South Korea
+  remote: onsite
+  stack: [SystemVerilog, UVM, SVA]
+  domain: [AI NPU SoCs, AXI/CHI/ACE interconnect]
+  seniority: engineer
+  notes: >-
+    FV is a nice-to-have: "Familiarity with Formal Verification tools and
+    property checking (SVA)".
+  posted: '2026-05-08'
+  last_verified: 2026-12-14
+
 - id: FV-514
   company: Delos Data
   role: Verification Engineer
@@ -3496,6 +3620,26 @@
   posted: '2026-09-17'
   last_verified: 2026-12-14
 
+- id: FV-702
+  company: General Dynamics Mission Systems
+  role: FPGA Design Verification Engineer
+  category: hardware
+  url: https://careers-gdms.icims.com/jobs/81240/fpga-design-verification-engineer/job
+  location: Dedham, MA
+  remote: onsite
+  stack: [SystemVerilog, UVM, SVA]
+  domain: [defence FPGAs]
+  seniority: engineer
+  tags: [big-company]
+  work_authorization: US citizenship required; DoD Secret clearance
+  compensation: USD 119,941–133,000 (Senior twin USD 176,052–195,000)
+  notes: >-
+    FV is a nice-to-have: "Exposure to the Register Abstraction Layer (RAL) or
+    Formal Verification tools". Folds the Senior FPGA Design Verification
+    Engineer twin, https://careers-gdms.icims.com/jobs/81241/senior-fpga-design-verification-engineer/job.
+  posted: '2026-11-13'
+  last_verified: 2026-12-14
+
 - id: FV-280
   company: GlobalFoundries
   role: Digital Design Manager
@@ -3694,6 +3838,41 @@
     equivalence proofs, paired with AI coding agents. FV experience required;
     Lean preferred.
   posted: '2026-12-11'
+  last_verified: 2026-12-14
+
+- id: FV-703
+  company: Google
+  role: Senior Formal Verification Engineer, CPU
+  category: hardware
+  url: https://www.google.com/about/careers/applications/jobs/results/113837577001149126-senior-formal-verification-engineer-cpu
+  location: Mountain View, CA / Austin, TX / Portland, OR
+  remote: onsite
+  stack: [SVA, JasperGold, VC Formal, Questa Formal]
+  domain: [hardware, CPU]
+  seniority: senior
+  tags: [big-company]
+  compensation: USD 163,000–236,000 plus bonus and equity
+  notes: >-
+    Owns the formal verification strategy for Google's custom CPU; 8 years of
+    formal verification experience required.
+  posted: '2026-12-03'
+  last_verified: 2026-12-14
+
+- id: FV-704
+  company: Google
+  role: Senior Silicon Design Verification Engineer, Google Cloud
+  category: hardware
+  url: https://www.google.com/about/careers/applications/jobs/results/104718674236973766-senior-silicon-design-verification-engineer-google-cloud
+  location: Bengaluru, India
+  remote: onsite
+  stack: [SystemVerilog, SVA, formal tools, UVM]
+  domain: [hardware, Google Cloud silicon]
+  seniority: senior
+  tags: [big-company]
+  notes: >-
+    Duties include verifying designs "with SystemVerilog Assertions and
+    industry leading formal tools".
+  posted: '2026-12-01'
   last_verified: 2026-12-14
 
 - id: FV-282
@@ -4057,6 +4236,25 @@
     Chooses between simulation, formal and AI-assisted techniques for digital
     IP verification; good knowledge of formal verification is required.
   posted: '2026-12-11'
+  last_verified: 2026-12-14
+
+- id: FV-705
+  company: Infineon Technologies
+  role: Senior Staff Verification Engineer (f/m/div)
+  category: hardware
+  url: https://jobs.infineon.com/careers/job/563808972432045
+  location: Belgrade, Serbia
+  remote: hybrid
+  stack: [UVM, SVA, formal verification]
+  domain: [automotive and industrial ICs]
+  seniority: staff
+  tags: [big-company]
+  notes: >-
+    Identifies sub-modules suited to formal verification and applies it; 7+
+    years of metric-driven and formal verification required. Folds the Belgrade
+    Staff Verification Engineer twin (SVA for formal in the duties),
+    https://jobs.infineon.com/careers/job/563808972516168.
+  posted: '2026-12-04'
   last_verified: 2026-12-14
 
 - id: FV-526
@@ -5444,6 +5642,43 @@
   posted: '2026-12-01'
   last_verified: 2026-12-14
 
+- id: FV-706
+  company: Microsoft
+  role: Principal Design Verification Engineer
+  category: hardware
+  url: https://apply.careers.microsoft.com/careers/job/1970393557053182
+  location: Raleigh, NC / Austin, TX
+  remote: hybrid
+  stack: [UVM, SVA, formal verification]
+  domain: [Microsoft silicon]
+  seniority: principal
+  tags: [big-company]
+  work_authorization: Export control; passport or citizenship check
+  compensation: USD 142,800–274,800 (Bay Area and New York USD 188,000–304,200)
+  notes: >-
+    Develops and enhances "UVM and/or Formal verification environments"; formal
+    verification experience preferred. Three days a week in the office.
+  posted: '2026-12-01'
+  last_verified: 2026-12-14
+
+- id: FV-315
+  company: Microsoft
+  role: Design Verification Engineer II
+  category: hardware
+  url: https://apply.careers.microsoft.com/careers/job/1970393556957365
+  location: Bangalore, India
+  remote: hybrid
+  stack: [SVA, formal tools, UVM]
+  domain: [Microsoft silicon]
+  seniority: engineer
+  tags: [big-company]
+  notes: >-
+    Duties include formally verifying designs "with SVA and industry leading
+    formal tools". Requisition 1970393556957365 was re-posted on 2026-12-14;
+    the original 1970393557051080 closed on 2026-11-13.
+  posted: '2026-11-02'
+  last_verified: 2026-12-14
+
 - id: FV-319
   company: Mirafra Technologies
   role: Formal Verification
@@ -5574,6 +5809,23 @@
     deadline.
   posted: '2026-09-15'
   last_verified: 2026-11-22
+
+- id: FV-707
+  company: National University of Singapore
+  role: Research Fellow (Formal Methods for Safe and Secure Hardware)
+  category: academic
+  url: https://careers.nus.edu.sg/NUS/job/COMPUTING-Research-Fellow-%28Formal-Methods-for-Safe-and-Secure-Hardware%29-Kent/62313644/
+  location: Singapore
+  remote: onsite
+  stack: [type systems, SMT, Lean, Rocq, Isabelle]
+  domain: [hardware design languages, compiler correctness]
+  seniority: postdoc
+  notes: >-
+    Umang Mathur's FOCS Lab: formal foundations and automated verification for
+    hardware design (Anvil). Proof assistants are desirable. Req 35230; no
+    deadline stated.
+  posted: '2026-12-13'
+  last_verified: 2026-12-14
 
 - id: FV-568
   company: Neuralink

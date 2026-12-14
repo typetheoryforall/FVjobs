@@ -22,6 +22,7 @@ import xml.etree.ElementTree as ET
 import yaml
 
 import analytics
+from ranking import sort_by_focus
 from regions import REGION_LABEL, WORLDWIDE, regions as region_set
 
 REMOTE_LABEL = {
@@ -205,9 +206,10 @@ def region_options(jobs):
 
 
 def newest_first(jobs):
-    """Open roles by the employer's posting date, newest first, as the board
-    shows them by default. Roles with no posting date go last. The sort is
-    stable, so roles posted the same day stay in company order."""
+    """Open roles by the employer's posting date, newest first. Roles with no
+    posting date go last. The sort is stable, so roles posted the same day stay
+    in company order. The board renders "Most relevant" (sort_by_focus) by
+    default; the page's script applies this order when it is chosen."""
     dated = sorted((e for e in jobs if e.get("posted")), key=lambda e: e["posted"], reverse=True)
     return dated + [e for e in jobs if not e.get("posted")]
 
@@ -339,7 +341,7 @@ def main():
         .replace("{{regions}}", region_options(jobs))
         .replace("{{arrangements}}", arrangements(jobs))
         .replace("{{repo}}", REPO)
-        .replace("{{jobs}}", "".join(job(e) for e in newest_first(jobs)))
+        .replace("{{jobs}}", "".join(job(e) for e in sort_by_focus(jobs)))
         .replace("{{archive_count}}", str(len(archive)))
         .replace("{{archive}}", "".join(job(e, closed=True) for e in archive))
     )

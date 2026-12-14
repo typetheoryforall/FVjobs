@@ -3,6 +3,21 @@
 # Same fields as jobs.yml, plus `closed` (the date it was found to be gone).
 # A role keeps its id when it moves here.
 
+- id: FV-001
+  company: Access Softek Toolchains
+  role: Compiler Developer (LLVM, C++)
+  category: software
+  url: https://jobs.lever.co/accesssoftek/55497b30-5fbc-4fda-81ce-91752ae1599a
+  location: Anywhere
+  remote: remote-worldwide
+  stack: [LLVM, Clang, C++]
+  domain: [compilers, toolchains]
+  seniority: engineer
+  work_authorization: No restriction stated; "work from anywhere in the world"
+  posted: '2019-11-18'
+  last_verified: 2026-12-14
+  closed: 2026-12-14
+
 - id: FV-002
   company: AdaCore
   role: 'Internship - SPARK: Formally verify an ordered set/map library in SPARK'
@@ -1024,6 +1039,20 @@
   posted: '2026-09-01'
   last_verified: 2026-11-22
   closed: 2026-11-28
+
+- id: FV-049
+  company: eleQtron
+  role: Compiler Engineer (f/m/d)
+  category: software
+  url: https://eleqtron.com/jobs/compiler-engineer-f-m-d/
+  location: Hamburg or Siegen, Germany
+  remote: onsite
+  stack: [LLVM, MLIR, QIR, C++, Rust]
+  domain: [quantum, compilers]
+  seniority: engineer
+  posted: '2026-09-22'
+  last_verified: 2026-12-14
+  closed: 2026-12-14
 
 - id: FV-050
   company: EPFL

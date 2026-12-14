@@ -441,22 +441,31 @@ Every entry needs a `category`; CONTRIBUTING.md defines the values. How the
   Verification, Veridise). Cryptography that is not about blockchains stays in
   `software`.
 
-Every candidate also needs an `fv_focus` classification:
+Every candidate also needs an `fv_focus` tier (`core`, `mixed` or
+`peripheral`), which the board's default "Most relevant" order sorts by.
+[`docs/fv-focus.md`](fv-focus.md) says how to choose one. It follows from the
+core / nice-to-have split in the scope calls: core-FV candidates are `core`
+when FV is the job and `mixed` when it is one part of a broader job, and
+nice-to-have candidates are `peripheral`. Put the tier and the posting line it
+rests on in every candidate row.
 
-- `core`: formal verification is a primary responsibility.
-- `mixed`: formal verification is a substantial responsibility alongside
-  other work.
-- `peripheral`: formal verification is optional or supplementary.
+How the 2026-12-14 review of the 35 roles left unclassified settled the hard
+cases:
 
-Base the tier on the posting's responsibilities. Qualifications may provide
-context but do not establish a tier by themselves; do not rely solely on a
-title or named tools. If duty evidence is insufficient, put
-`unclassified (insufficient duty evidence)` in the audit-list `fv_focus` column
-and state what evidence or maintainer decision is needed. This audit status is
-not a fourth classification value and must never be written to `data/jobs.yml`.
-Include the proposed `fv_focus` value and its evidence in every candidate row.
-The maintainer must be able to inspect and correct each proposed classification
-before approving additions to `data/jobs.yml`.
+- Unreadable duties (Workday 429, JS-only pages) are not a reason to leave a
+  role unclassified. Use the qualifications, the title and the run file's
+  evidence: an FV title made Intel, SiFive and RTX BBN `core`, and required FV
+  methodology made Microchip, Altera and GlobalFoundries `mixed`.
+- Open applications at FV companies (Runtime Verification, &Truth, pereq,
+  Theorem) are `core`, like Math Inc and Cajal before them.
+- Broad calls that name verification among a few areas (MPI-SWS postdocs) are
+  `mixed`; calls where it is one of many (Northeastern faculty) are
+  `peripheral`.
+- Adjacent roles without FV duties (Topos's CatColab RSE, Mercor's
+  mathematician network, a design role that only asks for familiarity with
+  formal) are `peripheral`.
+- Postings with no FV content at all (two compiler roles from the scaffold)
+  were archived, not classified.
 
 Tag `big-company` on big tech, the major chip, EDA and aerospace groups, and
 their subsidiaries (roughly 5,000 staff or more). On 2026-10-27: Airbus,

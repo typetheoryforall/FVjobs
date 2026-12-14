@@ -13,6 +13,7 @@
   company: '&Truth'
   role: Open applications (formal verification, Lean)
   category: software
+  fv_focus: core
   url: https://jobs.ashbyhq.com/andtruth/163588d2-05f9-4f90-aefe-c8c5778e3a40
   location: Palo Alto, CA / Singapore
   remote: onsite
@@ -78,20 +79,6 @@
     Consultancy seat in Accenture's silicon engineering practice: formal
     environments, model checking and equivalence checking; 3+ years of SoC
     verification.
-  last_verified: 2026-12-14
-
-- id: FV-001
-  company: Access Softek Toolchains
-  role: Compiler Developer (LLVM, C++)
-  category: software
-  url: https://jobs.lever.co/accesssoftek/55497b30-5fbc-4fda-81ce-91752ae1599a
-  location: Anywhere
-  remote: remote-worldwide
-  stack: [LLVM, Clang, C++]
-  domain: [compilers, toolchains]
-  seniority: engineer
-  work_authorization: No restriction stated; "work from anywhere in the world"
-  posted: '2019-11-18'
   last_verified: 2026-12-14
 
 - id: FV-598
@@ -370,6 +357,7 @@
   company: Altera
   role: Senior Debug Verification Engineer
   category: hardware
+  fv_focus: mixed
   url: https://altera.wd1.myworkdayjobs.com/Altera/job/San-Jose-California-United-States/Senior-Debug-Verification-Engineer_R03260
   location: San Jose, CA
   remote: onsite
@@ -389,6 +377,7 @@
   company: Altera
   role: Senior Lead Engineer - Design Verification
   category: hardware
+  fv_focus: mixed
   url: https://altera.wd1.myworkdayjobs.com/Altera/job/San-Jose-California-United-States/Senior-Lead-Engineer---Design-Verification_R03526
   location: San Jose, CA
   remote: onsite
@@ -664,6 +653,7 @@
   company: Amazon Web Services
   role: Applied Scientist II, AWS Quick
   category: ai-for-proof
+  fv_focus: peripheral
   url: https://www.amazon.jobs/en/jobs/10593922/applied-scientist-ii-aws-quick
   location: Santa Clara, CA / New York, NY / Seattle, WA
   remote: onsite
@@ -842,6 +832,7 @@
   company: Analog Devices
   role: Staff Design Verification Engineer
   category: hardware
+  fv_focus: mixed
   url: https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-RMZ/Staff-Design-Verification-Engineer_R262915
   location: Bangalore, India
   remote: onsite
@@ -1088,6 +1079,7 @@
   company: Apple
   role: Cryptography Engineer, SEAR
   category: software
+  fv_focus: mixed
   url: https://jobs.apple.com/en-us/details/200676086/cryptography-engineer-sear
   location: Paris, France
   remote: onsite
@@ -2580,6 +2572,7 @@
   company: Ciena
   role: Senior ASIC Design Engineer - Client IP
   category: hardware
+  fv_focus: peripheral
   url: https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Digital-Senior-Design-Engineer_R030693
   location: Ottawa, ON, Canada
   remote: onsite
@@ -3078,6 +3071,7 @@
   company: Cornell University
   role: Postdoc in formal methods and programming languages (Alexandra Silva's group)
   category: academic
+  fv_focus: core
   url: https://lists.seas.upenn.edu/pipermail/types-announce/2026/012748.html
   location: Ithaca, NY, USA
   remote: onsite
@@ -3304,19 +3298,6 @@
     FV is a nice-to-have: exposure to formal verification (JasperGold or
     similar) is a way to stand out.
   posted: '2026-10-21'
-  last_verified: 2026-12-14
-
-- id: FV-049
-  company: eleQtron
-  role: Compiler Engineer (f/m/d)
-  category: software
-  url: https://eleqtron.com/jobs/compiler-engineer-f-m-d/
-  location: Hamburg or Siegen, Germany
-  remote: onsite
-  stack: [LLVM, MLIR, QIR, C++, Rust]
-  domain: [quantum, compilers]
-  seniority: engineer
-  posted: '2026-09-22'
   last_verified: 2026-12-14
 
 - id: FV-273
@@ -3860,6 +3841,7 @@
   company: GlobalFoundries
   role: Senior MTS - IP Engineering
   category: hardware
+  fv_focus: mixed
   url: https://globalfoundries.wd1.myworkdayjobs.com/External/job/Netherlands/Senior-MTS---IP-Engineering_JR-2605515
   location: Netherlands
   remote: onsite
@@ -4564,6 +4546,7 @@
   company: Intel
   role: Senior Formal Verification Engineer – AI SoC Development
   category: hardware
+  fv_focus: core
   url: https://intel.wd1.myworkdayjobs.com/External/job/US-California-Folsom/Senior-Formal-Verification-Engineer---AI-SoC-Development_JR0279196
   location: Folsom, CA / Santa Clara, CA / Hillsboro, OR / Austin, TX
   remote: hybrid
@@ -5416,6 +5399,7 @@
   company: Max Planck Institute for Software Systems (MPI-SWS)
   role: Postdoctoral Fellows (programming languages & verification, among other areas)
   category: academic
+  fv_focus: mixed
   url: https://www.mpi-sws.org/research-careers/#postdoctoral-positions
   location: Kaiserslautern / Saarbrücken, Germany
   remote: onsite
@@ -5521,6 +5505,7 @@
   company: Mercor
   role: Mathematician Talent Network
   category: ai-for-proof
+  fv_focus: peripheral
   url: https://work.mercor.com/jobs/list_AAABnJ0BfkepVYhBI7hH_5wP/mathematician-talent-network
   location: Remote
   remote: remote-worldwide
@@ -5678,6 +5663,7 @@
   company: Microchip Technology
   role: Technical Staff Engineer - Verification
   category: hardware
+  fv_focus: mixed
   url: https://microchiphr.wd5.myworkdayjobs.com/External/job/AZ---Chandler/Technical-Staff-Engineer---Verification_R3660-26
   location: Chandler, AZ / San Jose, CA / Roseville, CA / Austin, TX
   remote: onsite
@@ -5697,6 +5683,7 @@
   company: Microchip Technology
   role: Principal Verification Engineer
   category: hardware
+  fv_focus: mixed
   url: https://microchiphr.wd5.myworkdayjobs.com/External/job/Ireland---Dublin/Principal-Verification-Engineer_R3321-26
   location: Dublin, Ireland
   remote: onsite
@@ -5713,6 +5700,7 @@
   company: Microchip Technology
   role: FPGA Verification Engineer II
   category: hardware
+  fv_focus: mixed
   url: https://microchiphr.wd5.myworkdayjobs.com/External/job/Ireland---Dublin/FPGA-Verification-Engineer-II_R3325-26
   location: Dublin, Ireland
   remote: onsite
@@ -5840,6 +5828,7 @@
   company: Microsoft
   role: Principal Formal Design Verification Engineer
   category: hardware
+  fv_focus: core
   url: https://apply.careers.microsoft.com/careers/job/1970393557041180
   location: Bangalore, India
   remote: onsite
@@ -5855,6 +5844,7 @@
   company: Microsoft
   role: Senior Software Engineer (AI-driven code transformation with formal verification)
   category: software
+  fv_focus: mixed
   url: https://apply.careers.microsoft.com/careers/job/1970393557045291
   location: Bangalore, India
   remote: onsite
@@ -5990,6 +5980,7 @@
   company: Mirafra Technologies
   role: Formal Verification
   category: hardware
+  fv_focus: core
   url: https://mirafra.com/career/
   location: Hyderabad, India
   remote: onsite
@@ -6250,6 +6241,7 @@
   company: Northeastern University
   role: Assistant/Associate/Full Professor- Khoury College of Computer Sciences
   category: academic
+  fv_focus: peripheral
   url: https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Assistant-Associate-Full-Professor--Khoury-College-of-Computer-Sciences_R142434
   location: Boston, MA / Oakland, CA / Arlington, VA
   remote: onsite
@@ -6479,6 +6471,7 @@
   company: NVIDIA
   role: Senior System Software Architect - Halos Core and Robotics Platform
   category: software
+  fv_focus: mixed
   url: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-System-Software-Architect---Halos-Core-and-Robotics-Platform_JR2021346
   location: Santa Clara, CA
   remote: onsite
@@ -6496,6 +6489,7 @@
   company: NVIDIA
   role: Senior System Software Engineer - Automotive
   category: software
+  fv_focus: mixed
   url: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-System-Software-Engineer---Automotive_JR2014484
   location: Bengaluru, India (India remote also listed)
   remote: hybrid
@@ -6513,6 +6507,7 @@
   company: NVIDIA
   role: Senior System Software Engineer - Halos Core and Robotics Platform
   category: software
+  fv_focus: mixed
   url: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-System-Software-Engineer----Halos-Core-and-Robotics-Platform_JR2021237
   location: Santa Clara, CA
   remote: onsite
@@ -6662,6 +6657,7 @@
   company: NXP Semiconductors
   role: Principal Digital Verification Engineer (mfd)
   category: hardware
+  fv_focus: mixed
   url: https://nxp.myworkdayjobs.com/careers/job/Gratkorn/Principal-Digital-Verification-Engineer--mfd-_R-10065865
   location: Gratkorn, Austria
   remote: onsite
@@ -7114,6 +7110,7 @@
   company: pereq
   role: Join us (open application)
   category: software
+  fv_focus: core
   url: https://pereq.eu/jobs/
   location: Paris, France / Remote (EU)
   remote: remote
@@ -7565,6 +7562,7 @@
   company: Reasonable AI
   role: Student Researcher Program
   category: ai-for-proof
+  fv_focus: mixed
   url: https://apply.workable.com/reasonable/j/383AD7E2BA/
   location: Budapest, Hungary
   remote: onsite
@@ -7786,6 +7784,7 @@
   company: RTX BBN Technologies
   role: Research Software Engineer, Formal Methods (Hybrid) — Networking and Cyber Technologies
   category: software
+  fv_focus: core
   url: https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Research-Software-Engineer--Formal-Methods--Hybrid-_01833650
   location: Cambridge, MA / Arlington, VA / Columbia, MD
   remote: hybrid
@@ -7805,6 +7804,7 @@
   company: RTX BBN Technologies
   role: Research Software Engineer, Formal Methods (Hybrid) — Non-Kinetic Capabilities and Technologies
   category: software
+  fv_focus: core
   url: https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-CAMBRIDGE-BBN05--10--50-Moulton-St--MOULTON-B5/Research-Software-Engineer--Formal-Methods--Hybrid-_01878215
   location: Cambridge, MA / Arlington, VA / Columbia, MD
   remote: onsite
@@ -7822,6 +7822,7 @@
   company: Runtime Verification
   role: Open applications — verification engineering (K framework)
   category: cryptocurrency
+  fv_focus: core
   url: https://runtimeverification.com/careers
   location: Urbana, IL — remote friendly
   remote: remote
@@ -8252,6 +8253,7 @@
   company: SiFive
   role: Senior CPU Formal Verification Engineer
   category: hardware
+  fv_focus: core
   url: https://sifive.wd1.myworkdayjobs.com/sifivecareers/job/Hyderabad-India/Senior-CPU-Formal-Verification-Engineer_R-101476
   location: Hyderabad / Bengaluru, India
   remote: onsite
@@ -8916,6 +8918,7 @@
   company: Texas Instruments
   role: Senior Digital Design Verification Engineer
   category: hardware
+  fv_focus: mixed
   url: https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25018088/
   location: Bengaluru, India
   remote: onsite
@@ -9065,6 +9068,7 @@
   company: Theorem (Theorem Labs)
   role: Systems Engineer / ML Researcher / research fellowship
   category: ai-for-proof
+  fv_focus: core
   url: https://theorem.dev/careers/
   location: San Francisco, CA
   remote: onsite
@@ -9079,6 +9083,7 @@
   company: Topos Institute
   role: Research Software Engineer [UK-2026-RSE-1]
   category: software
+  fv_focus: peripheral
   url: https://topos.institute/community/jobs/uk-2026-rse-1/
   location: Oxford, UK
   remote: onsite
@@ -9681,6 +9686,7 @@
   company: Westlake University (Institute for Theoretical Sciences)
   role: Post-doc position in Huayi Chen's Group, Institute for Theoretical Sciences, Westlake University
   category: academic
+  fv_focus: mixed
   url: https://www.mathjobs.org/jobs/list/29233
   location: Hangzhou, Zhejiang, China
   remote: onsite

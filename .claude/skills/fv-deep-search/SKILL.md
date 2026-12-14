@@ -130,21 +130,23 @@ FV relevance: posting evidence for the proposed fv_focus classification
 recommendation: recommend / your call / skip, with the reason
 ```
 
-For candidates with sufficient duty evidence, propose exactly one `fv_focus`
-value:
-- `core`: formal verification is a primary responsibility.
-- `mixed`: formal verification is a substantial responsibility alongside
-  other work.
-- `peripheral`: formal verification is optional or supplementary.
+Propose exactly one `fv_focus` for every candidate, following "How to choose a
+tier" in [`docs/fv-focus.md`](../../../docs/fv-focus.md), and quote the line
+of the posting it rests on. In short:
+- `core`: FV is the job or its main duty (an FV or formal methods title, owning
+  formal sign-off or proofs, building FV tools, open applications at FV
+  companies, academic posts in an FV group).
+- `mixed`: FV is in the duties as one of several methods, or it is a required
+  qualification of a broader role.
+- `peripheral`: FV is only preferred, a bonus, one of many alternatives, or
+  context for an adjacent role.
 
-Base the tier on the posting's responsibilities. Qualifications may provide
-context but do not establish a tier by themselves; do not rely solely on titles,
-keywords, or tool names. If duty evidence is insufficient, write `unclassified
-(insufficient duty evidence)` in the audit's `fv_focus` column and state what
-evidence or maintainer decision is needed. This is an audit status, not a fourth
-classification value, and must never be written to `data/jobs.yml`. The
-maintainer reviews and may correct every proposed classification before
-approving additions to the board.
+This lines up with the scope calls: a "core FV" candidate is `core` or `mixed`,
+and a "nice-to-have" candidate is `peripheral`. When the duties can't be read
+(a rate limit, a JS-only page), use the qualifications and the title rather
+than leaving the role unclassified. A posting with no FV content is a skip,
+not an unclassified role. The maintainer may correct any tier before
+approving.
 
 Agents also return:
 - **new watchlist employers**, with ATS and slug;

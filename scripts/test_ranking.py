@@ -37,7 +37,7 @@ def entry(ident, focus=None, posted=None, company="Example", role="Engineer"):
 
 
 class FocusRankingTests(unittest.TestCase):
-    def test_newest_first_default_puts_undated_roles_last(self):
+    def test_newest_first_puts_undated_roles_last(self):
         roles = [
             entry("FV-001", "peripheral", "2026-01-02"),
             entry("FV-002", "core", "2026-03-01"),
@@ -148,11 +148,10 @@ class FocusSchemaTests(unittest.TestCase):
 
 
 class ExistingDataCompatibilityTests(unittest.TestCase):
-    def test_current_focus_values_are_valid_without_requiring_every_role_classified(self):
+    def test_every_open_role_has_a_valid_focus(self):
         jobs = yaml.safe_load((ROOT / "data" / "jobs.yml").read_text(encoding="utf-8"))
-        classified = [role["fv_focus"] for role in jobs if "fv_focus" in role]
-        self.assertTrue(classified)
-        self.assertTrue(all(value in {"core", "mixed", "peripheral"} for value in classified))
+        self.assertTrue(jobs)
+        self.assertTrue(all(role.get("fv_focus") in {"core", "mixed", "peripheral"} for role in jobs))
 
     def test_missing_focus_warns_only_for_open_roles(self):
         open_roles = [entry("FV-001"), entry("FV-002", "core")]
@@ -163,10 +162,10 @@ class ExistingDataCompatibilityTests(unittest.TestCase):
 
 
 class FocusSiteMetadataTests(unittest.TestCase):
-    def test_newest_is_default_and_focus_remains_available(self):
+    def test_focus_is_default_and_newest_remains_available(self):
         template = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
-        self.assertIn('<option value="newest" selected>Newest first</option>', template)
-        self.assertIn('<option value="focus">Most relevant</option>', template)
+        self.assertIn('<option value="focus" selected>Most relevant</option>', template)
+        self.assertIn('<option value="newest">Newest first</option>', template)
         self.assertNotIn("hide-peripheral", template)
 
     def test_open_cards_emit_focus_metadata_without_numerical_scores(self):

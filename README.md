@@ -44,9 +44,10 @@ To hear about new roles, subscribe to the
 [RSS feed](https://jobs.typetheoryforall.com/feed.xml) in any feed
 reader; it lists every open role, newest listing first.
 
-The optional “Most relevant” order puts roles with curated formal-verification
-focus first, followed by unclassified roles; the board still defaults to
-newest-first. The focus tiers and migration policy are documented in
+The board lists roles “Most relevant” first: roles where formal verification is
+the core of the job, then roles where it is a substantial part, then roles where
+it is a plus, newest first within each group. “Newest first” and the other
+orders are one click away. The tiers are explained in
 [docs/fv-focus.md](docs/fv-focus.md).
 
 If you want inspiration for using the board with AI in your own job search,

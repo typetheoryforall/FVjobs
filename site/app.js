@@ -3,7 +3,7 @@
 // match or are not on the current page.
 (function () {
   const list = document.getElementById("jobs");
-  const jobs = [...list.querySelectorAll(".job")]; // rendered newest first, undated last
+  const jobs = [...list.querySelectorAll(".job")]; // rendered in "Most relevant" order
   const undated = document.getElementById("undated");
   const q = document.getElementById("q");
   const shown = document.getElementById("shown");
@@ -77,9 +77,7 @@
         })
       : how === "az" || !how
         ? [...jobs].sort(companyOrder)
-        : how === "newest"
-          ? jobs
-          : [...jobs].sort((a, b) => {
+        : [...jobs].sort((a, b) => {
           const pa = a.dataset.posted, pb = b.dataset.posted;
           if (!pa || !pb) return (!pa - !pb) || companyOrder(a, b);
           return (pa < pb ? -dir : pa > pb ? dir : 0) || companyOrder(a, b);

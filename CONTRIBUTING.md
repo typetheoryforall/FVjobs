@@ -46,7 +46,7 @@ missed, and writes an audit list of candidates to `docs/search-runs/`.
    your AI to finish the run (phase 5 of the skill): it adds those roles to
    `data/jobs.yml`, assigns their IDs and rebuilds the site.
 
-A full run takes a few hours and uses a fair amount of tokens: about 40% of a
+A full run takes a few hours and uses a fair amount of tokens: about 20% of a
 Claude subscription's 5-hour usage limit in our runs.
 
 ## The fields

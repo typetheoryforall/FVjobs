@@ -36,6 +36,11 @@
 - {employer: Ethereum Foundation, ats: ashby, slug: ethereum-foundation}
 - {employer: Category Labs, ats: ashby, slug: category-labs}
 - {employer: Bluerock Security, ats: ashby, slug: bluerocksecurity}
+# LayerZero Labs moved from Greenhouse (404) to Ashby on 2026-12-21.
+- {employer: LayerZero Labs, ats: ashby, slug: layerzerolabs}
+# Added on 2026-12-21
+- {employer: Terac, ats: ashby, slug: terac}
+- {employer: Spiral, ats: ashby, slug: spiral}
 # Added on 2026-11-05. Voltai's Lever board (voltai) is stale; its roles are on Ashby.
 - {employer: Voltai, ats: ashby, slug: voltai.careers}
 - {employer: ChipAgents (Alpha Design AI), ats: ashby, slug: alpha-design-ai-inc}
@@ -121,7 +126,6 @@
 - {employer: Two Six Technologies, ats: greenhouse, slug: twosixtechnologies}
 # Added on 2026-11-09
 - {employer: Baya Systems, ats: greenhouse, slug: bayasystems}
-- {employer: LayerZero Labs, ats: greenhouse, slug: layerzerolabs}
 - {employer: Zipline, ats: greenhouse, slug: flyzipline}
 # Added on 2026-11-13
 - {employer: Invisible Technologies, ats: greenhouse, slug: agency}
@@ -426,9 +430,21 @@
 - {employer: XCENA, ats: manual, how: 'GreetingHR: xcena.career.greetinghr.com/ko/home. CXL memory-compute chips; its SoC DV role had no formal content on 2026-12-14'}
 - {employer: Schematic Research, ats: manual, how: 'schematic.tech/company (Lean-based software and regulatory assurance; no ATS and /careers 404 on 2026-12-14; invites introductions from formal verification and Lean experts)'}
 - {employer: Shielded Technologies, ats: manual, how: 'shielded.io/careers (JS job board; Midnight Network core developer, IOG affiliate, K-framework repos). Workable account iohk had 0 jobs on 2026-12-14'}
-- {employer: Acrab, ats: manual, how: 'acrab.ai/company/join-us (edge AI chips, Singapore); posting text is not in the HTML'}
+- {employer: Acrab, ats: manual, how: 'acrab.ai/company/join-us (edge AI chips, Singapore); posting text is not in the HTML, but renders in the browser (IC Verification Engineer /35 on 2026-12-21)'}
 - {employer: Sparxity, ats: manual, how: 'sparxity.ai/careers, JS-only (sparse AI chips, Dresden; formerly SpiNNcloud)'}
 - {employer: Careerflow.ai, ats: manual, how: 'Dover: app.dover.com/api/v1/inbound/application-portal-job/{uuid} (active, is_private). AI-benchmark contract gigs for hardware formal verification'}
 
 # Academic groups, added on 2026-12-14
 - {employer: National University of Singapore (School of Computing), ats: manual, how: 'SuccessFactors RSS careers.nus.edu.sg/services/rss/job/?locale=en_GB&keywords=(formal) and keywords=(Mathur); curl gets 302 on posting pages, the browser loads them. FOCS Lab (Umang Mathur)'}
+
+# Added on 2026-12-21
+- {employer: KBR, ats: workday, host: kbr.wd5.myworkdayjobs.com, site: KBR_Careers, queries: ['formal methods']}
+- {employer: Leibniz AI, ats: manual, how: 'Dover: app.dover.com/api/v1/inbound/application-portal-job/{uuid} (active, is_private); list at leibnizai.com/hiring. Legal reasoning compiled to SMT (Yale spin-out)'}
+- {employer: TYLsemi, ats: manual, how: 'Rippling: api.rippling.com/platform/api/ats/v1/board/tylsemi/jobs (LEC / low-power convergence, Bengaluru)'}
+- {employer: Galilei Labs, ats: manual, how: 'galilei.com/careers (verified code generation in Lean and Rocq, London; out of stealth 2026-12-16). Timed out on 2026-12-21; no ATS slug found'}
+- {employer: Spice AI, ats: manual, how: 'spice.ai/api/jobs (JSON); Verus proofs in production Rust'}
+- {employer: Talmenta, ats: manual, how: 'Gem board talmenta (api.gem.com/job_board/v0/talmenta/job_posts/); its Lean 4 theorem-proving AI engineer role was only on Indeed on 2026-12-21'}
+- {employer: University of Manchester (FME group), ats: manual, how: 'manchester-fme.github.io (Winterer, Korovin, Cordeiro); PhD calls also on jobs.ac.uk and Rocq Discourse'}
+- {employer: University of Siegen, ats: manual, how: 'jobs.uni-siegen.de (SuccessFactors; JSON-LD datePosted and validThrough). Barakat group, verified computer algebra with TU Delft'}
+- {employer: Umeå University, ats: manual, how: 'umustipendie.varbi.com/en/ (scholarship postdocs, not listed on umu.varbi.com) and umu.varbi.com/en/'}
+- {employer: MBZUAI (Center for Secure Agentic Control), ats: manual, how: 'mbzuai-csac.github.io (rolling PhD and postdoc call, David Basin)'}

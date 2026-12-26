@@ -2,6 +2,37 @@
 
 Run by **thinkthoughts**, following the [deep-search skill](../../.claude/skills/fv-deep-search/SKILL.md) and [playbook](../search-playbook.md), against main at `3f7a0a8c72ce67624dfe41aab954006967b67fe1`.
 
+## Overlap with the full run of the same day
+
+Added by the maintainer when the two 2026-12-26 runs were put together. Two people ran the
+search that day. [m-ow's full run](2026-12-26.md) was decided first, and it settles 17 of the
+35 candidates below. The rows themselves are left as this run wrote them.
+
+| This run | Full run | Outcome |
+|---|---|---|
+| AI-01 Mistral AI | AI-01 | On the board: the new URL and title on FV-087 |
+| AI-02 and AI-03 Millennium Research | AI-02 and AI-03 | On the board: FV-759 and FV-760 |
+| SW-05 Millennium Research | SW-22 (your call) | On the board: FV-761 |
+| SW-06 Galilei Labs | SW-04 | On the board: FV-750 |
+| HW-04 and HW-05 RosaicLabs | HW-09 and HW-10 | On the board: FV-770 and FV-771 |
+| HW-08 E-Space | HW-15 | On the board: FV-748 |
+| AC-03 Utrecht University | AC-01 | On the board: FV-781 |
+| AC-08 University of Kent | AC-04 | On the board: FV-780. The same studentship call, listed there by its jobs.ac.uk URL |
+| CR-01 0x | CR-01 | On the board: FV-736 |
+| HW-06 RosaicLabs | named in HW-10 | Folded into the notes of FV-771 |
+| HW-07 E-Space | named in HW-15 | Folded into the notes of FV-748 |
+| AI-07 G2i | SW-28 (your call) | Not taken |
+| HW-01 K2 Space, HW-02 SpaceX and HW-03 Unconventional AI | Recommended skip | The two runs disagree. The full run skipped all three as equivalence checking inside DFT or physical design, and the maintainer agreed; this run recommends them. HW-01 has the same title as FV-530 (K2 Space requisition 5479882008), so it may be a re-post of that role |
+
+The new URL this run suggests for FV-172, under "Noticed on the board", was applied with the
+full run (its HW-01).
+
+**Still to decide, found only by this run:**
+
+- Recommended (13): SW-01 to SW-04, AI-04 to AI-06, AC-01, AC-02 and AC-04 to AC-07.
+- Your call (5): CR-02, AC-09, AC-10, SW-07 and AI-08. The 2026-12-21 run skipped SW-07 and AI-08.
+- Over the per-employer cap (2): HW-09 and HW-10.
+
 ## Decision
 
 *Pending maintainer review.* Approve or drop candidates by ID or group. No job data, archive, history or board entries changed.

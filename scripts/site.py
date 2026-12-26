@@ -311,8 +311,10 @@ def last_search():
         return ""
     last = runs[-1]
     day = last["Date"]
-    added = re.match(r"\d+", last.get("Added to the board", ""))
-    tally = f", adding {added.group()} roles" if added else ""
+    # Two people can run a search on the same day: count what all of that day's runs added.
+    counts = [re.match(r"\d+", r.get("Added to the board", "")) for r in runs if r["Date"] == day]
+    added = sum(int(m.group()) for m in counts if m)
+    tally = f", adding {added} roles" if added else ""
     names = {}
     for r in runs:
         name = r.get("Run by", "").strip().lstrip("@")

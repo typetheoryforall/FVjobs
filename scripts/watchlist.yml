@@ -490,10 +490,28 @@
 
 # Academic groups, added on 2026-12-26
 - {employer: Utrecht University (Software Technology), ats: manual, how: 'uu.nl jobs or AcademicTransfer (Marco Vassena, WebAssembly verification)'}
-- {employer: University of Kent (PLAS), ats: manual, how: 'jobs.ac.uk and TYPES-announce (Batty, Binder, Bocchi)'}
+- {employer: University of Kent (PLAS), ats: manual, how: 'jobs.ac.uk, kent.ac.uk/scholarships and TYPES-announce (Batty, Binder, Bocchi)'}
 - {employer: Academia Sinica IIS (Yu-Fang Chen), ats: manual, how: 'guluchen.github.io/recruitment.html (rolling; Lean, SMT, quantum programs)'}
 - {employer: MPI for Informatics (Automation of Logic), ats: manual, how: 'mpi-inf.mpg.de/departments/automation-of-logic/offers (undated)'}
 - {employer: NTU Singapore (Yong Kiam Tan), ats: manual, how: 'tanyongkiam.github.io/advert.html (Isabelle/HOL, HOL4, KeYmaera X)'}
 - {employer: HKUST Guangzhou (Hongce Zhang), ats: manual, how: 'hongcezh.people.ust.hk (hardware model checking)'}
 - {employer: USI Lugano (Natasha Sharygina), ats: manual, how: 'verify.inf.usi.ch; the USI vacancies site answers 403'}
 - {employer: CNRS, ats: manual, how: 'emploi.cnrs.fr/Offres/CDD/{ref}/Default.aspx?lang=EN and /Offres/Doctorant/{ref}/Default.aspx?lang=EN (plain curl). LIPN SAFER team, smart-contract verification'}
+
+# Added from the partial 2026-12-26 search (the thinkthoughts run); the employers both
+# 2026-12-26 runs found are listed once, above.
+- {employer: Aretta AI, ats: ashby, slug: aretta-ai}
+- {employer: Kronus, ats: ashby, slug: kronus}
+- {employer: Defuse Labs, ats: greenhouse, slug: defuselabs}
+- {employer: Trivita AI, ats: manual, how: 'trivita.ai/tuyen-dung/; English job pages under /en/'}
+- {employer: Phyntec, ats: manual, how: 'phyntec.io; careers redirected to homepage on 2026-12-26'}
+- {employer: Formel AI, ats: manual, how: 'formel.ai and formel-ai.notion.site/job-board; live role not settled'}
+- {employer: G5 Labs, ats: manual, how: 'g5labs.ai; identified from MIT PI page, no role verified'}
+- {employer: Yale University (Tobin Center), ats: manual, how: 'tobin.yale.edu/opportunities; predoctoral Lean economics formalization'}
+- {employer: MIT (QPAI group), ats: manual, how: 'qp.mit.edu/positions; individual detail JSON at /api/position-content/{slug}'}
+- {employer: MIT (Kraska CSAIL group), ats: manual, how: 'people.csail.mit.edu/kraska/; standing postdoc call'}
+- {employer: Virginia Tech (SSRG), ats: manual, how: 'ssrg.ece.vt.edu/positions/'}
+- {employer: Stevens Institute of Technology (Zilberstein), ats: manual, how: 'zilberstein.github.io/prospective-students/'}
+- {employer: Aarhus University (Pavlogiannis), ats: manual, how: 'cs.au.dk/~pavlogiannis/index.html; standing PhD/postdoc calls'}
+- {employer: Imperial College London (SAIL), ats: manual, how: 'sail.doc.ic.ac.uk/join/'}
+- {employer: University of Cambridge (Compiler Lab), ats: manual, how: 'grosser.science/join-us/'}

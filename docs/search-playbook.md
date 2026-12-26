@@ -550,6 +550,8 @@ universities.
 - **Kry10 (FV-183):** its careers page lists only a Project Manager, though the
   PDF still loads; the maintainer decides.
 
+- **On 2026-12-26 (partial):** the watchlist returned 915 matches; 36 automated boards failed (34 HTTP 429, two HTTP 503). The manual watchlist and older untriaged hits were not exhaustively inspected. The run audit was reconstructed from retained observations after the raw scratch files were lost; do not treat it as a complete sweep. New useful sources: Millennium Research individual careers pages have JobPosting JSON-LD with datePosted; MIT QPAI exposes public detail JSON at `qp.mit.edu/api/position-content/{slug}`; Galilei careers now invites applications from FV experts; Aretta AI has an Ashby board. See the run file for source limitations and the proposed Google FV-172 replacement.
+
 ## Run log
 
 | Date | Run by | Candidates | Recommended | Added to the board | Run file |
@@ -569,3 +571,4 @@ universities.
 | 2026-12-14 | pedrotst | 26 (14 + 12 your call; skips and over-the-cap roles counted) | 14: 11 core FV, 3 FV as a nice-to-have (+12 your call); 8 refill cap slots freed by the same day's re-check | 14 (all recommended, in one PR with the re-check; FV-695 to FV-707, and FV-315 restored) | [2026-12-14](search-runs/2026-12-14.md) |
 | 2026-12-21 | pedrotst | 47 (28 + 19 your call; skips and over-the-cap roles counted) | 28: 17 core, 9 mixed, 2 peripheral (+19 your call) | 28 (all recommended, in one PR with the re-check; FV-708 to FV-735) | [2026-12-21](search-runs/2026-12-21.md) |
 | 2026-12-26 | m-ow | 92 (48 + 44 your call; skips and over-the-cap roles counted) | 48: 16 core, 14 mixed, 18 peripheral (+44 your call) | 47 (all recommended, plus SW-22 and AC-07 from your call; FV-736 to FV-781, and FV-115 restored; AI-01, SW-01 and HW-01 are new URLs on FV-087, FV-012 and FV-172) | [2026-12-26](search-runs/2026-12-26.md) |
+| 2026-12-26 | thinkthoughts | 35 (29 recommended + 6 your call; 2 over cap separately; partial) | 29 | 15 (the 13 recommended that only this run found, plus AC-09 and AC-10 from your call; FV-782 to FV-796). 11 more of the 29 are on the board through the m-ow run of the same day (FV-087, FV-736, FV-748, FV-750, FV-759 to FV-761, FV-770, FV-771, FV-780 and FV-781) | [2026-12-26, partial](search-runs/2026-12-26-thinkthoughts.md) |

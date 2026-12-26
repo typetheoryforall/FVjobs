@@ -27,15 +27,36 @@ search that day. [m-ow's full run](2026-12-26.md) was decided first, and it sett
 The new URL this run suggests for FV-172, under "Noticed on the board", was applied with the
 full run (its HW-01).
 
-**Still to decide, found only by this run:**
-
-- Recommended (13): SW-01 to SW-04, AI-04 to AI-06, AC-01, AC-02 and AC-04 to AC-07.
-- Your call (5): CR-02, AC-09, AC-10, SW-07 and AI-08. The 2026-12-21 run skipped SW-07 and AI-08.
-- Over the per-employer cap (2): HW-09 and HW-10.
+**Found only by this run:** 13 recommended, 5 "your call" and 2 over the per-employer cap.
+They are settled under "Decision" below.
 
 ## Decision
 
-*Pending maintainer review.* Approve or drop candidates by ID or group. No job data, archive, history or board entries changed.
+2026-12-26: **the 13 recommended roles that only this run found were added, plus two from
+"Your call"**, as FV-782 to FV-796. Every posting was read again that day before it was
+added. The other 16 recommended roles were settled with the full run of the same day; see
+"Overlap with the full run of the same day" above.
+
+- Software: SW-01 Aretta AI FV-786; SW-02 Aretta AI FV-784; SW-03 Kronus FV-789; SW-04
+  Trivita AI FV-793.
+- AI for proof: AI-04 Aretta AI FV-785; AI-05 Aretta AI FV-783; AI-06 Kronus FV-788.
+- Academic: AC-01 Yale FV-796; AC-02 MIT QPAI FV-790; AC-04 Virginia Tech FV-795; AC-05 MIT
+  CSAIL FV-791; AC-06 Stevens FV-792; AC-07 Aarhus FV-782.
+- From "Your call", taken: AC-09 Imperial SAIL added as FV-787, `core`, because verifying
+  neural networks and LLM agents is the group's work and it plans two PhD students for
+  October 2027. AC-10 Cambridge Compiler Lab added as FV-794, `mixed`, because the five PhD
+  places are funded and verified compilation in Lean is the first of the lab's five themes.
+- From "Your call", not taken: CR-02 Defuse Labs and SW-07 Resolution, where FV is one of
+  many optional specialties or fields, and AI-08 Harmonic, which asks only for an interest
+  in FV. The 2026-12-21 run had skipped SW-07 and AI-08, and the full run's G2i, the same
+  kind of case, was not taken either.
+- HW-01 to HW-03 were not taken: the full run's skip stands.
+- Over the per-employer cap (HW-09 and HW-10), "Recommended skip" and the leads: agreed as
+  written.
+- Tiers and categories are as the run proposed them. AC-05 is the postdoc call only, as
+  proposed.
+- Noticed while re-reading: FV-693 (Cambridge, reference NR51962) had a deadline of
+  2026-12-21, and the lab's page still shows it. Left to the next re-check.
 
 ## Summary
 

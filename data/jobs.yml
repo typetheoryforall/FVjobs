@@ -47,6 +47,24 @@
   posted: '2026-12-10'
   last_verified: 2026-12-26
 
+- id: FV-782
+  company: Aarhus University
+  role: PhD and PostDoc positions (Andreas Pavlogiannis)
+  category: academic
+  fv_focus: mixed
+  url: https://cs.au.dk/~pavlogiannis/index.html
+  location: Aarhus, Denmark
+  remote: onsite
+  stack: [algorithmic verification, model checking, program analysis]
+  domain: [concurrency, programming languages]
+  seniority: any
+  notes: >-
+    Andreas Pavlogiannis's home page says he has openings for PhD and PostDoc
+    positions and asks for an email. His research is formal methods,
+    algorithmic verification, concurrency and program analysis. A standing
+    line with no date, deadline or project.
+  last_verified: 2026-12-26
+
 - id: FV-655
   company: abaka.AI
   role: Researcher, AI for Science
@@ -1325,6 +1343,82 @@
     https://jobs.ashbyhq.com/architect/4fb588e9-bc0c-4931-bce2-3609e1d16a96
   posted: '2026-07-22'
   last_verified: 2026-12-21
+
+- id: FV-783
+  company: Aretta AI
+  role: Member of Technical Staff (Agent Infrastructure & Research)
+  category: ai-for-proof
+  fv_focus: mixed
+  url: https://jobs.ashbyhq.com/aretta-ai/efa48821-d96a-4497-b0de-55f1bcfee711
+  location: San Francisco Bay Area, CA
+  remote: onsite
+  stack: [AI agents, evals, proof artifacts]
+  domain: [AI for verification, agent infrastructure]
+  seniority: any
+  notes: >-
+    Builds the platform Aretta's verification agents run on: model routing,
+    context, evals and observability. One duty is designing how code, proofs
+    and their history are represented, stored and versioned. No formal methods
+    background needed. In person; remote considered for the right person.
+  posted: '2026-11-13'
+  last_verified: 2026-12-26
+
+- id: FV-784
+  company: Aretta AI
+  role: Member of Technical Staff (Product Engineering)
+  category: software
+  fv_focus: mixed
+  url: https://jobs.ashbyhq.com/aretta-ai/850caa2c-ef37-452e-bdc2-7b5ea417edee
+  location: San Francisco Bay Area, CA
+  remote: onsite
+  stack: [formal verification, formal specifications]
+  domain: [developer tools, software verification]
+  seniority: any
+  notes: >-
+    Owns what developers see when Aretta proves their code correct or finds a
+    bug, and how engineers write down and review what "correct" means. No
+    formal methods background needed. In person; remote considered for the
+    right person.
+  posted: '2026-11-13'
+  last_verified: 2026-12-26
+
+- id: FV-785
+  company: Aretta AI
+  role: Member of Technical Staff (Research, Post-Training & RL)
+  category: ai-for-proof
+  fv_focus: core
+  url: https://jobs.ashbyhq.com/aretta-ai/a17348eb-eb89-44b0-9a39-540a506d0491
+  location: San Francisco Bay Area, CA
+  remote: onsite
+  stack: [reinforcement learning, proof checkers, formal specifications]
+  domain: [AI for verification, verified code generation]
+  seniority: any
+  notes: >-
+    Builds post-training from the ground up: rewards from proofs, verifiers
+    and tests, and environments where models learn to specify, prove and fix
+    real code. No formal methods background needed. In person; remote
+    considered for the right person.
+  posted: '2026-11-13'
+  last_verified: 2026-12-26
+
+- id: FV-786
+  company: Aretta AI
+  role: Member of Technical Staff (Verification Engine)
+  category: software
+  fv_focus: core
+  url: https://jobs.ashbyhq.com/aretta-ai/01abf7f4-786b-4f47-bab0-794a2369840c
+  location: San Francisco Bay Area, CA
+  remote: onsite
+  stack: [Lean, Rocq, Isabelle, Dafny, Verus, F*, SMT, TLA+, model checking, fuzzing]
+  domain: [software verification, program analysis]
+  seniority: any
+  notes: >-
+    Builds the engine that runs analysis, testing and proof across large
+    customer codebases and turns intent into formal specifications. Depth in
+    one of testing, program analysis, symbolic methods or proof is enough. In
+    person; remote considered for the right person.
+  posted: '2026-11-13'
+  last_verified: 2026-12-26
 
 - id: FV-024
   company: Arizona State University
@@ -4538,6 +4632,25 @@
   posted: '2026-08-03'
   last_verified: 2026-12-21
 
+- id: FV-787
+  company: Imperial College London (SAIL)
+  role: PhD students, Safe Artificial Intelligence Lab (October 2027)
+  category: academic
+  fv_focus: core
+  url: https://sail.doc.ic.ac.uk/join/
+  location: London, UK
+  remote: onsite
+  stack: [neural network verification, certified training, runtime monitoring]
+  domain: [AI safety, verification of AI systems]
+  seniority: phd
+  notes: >-
+    Alessio Lomuscio's group plans to take two PhD students starting in
+    October 2027. Topics include the verification and certified training of
+    neural networks and the verification of LLM-driven agents. Admission and
+    funding are separate, and funding is competitive. Apply through Imperial;
+    the page gives no deadline.
+  last_verified: 2026-12-26
+
 - id: FV-420
   company: Infineon Technologies
   role: Principal Engineer Verification (f/m/div)
@@ -5141,6 +5254,44 @@
     FV is a nice-to-have: knowledge of formal verification methods, writing
     requirements and systems engineering processes.
   posted: '2026-07-17'
+  last_verified: 2026-12-26
+
+- id: FV-788
+  company: Kronus
+  role: AI & Agent Systems Engineer
+  category: ai-for-proof
+  fv_focus: mixed
+  url: https://jobs.ashbyhq.com/kronus/f60fde57-7da5-4d61-b5c9-01d9f27999f4
+  location: Melbourne, Australia
+  remote: onsite
+  stack: [AI agents, LLMs, formal verification]
+  domain: [aerospace, safety-critical software]
+  seniority: engineer
+  notes: >-
+    Builds agent architectures, tool integrations and evaluations for
+    autonomous engineering agents. The agents use compilers, formal
+    verification, testing and simulation tools to check their own work.
+    Relocation support to Melbourne.
+  posted: '2026-11-20'
+  last_verified: 2026-12-26
+
+- id: FV-789
+  company: Kronus
+  role: Verification Engineer (Formal Methods)
+  category: software
+  fv_focus: core
+  url: https://jobs.ashbyhq.com/kronus/ff163426-1a5d-42fd-870a-d1cbb7c016d8
+  location: Melbourne, Australia
+  remote: onsite
+  stack: [SMT, model checking, symbolic execution, theorem proving, Rust, OCaml, Haskell]
+  domain: [aerospace, safety-critical software]
+  seniority: engineer
+  notes: >-
+    Builds the reasoning infrastructure to specify, analyse and prove
+    properties of software: formal specifications, proof automation and
+    counterexample diagnostics. A pre-seed startup founded by former Rocket
+    Lab engineers. Relocation support to Melbourne.
+  posted: '2026-11-20'
   last_verified: 2026-12-26
 
 - id: FV-183
@@ -6350,6 +6501,25 @@
   posted: '2026-10-20'
   last_verified: 2026-12-26
 
+- id: FV-790
+  company: MIT (QPAI group)
+  role: Formal Verification in Science (postdoc)
+  category: academic
+  fv_focus: core
+  url: https://qp.mit.edu/positions/formal-verification
+  location: Cambridge, MA
+  remote: onsite
+  stack: [Lean 4, Mathlib, ax-prover, Rocq, Isabelle]
+  domain: [physics formalization, quantum information, photonics]
+  seniority: postdoc
+  work_authorization: MIT sponsors J-1 and H-1B visas for qualified international candidates
+  notes: >-
+    Quantum Photonics and AI group (Dirk Englund, Kfir Sulimany). Formalizes
+    physics equations, quantum information protocols and photonic device
+    models in Lean 4, and extends the group's ax-prover with tactic libraries.
+    Needs a PhD. Apply by email; the page shows no date or deadline.
+  last_verified: 2026-12-26
+
 - id: FV-566
   company: MIT CSAIL (FLAME lab)
   role: 'Postdoc @ MIT: Formal Methods and Architecture'
@@ -6368,6 +6538,24 @@
     page (announced on TYPES-announce 2026-11-18).
   posted: '2026-11-18'
   last_verified: 2026-12-21
+
+- id: FV-791
+  company: MIT CSAIL (Tim Kraska's group)
+  role: '2027 Recruiting: Postdoctoral Fellows'
+  category: academic
+  fv_focus: core
+  url: https://people.csail.mit.edu/kraska/
+  location: Cambridge, MA
+  remote: onsite
+  stack: [formal verification, LLMs, AI agents]
+  domain: [AI for verification, database systems]
+  seniority: postdoc
+  notes: >-
+    Tim Kraska is looking for postdocs with an AI and programming-languages
+    background, "in particular in formal verification", for work on building
+    complex software systems with formal guarantees. Apply by email. The same
+    page invites Fall 2027 PhD applicants through MIT EECS admissions.
+  last_verified: 2026-12-26
 
 - id: FV-567
   company: Mitsubishi Electric R&D Centre Europe (MERCE)
@@ -9027,6 +9215,25 @@
   posted: '2026-10-08'
   last_verified: 2026-12-26
 
+- id: FV-792
+  company: Stevens Institute of Technology
+  role: Prospective PhD Students (Noam Zilberstein, Fall 2027)
+  category: academic
+  fv_focus: core
+  url: https://zilberstein.github.io/prospective-students/
+  location: Hoboken, NJ
+  remote: onsite
+  stack: [Rocq, Lean, program logics, static analysis]
+  domain: [programming languages, distributed algorithms]
+  seniority: phd
+  notes: >-
+    Noam Zilberstein is recruiting PhD students to start in Fall 2027.
+    Projects: verification of randomized distributed algorithms, logics that
+    let specifications be shared across large proof artifacts, and
+    neurosymbolic static analysis. Apply through the Stevens Computer Science
+    PhD programme; the page gives no deadline.
+  last_verified: 2026-12-26
+
 - id: FV-501
   company: STMicroelectronics
   role: Design Verification Manager
@@ -9742,6 +9949,26 @@
     sponsorship possible for exceptional candidates. Ref CA-2026-Postdoc-03.
   last_verified: 2026-12-21
 
+- id: FV-793
+  company: Trivita AI
+  role: Middle/Senior AI Verification Engineer
+  category: software
+  fv_focus: core
+  url: https://trivita.ai/en/tuyen-dung-middle-senior-ai-verification-engineer/
+  location: Ho Chi Minh City, Vietnam
+  remote: onsite
+  stack: [Lean 4, Lake, SMT, Z3, cvc5, Datalog, conformal prediction]
+  domain: [AI verification, healthcare, law]
+  seniority: senior
+  notes: >-
+    Builds Verify, a checking layer between Vietnamese-language AI systems and
+    the people who decide: formalizes business rules in Lean 4, proves checker
+    properties such as soundness, and sets conformal-prediction acceptance
+    thresholds. Middle needs 3+ years and Senior 5+. The posting names no
+    workplace type.
+  posted: '2026-11-26'
+  last_verified: 2026-12-26
+
 - id: FV-129
   company: TrustInSoft
   role: AI Engineer
@@ -9998,6 +10225,24 @@
     2026-12-21.
   posted: '2026-12-07'
   last_verified: 2026-12-21
+
+- id: FV-794
+  company: University of Cambridge (Cambridge Compiler Lab)
+  role: Five funded PhD positions for 2027
+  category: academic
+  fv_focus: mixed
+  url: https://grosser.science/join-us/
+  location: Cambridge, UK
+  remote: onsite
+  stack: [Lean 4, MLIR, LLVM]
+  domain: [compiler verification, compilers, hardware design]
+  seniority: phd
+  notes: >-
+    Tobias Grosser's lab has funding for five PhD students starting in 2027,
+    through its new Computer Architecture Research Center. The call names no
+    topics; verified compilation in Lean is the first of the lab's five
+    research themes. Applications are welcome at any time.
+  last_verified: 2026-12-26
 
 - id: FV-448
   company: University of East Anglia
@@ -10313,6 +10558,24 @@
   posted: '2026-01-21'
   last_verified: 2026-12-21
 
+- id: FV-795
+  company: Virginia Tech (Systems Software Research Group)
+  role: 'Open positions: software engineering, formal methods and programming languages track'
+  category: academic
+  fv_focus: mixed
+  url: https://ssrg.ece.vt.edu/positions/
+  location: Blacksburg, VA
+  remote: onsite
+  stack: [program analysis, verified compilation, binary verification]
+  domain: [systems software, low-level code]
+  seniority: any
+  notes: >-
+    For PhD students, postdocs and research faculty with no teaching duties.
+    This track covers program analysis, formal verification, verified
+    compilation and reasoning about low-level and binary code; the group's
+    other track is systems. A standing call with no date; apply by email.
+  last_verified: 2026-12-26
+
 - id: FV-385
   company: Voltai
   role: Design Verification Engineer
@@ -10506,6 +10769,26 @@
     Proof assistants (Lean/mathlib or Coq) are one of three accepted
     backgrounds, with computer algebra or functional programming. 4+ years.
   last_verified: 2026-12-21
+
+- id: FV-796
+  company: Yale University (Tobin Center for Economic Policy)
+  role: Pre-Doctoral Fellow, Research on Lean Formalization for Economic Theory
+  category: academic
+  fv_focus: core
+  url: https://tobin.yale.edu/opportunities/research-lean-formalization-economic-theory
+  location: New Haven, CT
+  remote: onsite
+  stack: [Lean 4, Mathlib, LLMs]
+  domain: [formalized economic theory, autoformalization]
+  seniority: research-engineer
+  work_authorization: The programme sponsors visas for accepted international candidates
+  notes: >-
+    Extends a Lean formalization of microeconomic theory on top of Mathlib and
+    builds autoformalization and proof-search agents around it; supervised by
+    Dirk Bergemann and Zhuoran Yang. For the 2027-28 cohort, reviewed on a
+    rolling basis until filled; most positions start in July. One year,
+    renewable once.
+  last_verified: 2026-12-26
 
 - id: FV-624
   company: zeroRISC

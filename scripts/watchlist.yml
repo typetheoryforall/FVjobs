@@ -394,7 +394,7 @@
 - {employer: 'Alibaba (DAMO Academy, T-Head, Alibaba Cloud)', ats: manual, how: 'talent.alibaba.com, in the browser: POST /position/search?_csrf={token from the page} with {channel:"group_official_site",language:"zh",key:"验证",pageIndex:1,pageSize:50} honours key and returns full text and publishTime; also key 形式. Grep FPV, formal, 形式'}
 - {employer: University of Oxford, ats: manual, how: 'CoreHR my.corehr.com/pls/uoxrecruit (jobspec?p_id=N, needs a browser) or its jobs.ac.uk copies (Computer Science; DiagITP project)'}
 - {employer: Linköping University, ats: manual, how: 'ReachMee web103.reachmee.com/ext/I011/853/main?site=7&lang=UK&validator=d7a66c13be778ef950c393a904293789 (one page lists every job; &job_id=N)'}
-- {employer: MathWorks, ats: manual, how: 'Polyspace Code Prover and Simulink Design Verifier teams; careers pages return 403 (Akamai) to curl and the browser on 2026-12-07'}
+- {employer: MathWorks, ats: manual, how: 'Polyspace Code Prover and Simulink Design Verifier teams; careers pages answer curl again since 2026-12-26: search?keywords=X&location%5B%5D=FR (default US) and rss.xml'}
 - {employer: University of Miami, ats: workday, host: umiami.wd1.myworkdayjobs.com, site: UMFaculty, queries: [proof assistant, formal verification, theorem proving]}
 - {employer: Tesla, ats: manual, how: 'tesla.com/careers/search/?query=formal%20verification&site=US in the browser (curl gets 403). From the page, /cua-api/apps/careers/state lists every job and /cua-api/careers/job/{id} returns one; Akamai blocks after about 30 quick calls, so space them by a few seconds. APAC roles on MokaHR hire-r1.mokahr.com/social-recruitment/tesla/100004099 (#/jobs?keyword=formal)'}
 - {employer: SERMA Safety and Security, ats: manual, how: 'serma.com/carrieres/offres-emploi (WordPress list backed by Zoho Recruit; only the first 100 offers are readable without the AJAX paging); grep méthodes formelles, preuve'}
@@ -431,7 +431,7 @@
 - {employer: Schematic Research, ats: manual, how: 'schematic.tech/company (Lean-based software and regulatory assurance; no ATS and /careers 404 on 2026-12-14; invites introductions from formal verification and Lean experts)'}
 - {employer: Shielded Technologies, ats: manual, how: 'shielded.io/careers (JS job board; Midnight Network core developer, IOG affiliate, K-framework repos). Workable account iohk had 0 jobs on 2026-12-14'}
 - {employer: Acrab, ats: manual, how: 'acrab.ai/company/join-us (edge AI chips, Singapore); posting text is not in the HTML, but renders in the browser (IC Verification Engineer /35 on 2026-12-21)'}
-- {employer: Sparxity, ats: manual, how: 'sparxity.ai/careers, JS-only (sparse AI chips, Dresden; formerly SpiNNcloud)'}
+- {employer: Sparxity, ats: manual, how: 'Personio feed sparxity.jobs.personio.com/xml?language=en; sparxity.ai/careers is JS-only (sparse AI chips, Dresden; formerly SpiNNcloud)'}
 - {employer: Careerflow.ai, ats: manual, how: 'Dover: app.dover.com/api/v1/inbound/application-portal-job/{uuid} (active, is_private). AI-benchmark contract gigs for hardware formal verification'}
 
 # Academic groups, added on 2026-12-14
@@ -441,34 +441,77 @@
 - {employer: KBR, ats: workday, host: kbr.wd5.myworkdayjobs.com, site: KBR_Careers, queries: ['formal methods']}
 - {employer: Leibniz AI, ats: manual, how: 'Dover: app.dover.com/api/v1/inbound/application-portal-job/{uuid} (active, is_private); list at leibnizai.com/hiring. Legal reasoning compiled to SMT (Yale spin-out)'}
 - {employer: TYLsemi, ats: manual, how: 'Rippling: api.rippling.com/platform/api/ats/v1/board/tylsemi/jobs (LEC / low-power convergence, Bengaluru)'}
-- {employer: Galilei Labs, ats: manual, how: 'galilei.com/careers (verified code generation in Lean and Rocq, London; out of stealth 2026-12-16). Timed out on 2026-12-21; live open application for FV experts on 2026-12-26; no ATS slug found'}
+- {employer: Galilei Labs, ats: manual, how: 'galilei.com/careers (verified code generation in Lean and Rocq, London; out of stealth 2026-12-16). Open applications by email, no job ads (2026-12-26); no ATS'}
 - {employer: Spice AI, ats: manual, how: 'spice.ai/api/jobs (JSON); Verus proofs in production Rust'}
-- {employer: Talmenta, ats: manual, how: 'Gem board talmenta (api.gem.com/job_board/v0/talmenta/job_posts/); its Lean 4 theorem-proving AI engineer role was only on Indeed on 2026-12-21'}
+- {employer: Talmenta, ats: manual, how: 'posts on Wellfound (wellfound.com/jobs/{id}-{slug}); talmenta.org has no careers page, and its Gem board answered 503 on 2026-12-26'}
 - {employer: University of Manchester (FME group), ats: manual, how: 'manchester-fme.github.io (Winterer, Korovin, Cordeiro); PhD calls also on jobs.ac.uk and Rocq Discourse'}
 - {employer: University of Siegen, ats: manual, how: 'jobs.uni-siegen.de (SuccessFactors; JSON-LD datePosted and validThrough). Barakat group, verified computer algebra with TU Delft'}
 - {employer: Umeå University, ats: manual, how: 'umustipendie.varbi.com/en/ (scholarship postdocs, not listed on umu.varbi.com) and umu.varbi.com/en/'}
 - {employer: MBZUAI (Center for Secure Agentic Control), ats: manual, how: 'mbzuai-csac.github.io (rolling PhD and postdoc call, David Basin)'}
 
-# Added from the partial 2026-12-26 search (candidate approval separate).
-- {employer: Aretta AI, ats: ashby, slug: aretta-ai}
-- {employer: Kronus, ats: ashby, slug: kronus}
-- {employer: '0x', ats: ashby, slug: '0x'}
+# Added on 2026-12-26, most of them from a scan of public ATS boards
+- {employer: QuEra Computing, ats: greenhouse, slug: queracomputinginc}
+- {employer: Star Catcher, ats: greenhouse, slug: star-catcher}
+- {employer: BETA Technologies, ats: greenhouse, slug: betatechnologiesinc}
+- {employer: Global Healthcare Exchange, ats: greenhouse, slug: globalhealthcareexchangeinc}
+- {employer: Ahrefs, ats: greenhouse, slug: ahrefsjobs}
+- {employer: Datadog, ats: greenhouse, slug: datadog}
+- {employer: Cloudflare, ats: greenhouse, slug: cloudflare}
+- {employer: Kodiak, ats: greenhouse, slug: kodiak}
+- {employer: ITD, ats: greenhouse, slug: itd}  # staffing firm
+- {employer: XPENG, ats: greenhouse, slug: xpengmotors}
+- {employer: Astera Labs (early career), ats: greenhouse, slug: asteraearlycareer2027}
+- {employer: Tenstorrent (students), ats: greenhouse, slug: tenstorrentuniversity}
 - {employer: RosaicLabs, ats: lever, slug: rosaiclabs}
 - {employer: E-Space, ats: lever, slug: espace}
-- {employer: Defuse Labs, ats: greenhouse, slug: defuselabs}
+- {employer: Institute of Foundation Models US, ats: lever, slug: ifm-us}
+- {employer: NIO USA, ats: lever, slug: nio-usa}
+- {employer: Alice & Bob, ats: lever, slug: alice-bob}
+- {employer: 0x, ats: ashby, slug: '0x'}  # quoted, or YAML may read a number
+- {employer: Dedalus Labs, ats: ashby, slug: dedalus-labs}
+- {employer: Ditto, ats: ashby, slug: ditto}
+- {employer: Exegy, ats: ashby, slug: exegy}
+- {employer: Innatera, ats: ashby, slug: innatera}
+- {employer: PowerLattice, ats: ashby, slug: powerlattice}
+- {employer: Basis Research Institute, ats: ashby, slug: basis-research}
+- {employer: Articul8, ats: ashby, slug: articul8}
+- {employer: Cambridge Boston Alignment Initiative, ats: ashby, slug: cbai}
 - {employer: G2i, ats: ashby, slug: g2i}
+- {employer: Saronic, ats: ashby, slug: saronic}  # its public posting URLs give 404; the API works
+- {employer: Applied Intuition, ats: ashby, slug: applied}
+- {employer: Siemens EDA, ats: manual, how: 'jobs.siemens.com/en_US/externaljobs/SearchJobs/{query}?folderOffset=N (Avature; plain curl works since 2026-12-26), postings at /JobDetail/{id} with a "Posted since" date. Questa Formal team in Noida and Fremont'}
+- {employer: Millennium Research, ats: manual, how: 'millenniumresearch.ai/careers (one page per role, JobPosting JSON-LD with datePosted). Lean 4 formalization'}
+- {employer: TenX Semi, ats: manual, how: 'tenxsemi.com/#careers, role pages at /careers/{slug} (AI chip design; formal proofs in the duties)'}
+- {employer: ANSSI, ats: manual, how: 'choisirleservicepublic.gouv.fr/nos-offres/filtres/mot-cles/{query}/ (French public-service portal; loose search, plain curl). Software security lab LSL; French nationality required'}
+- {employer: ams OSRAM, ats: manual, how: 'SuccessFactors RSS jobboard.osram.com/services/rss/job/?locale=en_US&keywords=(JasperGold)'}
+- {employer: Anza, ats: manual, how: 'jobs.workable.com search or jobs.solana.com; Solana VM and JIT'}
+- {employer: Verified Systems International, ats: manual, how: 'verified.de/company/careers (Bremen; speculative applications only on 2026-12-26)'}
+- {employer: Logos Research, ats: manual, how: 'logosresearch.ai (London, FV of code migrations; contact email only on 2026-12-26)'}
+
+# Academic groups, added on 2026-12-26
+- {employer: Utrecht University (Software Technology), ats: manual, how: 'uu.nl jobs or AcademicTransfer (Marco Vassena, WebAssembly verification)'}
+- {employer: University of Kent (PLAS), ats: manual, how: 'jobs.ac.uk, kent.ac.uk/scholarships and TYPES-announce (Batty, Binder, Bocchi)'}
+- {employer: Academia Sinica IIS (Yu-Fang Chen), ats: manual, how: 'guluchen.github.io/recruitment.html (rolling; Lean, SMT, quantum programs)'}
+- {employer: MPI for Informatics (Automation of Logic), ats: manual, how: 'mpi-inf.mpg.de/departments/automation-of-logic/offers (undated)'}
+- {employer: NTU Singapore (Yong Kiam Tan), ats: manual, how: 'tanyongkiam.github.io/advert.html (Isabelle/HOL, HOL4, KeYmaera X)'}
+- {employer: HKUST Guangzhou (Hongce Zhang), ats: manual, how: 'hongcezh.people.ust.hk (hardware model checking)'}
+- {employer: USI Lugano (Natasha Sharygina), ats: manual, how: 'verify.inf.usi.ch; the USI vacancies site answers 403'}
+- {employer: CNRS, ats: manual, how: 'emploi.cnrs.fr/Offres/CDD/{ref}/Default.aspx?lang=EN and /Offres/Doctorant/{ref}/Default.aspx?lang=EN (plain curl). LIPN SAFER team, smart-contract verification'}
+
+# Added from the partial 2026-12-26 search (the thinkthoughts run); the employers both
+# 2026-12-26 runs found are listed once, above.
+- {employer: Aretta AI, ats: ashby, slug: aretta-ai}
+- {employer: Kronus, ats: ashby, slug: kronus}
+- {employer: Defuse Labs, ats: greenhouse, slug: defuselabs}
 - {employer: Trivita AI, ats: manual, how: 'trivita.ai/tuyen-dung/; English job pages under /en/'}
-- {employer: Millennium Research, ats: manual, how: 'millenniumresearch.ai/careers/; individual JobPosting JSON-LD includes datePosted and compensation'}
 - {employer: Phyntec, ats: manual, how: 'phyntec.io; careers redirected to homepage on 2026-12-26'}
 - {employer: Formel AI, ats: manual, how: 'formel.ai and formel-ai.notion.site/job-board; live role not settled'}
 - {employer: G5 Labs, ats: manual, how: 'g5labs.ai; identified from MIT PI page, no role verified'}
 - {employer: Yale University (Tobin Center), ats: manual, how: 'tobin.yale.edu/opportunities; predoctoral Lean economics formalization'}
 - {employer: MIT (QPAI group), ats: manual, how: 'qp.mit.edu/positions; individual detail JSON at /api/position-content/{slug}'}
 - {employer: MIT (Kraska CSAIL group), ats: manual, how: 'people.csail.mit.edu/kraska/; standing postdoc call'}
-- {employer: Utrecht University (Software Technology), ats: manual, how: 'uu.nl university jobs and AcademicTransfer'}
 - {employer: Virginia Tech (SSRG), ats: manual, how: 'ssrg.ece.vt.edu/positions/'}
 - {employer: Stevens Institute of Technology (Zilberstein), ats: manual, how: 'zilberstein.github.io/prospective-students/'}
 - {employer: Aarhus University (Pavlogiannis), ats: manual, how: 'cs.au.dk/~pavlogiannis/index.html; standing PhD/postdoc calls'}
-- {employer: University of Kent (PLAS), ats: manual, how: 'kent.ac.uk/scholarships and TYPES-announce; group studentship calls'}
 - {employer: Imperial College London (SAIL), ats: manual, how: 'sail.doc.ic.ac.uk/join/'}
 - {employer: University of Cambridge (Compiler Lab), ats: manual, how: 'grosser.science/join-us/'}

@@ -471,6 +471,67 @@
   last_verified: 2026-10-27
   closed: 2026-11-02
 
+- id: FV-227
+  company: Amazon Web Services
+  role: Sr Applied Scientist, Amazon Cryptographic Libraries
+  category: software
+  fv_focus: core
+  url: https://www.amazon.jobs/en/jobs/10524925/sr-applied-scientist-amazon-cryptographic-libraries
+  location: Seattle, WA
+  remote: onsite
+  stack: [HOL Light, Verus, CBMC, Lean, Rust, C, assembly]
+  domain: [cryptography, post-quantum cryptography]
+  seniority: senior
+  tags: [big-company]
+  compensation: USD 167,100–226,100 (Seattle)
+  notes: >-
+    Machine-checked proofs of AWS-LC's C and assembly, including ML-KEM, ML-DSA
+    and SLH-DSA, with AI-assisted proof development. Identical twin of FV-017
+    (req 10522631), which closed on 2026-11-05.
+  posted: '2026-09-01'
+  last_verified: 2026-12-21
+  closed: 2026-12-26
+
+- id: FV-229
+  company: Amazon Web Services
+  role: Principal Software Development Engineer
+  category: software
+  fv_focus: peripheral
+  url: https://www.amazon.jobs/en/jobs/10577661/principal-software-development-engineer
+  location: Seattle, WA, USA
+  remote: onsite
+  stack: [policy languages, authorization, formal methods]
+  domain: [S3 access control]
+  seniority: principal
+  tags: [big-company]
+  compensation: USD 200,100–270,600
+  notes: >-
+    FV is a nice-to-have: formal methods or automated reasoning for access
+    control. Amazon S3 security.
+  posted: '2026-10-13'
+  last_verified: 2026-12-21
+  closed: 2026-12-26
+
+- id: FV-711
+  company: Amazon Web Services
+  role: Sr Applied Scientist, AWS Science of Security, AWS Provable Security
+  category: software
+  fv_focus: core
+  url: https://www.amazon.jobs/en/jobs/10631976/sr-applied-scientist-aws-science-of-security-aws-provable-security
+  location: Arlington, VA / Seattle, WA / New York, NY
+  remote: onsite
+  stack: [model checking, theorem proving, constraint solving, static analysis]
+  domain: [cloud security, automated reasoning]
+  seniority: research-scientist
+  tags: [big-company]
+  compensation: USD 167,100–248,700 (by location)
+  notes: >-
+    Automated reasoning for the correctness and security of AWS systems. Senior
+    requisition; no application deadline is stated.
+  posted: '2026-12-17'
+  last_verified: 2026-12-21
+  closed: 2026-12-26
+
 - id: FV-231
   company: Analog Devices
   role: Principal Engineer, Design Verification Engineering
@@ -1639,6 +1700,26 @@
   posted: '2026-11-19'
   last_verified: 2026-12-14
   closed: 2026-12-21
+
+- id: FV-607
+  company: Google
+  role: Senior Research Engineer, Formal Solvers and AI Chip Design
+  category: hardware
+  fv_focus: core
+  url: https://www.google.com/about/careers/applications/jobs/results/84195066712597190-senior-research-engineer-formal-solvers-and-ai-chip-design
+  location: Zürich, Switzerland
+  remote: onsite
+  stack: [SAT, SMT, CP-SAT, equivalence checking, Python, C++]
+  domain: [TPU, AI for chip design]
+  seniority: senior
+  tags: [big-company]
+  notes: >-
+    Google Research's Operations Research group. Scales combinational and
+    sequential RTL equivalence checking and builds solver-backed verification
+    and RL harnesses for Gemini's RTL rewrites.
+  posted: '2026-11-26'
+  last_verified: 2026-12-21
+  closed: 2026-12-26
 
 - id: FV-061
   company: Google DeepMind
@@ -3028,21 +3109,6 @@
   posted: '2026-10-12'
   last_verified: 2026-11-02
   closed: 2026-11-05
-
-- id: FV-115
-  company: Sandia National Laboratories
-  role: Intern, R&D Graduate Year Round - Formal Verification
-  category: software
-  url: https://sandia.jobs/livermore-ca/intern-rd-graduate-year-round-formal-verification/B58BD1E76FCB47C886C291BFE0A6E633/job/
-  location: Livermore, CA
-  remote: onsite
-  stack: [Rocq, CompCert, VST, Flocq, separation logic, Isabelle/HOL]
-  domain: [compilers, firmware, hardware, numerical software]
-  seniority: intern
-  work_authorization: US citizens, permanent residents, asylees or refugees; nationals of China, Iran, North Korea or Russia barred unless also US citizens; no clearance required
-  notes: Req 699392. Enrolled full-time graduate students; up to 30 hours/week during term.
-  last_verified: 2026-12-03
-  closed: 2026-12-07
 
 - id: FV-575
   company: secunet Security Networks AG

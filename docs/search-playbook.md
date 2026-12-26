@@ -532,6 +532,8 @@ universities.
 - **Kry10 (FV-183):** its careers page lists only a Project Manager, though the
   PDF still loads; the maintainer decides.
 
+- **On 2026-12-26 (partial):** the watchlist returned 915 matches; 36 automated boards failed (34 HTTP 429, two HTTP 503). The manual watchlist and older untriaged hits were not exhaustively inspected. The run audit was reconstructed from retained observations after the raw scratch files were lost; do not treat it as a complete sweep. New useful sources: Millennium Research individual careers pages have JobPosting JSON-LD with datePosted; MIT QPAI exposes public detail JSON at `qp.mit.edu/api/position-content/{slug}`; Galilei careers now invites applications from FV experts; Aretta AI has an Ashby board. See the run file for source limitations and the proposed Google FV-172 replacement.
+
 ## Run log
 
 | Date | Run by | Candidates | Recommended | Added to the board | Run file |
@@ -550,3 +552,4 @@ universities.
 | 2026-12-11 | pedrotst | 90 (24 + 22 your call + 44 over the cap; skips counted) | 24: 20 core FV, 4 FV as a nice-to-have (+22 your call) | 24 (all recommended; FV-671 to FV-694) | [2026-12-11](search-runs/2026-12-11.md) |
 | 2026-12-14 | pedrotst | 26 (14 + 12 your call; skips and over-the-cap roles counted) | 14: 11 core FV, 3 FV as a nice-to-have (+12 your call); 8 refill cap slots freed by the same day's re-check | 14 (all recommended, in one PR with the re-check; FV-695 to FV-707, and FV-315 restored) | [2026-12-14](search-runs/2026-12-14.md) |
 | 2026-12-21 | pedrotst | 47 (28 + 19 your call; skips and over-the-cap roles counted) | 28: 17 core, 9 mixed, 2 peripheral (+19 your call) | 28 (all recommended, in one PR with the re-check; FV-708 to FV-735) | [2026-12-21](search-runs/2026-12-21.md) |
+| 2026-12-26 | thinkthoughts | 35 (29 recommended + 6 your call; 2 over cap separately; partial) | 29 | Pending maintainer review | [2026-12-26](search-runs/2026-12-26.md) |

@@ -2339,23 +2339,6 @@
   last_verified: 2026-11-30
   closed: 2026-12-03
 
-- id: FV-533
-  company: Lattice Semiconductor
-  role: Senior Design Engineer - Modeling
-  category: hardware
-  url: https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Manila-Philippines/Senior-Design-Engineer---Modeling_R-103594
-  location: Manila, Philippines
-  remote: onsite
-  stack: [UVM, Conformal LEC]
-  domain: [FPGA model validation]
-  seniority: senior
-  notes: >-
-    Runs formal equivalence checks with Conformal XL to validate FPGA models;
-    working knowledge of formal equivalence checking is asked for.
-  posted: '2026-10-30'
-  last_verified: 2026-11-22
-  closed: 2026-11-28
-
 - id: FV-184
   company: Logical Intelligence
   role: AI Researcher - Frontiers & Reasoning

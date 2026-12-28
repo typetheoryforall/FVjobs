@@ -619,6 +619,25 @@
   posted: '2026-07-25'
   last_verified: 2026-12-28
 
+- id: FV-797
+  company: Amazon (Annapurna Labs)
+  role: Sr. CAD Engineer
+  category: hardware
+  fv_focus: mixed
+  url: https://www.amazon.jobs/en/jobs/10629041/sr-cad-engineer
+  location: Sunnyvale, CA
+  remote: onsite
+  stack: [synthesis, formal verification flows, lint, CDC]
+  domain: [CAD, digital implementation]
+  seniority: senior
+  tags: [big-company]
+  notes: >-
+    Develops, regresses and deploys digital implementation flows, including
+    synthesis and formal verification, for design teams; familiarity with formal
+    verification methodology and flow development is required.
+  posted: '2026-12-15'
+  last_verified: 2026-12-28
+
 - id: FV-011
   company: Amazon Web Services
   role: 2027 Applied Science Internship - Automated Reasoning - United States, PhD Student Science Recruiting
@@ -2081,6 +2100,48 @@
   posted: '2026-09-15'
   last_verified: 2026-12-28
 
+- id: FV-798
+  company: Blue Origin
+  role: Design Verification Engineer, TeraWave
+  category: hardware
+  fv_focus: mixed
+  url: https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Hutto-TX/Design-Verification-Engineer--TeraWave_R74829
+  location: Hutto, TX / Cupertino, CA
+  remote: onsite
+  stack: [SystemVerilog, UVM, SVA, formal analysis]
+  domain: [space, communications ASICs]
+  seniority: engineer
+  tags: [big-company]
+  work_authorization: US citizen, national, permanent resident, refugee or asylee (export control)
+  compensation: USD 192,051–268,870 (CA)
+  notes: >-
+    TeraWave modem and DSP ASIC verification: chooses between constrained-random
+    simulation, formal analysis and directed testing, and owns sign-off across
+    simulation and formal results. Workday lists the requisition as TX - Remote.
+  posted: '2026-12-15'
+  last_verified: 2026-12-28
+
+- id: FV-799
+  company: Blue Origin
+  role: Principal Software Engineer – TeraWave RF and Optical Systems
+  category: software
+  fv_focus: peripheral
+  url: https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Principal-Software-Engineer---TeraWave-RF-and-Optical-Systems_R75985
+  location: Greater Seattle Area, WA / Cupertino, CA / San Diego, CA
+  remote: onsite
+  stack: [C, C++, embedded drivers]
+  domain: [space, safety-critical systems]
+  seniority: principal
+  tags: [big-company]
+  work_authorization: US citizen, national, permanent resident, refugee or asylee (export control)
+  compensation: USD 230,773–323,082 (CA/WA)
+  notes: >-
+    FV is a nice-to-have: experience with formal verification methods for
+    safety-critical software is preferred. Embedded software for TeraWave's RF
+    and optical systems.
+  posted: '2026-12-21'
+  last_verified: 2026-12-28
+
 - id: FV-676
   company: Bosch (Bosch Research)
   role: Scalable Firmware Update Systems Intern
@@ -2252,6 +2313,63 @@
     FV is a nice-to-have; the job integrates Bronco's AI with formal tools. First
     published 2024-08-06.
   posted: '2024-08-06'
+  last_verified: 2026-12-28
+
+- id: FV-800
+  company: ByteDance
+  role: 网络仿真推演软件开发工程师-基础架构 (Network Simulation and Verification Software Engineer, Infrastructure)
+  category: software
+  fv_focus: mixed
+  url: https://jobs.bytedance.com/experienced/position/7507090610370119954/detail
+  location: Shanghai / Hangzhou / Shenzhen / Beijing, China
+  remote: onsite
+  stack: [network verification, Go, Rust, C++, Python]
+  domain: [network infrastructure]
+  seniority: engineer
+  tags: [big-company]
+  notes: >-
+    Network digital twin with formal verification of the data plane, and
+    control-plane and data-plane verification tools (CPV/DPV); a PhD in network
+    verification is preferred. Chinese-language posting, first published
+    2025-05-22. Folds the twin requisitions in Hangzhou (7507091283853691144),
+    Shenzhen (7507091095396567303) and Beijing (7507090909126576402).
+  posted: '2025-05-22'
+  last_verified: 2026-12-28
+
+- id: FV-801
+  company: ByteDance
+  role: Senior Software Development Engineer - NoSQL (Graph)
+  category: software
+  fv_focus: peripheral
+  url: https://joinbytedance.com/search/7711585377987873077
+  location: Singapore
+  remote: onsite
+  stack: [C++, Rust, Go, TLA+, PlusCal, Alloy]
+  domain: [distributed databases]
+  seniority: senior
+  tags: [big-company]
+  notes: >-
+    FV is a nice-to-have: experience with formal methods or model checking tools
+    (TLA+, PlusCal, Alloy) is preferred. Distributed graph database (ByteGraph).
+  posted: '2026-11-24'
+  last_verified: 2026-12-28
+
+- id: FV-802
+  company: ByteDance
+  role: SoC Digital Verification Engineer, Multimedia Lab
+  category: hardware
+  fv_focus: peripheral
+  url: https://joinbytedance.com/search/7623325923308734773
+  location: Singapore
+  remote: onsite
+  stack: [SystemVerilog, UVM, JasperGold]
+  domain: [video codec ASICs]
+  seniority: engineer
+  tags: [big-company]
+  notes: >-
+    FV is a nice-to-have: proficiency in formal verification methodologies and
+    tools such as JasperGold is preferred.
+  posted: '2026-03-31'
   last_verified: 2026-12-28
 
 - id: FV-251
@@ -5290,6 +5408,41 @@
   posted: '2026-11-25'
   last_verified: 2026-12-28
 
+- id: FV-803
+  company: Lattice Semiconductor
+  role: Staff Design Engineer – Modeling
+  category: hardware
+  fv_focus: mixed
+  url: https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Manila-Philippines/Staff-Design-Engineer---Modeling_R-103595
+  location: Manila, Philippines
+  remote: onsite
+  stack: [Conformal XL, Formality, SystemVerilog, UVM]
+  domain: [FPGA model validation]
+  seniority: lead
+  notes: >-
+    Defines the formal equivalency methodology for custom IPs with Conformal XL;
+    hands-on expertise with formal equivalence tools is required. 10+ years.
+  posted: '2026-12-16'
+  last_verified: 2026-12-28
+
+- id: FV-533
+  company: Lattice Semiconductor
+  role: Senior Design Engineer - Modeling
+  category: hardware
+  fv_focus: mixed
+  url: https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Manila-Philippines/Senior-Design-Engineer---Modeling_R-103594
+  location: Manila, Philippines
+  remote: onsite
+  stack: [UVM, Conformal XL]
+  domain: [FPGA model validation]
+  seniority: senior
+  notes: >-
+    Runs formal equivalence checks with Conformal XL to validate FPGA models;
+    working knowledge of formal equivalence checking is asked for. Reopened in December 2026
+    (Workday re-dated it 2026-12-15).
+  posted: '2026-10-30'
+  last_verified: 2026-12-28
+
 - id: FV-720
   company: Leibniz AI
   role: Member of Technical Staff
@@ -6443,6 +6596,24 @@
   posted: '2025-12-12'
   last_verified: 2026-12-28
 
+- id: FV-804
+  company: NanoXplore
+  role: Director of Digital Verification & Emulation (f/m)
+  category: hardware
+  fv_focus: mixed
+  url: https://nanoxplore.com/job/director-of-digital-verification-emulation/
+  location: Paris / Montpellier / Grenoble / Caen, France
+  remote: onsite
+  stack: [SystemVerilog, UVM, formal verification, emulation]
+  domain: [space-grade FPGAs and SoCs]
+  seniority: lead
+  notes: >-
+    Leads verification and emulation for radiation-hardened FPGAs and SoCs and
+    sets IP-to-SoC methodology using UVM, formal verification and coverage;
+    experience with formal verification and sign-off is required.
+  posted: '2026-11-24'
+  last_verified: 2026-12-28
+
 - id: FV-089
   company: National University of Singapore
   role: Research Fellow (Analysis and Verification of Concurrent Go Programs)
@@ -6625,6 +6796,25 @@
     Research Laboratory (PRL), which hopes to grow through this search. Review
     starts 2026-11-15 and runs until the posts are filled.
   posted: '2026-09-24'
+  last_verified: 2026-12-28
+
+- id: FV-805
+  company: NTNU
+  role: Associate Professor in Software Engineering with focus on Software Quality
+  category: academic
+  fv_focus: peripheral
+  url: https://www.jobbnorge.no/en/available-jobs/job/312151
+  location: Trondheim, Norway
+  remote: onsite
+  stack: [static analysis, testing, model checking, formal verification]
+  domain: [software quality, AI-generated code]
+  seniority: lead
+  compensation: NOK 690,000–885,000
+  notes: >-
+    Permanent faculty post in the Department of Computer Science; model checking
+    and formal verification are among about six named topics. Norwegian or
+    another Scandinavian language to B2 within three years. Deadline 2027-02-01.
+  posted: '2026-12-11'
   last_verified: 2026-12-28
 
 - id: FV-613
@@ -9299,6 +9489,26 @@
   posted: '2026-12-14'
   last_verified: 2026-12-28
 
+- id: FV-806
+  company: Tencent (TEG, Hunyuan)
+  role: AI Infra Agent 研究员/研究工程师 (AI Infra Agent Researcher / Research Engineer)
+  category: software
+  fv_focus: mixed
+  url: https://careers.tencent.com/jobdesc.html?postId=2125787337215623168
+  location: Beijing, China
+  remote: onsite
+  stack: [program analysis, formal verification, SMT, symbolic execution, CUDA]
+  domain: [LLM infrastructure, GPU kernels]
+  seniority: research-engineer
+  tags: [big-company]
+  notes: >-
+    One of three focus directions is formal verification of GPU kernels and
+    performance optimisations (semantics, numerics, concurrency); SMT, symbolic
+    execution, theorem proving and compiler verification are preferred.
+    Chinese-language posting; the date is Tencent's last update.
+  posted: '2026-11-26'
+  last_verified: 2026-12-28
+
 - id: FV-449
   company: Tendrils
   role: Open applications (chip design, compilers, formal verification)
@@ -10077,6 +10287,24 @@
   posted: '2026-12-15'
   last_verified: 2026-12-28
 
+- id: FV-807
+  company: University of Stavanger
+  role: 'PhD Fellowship in Computer Science: Hard to Misuse, Abstractions for Robust AI-Written Distributed Systems'
+  category: academic
+  fv_focus: peripheral
+  url: https://www.jobbnorge.no/en/available-jobs/job/311417
+  location: Stavanger, Norway
+  remote: onsite
+  stack: [Go, Rust, TLA+]
+  domain: [distributed systems, AI-assisted software engineering]
+  seniority: phd
+  compensation: NOK 580,000
+  notes: >-
+    FV is a nice-to-have: the committee weighs interest in formal methods (such
+    as TLA+). Reliable Systems Lab (Relab). Deadline 2027-01-17.
+  posted: '2026-12-01'
+  last_verified: 2026-12-28
+
 - id: FV-378
   company: Upscale AI
   role: Design Verification Engineer
@@ -10109,6 +10337,24 @@
     AI networking SoCs in Bengaluru; a twin posting dated 2026-07-14 has the
     same text.
   posted: '2026-10-14'
+  last_verified: 2026-12-28
+
+- id: FV-808
+  company: UST
+  role: Lead Design Verification Engineer
+  category: hardware
+  fv_focus: mixed
+  url: https://www.ust.com/en/jobsearch#jobid=70304
+  location: Noida, India
+  remote: onsite
+  stack: [SystemVerilog, UVM, SVA, JasperGold]
+  domain: [imaging SoCs]
+  seniority: lead
+  notes: >-
+    Applies formal verification (JasperGold) alongside simulation; formal tools
+    and methodology for FSM, connectivity and control-path verification are
+    required. 10+ years. Services firm; the client is not named.
+  posted: '2026-12-23'
   last_verified: 2026-12-28
 
 - id: FV-781

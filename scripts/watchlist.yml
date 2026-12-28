@@ -515,3 +515,11 @@
 - {employer: Aarhus University (Pavlogiannis), ats: manual, how: 'cs.au.dk/~pavlogiannis/index.html; standing PhD/postdoc calls'}
 - {employer: Imperial College London (SAIL), ats: manual, how: 'sail.doc.ic.ac.uk/join/'}
 - {employer: University of Cambridge (Compiler Lab), ats: manual, how: 'grosser.science/join-us/'}
+# Added on 2026-12-28
+- {employer: fiskaly, ats: greenhouse, slug: fiskaly}
+- {employer: ByteDance, ats: manual, how: 'GET jobs.bytedance.com/api/v1/csrf/token (sets atsx-csrf-token), then POST /api/v1/search/job/posts with header x-csrf-token and {"keyword":"形式化","limit":50,"offset":0,"portal_type":2,"portal_entrance":1}; also "formal verification", JasperGold, TLA+. China and international postings with full text'}
+- {employer: Tencent, ats: manual, how: 'careers.tencent.com/tencentcareer/api/post/Query?keyword=形式化验证&pageIndex=1&pageSize=50&language=zh-cn&area=cn, then /api/post/ByPostId?postId={id}; plain curl'}
+- {employer: UST, ats: manual, how: 'www.ust.com/services/job-search?q=formal&page=0&pageSize=50 and /services/job-detail?id={id} (isOpen; no posted date); public page www.ust.com/en/jobsearch#jobid={id}'}
+- {employer: NanoXplore, ats: manual, how: 'nanoxplore.com/wp-json/wp/v2/job?per_page=50, cross-checked against nanoxplore.com/careers/ (the API keeps stale posts)'}
+- {employer: NTNU, ats: manual, how: 'Jobbnorge publicapi.jobbnorge.no/v2/jobs (employer "NTNU"); summaries are truncated, read postings in the browser'}
+- {employer: University of Stavanger (Relab), ats: manual, how: 'Jobbnorge (employer "Universitetet i Stavanger"); read postings in the browser'}

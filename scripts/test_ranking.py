@@ -162,6 +162,14 @@ class ExistingDataCompatibilityTests(unittest.TestCase):
 
 
 class FocusSiteMetadataTests(unittest.TestCase):
+    def test_focus_filter_counts_open_tiers_and_keeps_unclassified_in_any(self):
+        markup = SITE_GENERATOR.focus_options([{"fv_focus": "core"}, {"fv_focus": "core"},
+                                               {"fv_focus": "peripheral"}, {}])
+        self.assertIn('value="" checked><span>Any<small>4', markup)
+        self.assertIn('value="core"><span>Core<small>2', markup)
+        self.assertIn('value="peripheral"', markup)
+        self.assertNotIn('value="mixed"', markup)
+
     def test_focus_is_default_and_newest_remains_available(self):
         template = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
         self.assertIn('<option value="focus" selected>Most relevant</option>', template)

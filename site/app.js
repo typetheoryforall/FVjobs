@@ -92,6 +92,7 @@
   function apply() {
     const text = q.value.trim().toLowerCase();
     const category = picked("category");
+    const focus = picked("focus");
     const remote = picked("remote");
     const region = picked("region");
     const big = picked("big");
@@ -101,6 +102,7 @@
       return (
         (!text || j.dataset.text.includes(text)) &&
         (!category || j.dataset.category === category) &&
+        (!focus || j.dataset.focus === focus) &&
         (!remote || j.dataset.remote === remote) &&
         // A role open to remote workers anywhere ("*") shows under every region.
         (!region || j.dataset.regions === "*" || j.dataset.regions.split("|").includes(region)) &&
@@ -121,7 +123,7 @@
     for (const i of stackBox.querySelectorAll("input:checked")) {
       tags.push([i.value, () => { i.checked = false; buildStacks(); }]);
     }
-    for (const name of ["region", "remote", "big"]) {
+    for (const name of ["focus", "region", "remote", "big"]) {
       const i = document.querySelector(`input[name="${name}"]:checked`);
       if (!i.value) continue;
       const label = i.nextElementSibling.firstChild.textContent.trim();
@@ -233,7 +235,7 @@
   // Back to every open role. The order stays, as it hides nothing.
   function clearFilters() {
     q.value = "";
-    for (const name of ["category", "region", "remote", "big"]) {
+    for (const name of ["category", "focus", "region", "remote", "big"]) {
       document.querySelector(`input[name="${name}"][value=""]`).checked = true;
     }
     for (const i of stackBox.querySelectorAll("input:checked")) i.checked = false;

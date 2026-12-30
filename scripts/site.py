@@ -179,6 +179,18 @@ def categories(jobs):
     )
 
 
+def focus_options(jobs):
+    """Count the curated tiers, leaving unclassified roles under Any."""
+    labels = {"core": "Core", "mixed": "Mixed", "peripheral": "Peripheral (nice-to-have)"}
+    def option(value, label, n, checked=""):
+        return (f'<label><input type="radio" name="focus" value="{value}"{checked}>'
+                f'<span>{esc(label)}<small>{n}</small></span></label>')
+    counts = {tier: sum(e.get("fv_focus") == tier for e in jobs) for tier in labels}
+    return option("", "Any", len(jobs), " checked") + "".join(
+        option(tier, label, counts[tier]) for tier, label in labels.items() if counts[tier]
+    )
+
+
 def arrangements(jobs):
     """The Work arrangement radios, with how many open roles each has."""
     def option(value, label, n, checked=""):
@@ -340,6 +352,7 @@ def main():
         .replace("{{latest}}", latest)
         .replace("{{last_search}}", last_search())
         .replace("{{categories}}", categories(jobs))
+        .replace("{{focus}}", focus_options(jobs))
         .replace("{{regions}}", region_options(jobs))
         .replace("{{arrangements}}", arrangements(jobs))
         .replace("{{repo}}", REPO)

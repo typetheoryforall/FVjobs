@@ -199,6 +199,7 @@ all wrong or stale.
 | YC company job pages | `https://www.ycombinator.com/companies/{slug}/jobs` (JSON in `data-page`) | Work without login, unlike Work at a Startup. Found Autoresearch (S26). |
 | MediaTek | tRPC `job.getJobs` with curl and a cookie jar, input `{locales:"en_US", page:1, jobQueryInfo:{keywords:[...], relation:"AND"}, filters:{}, sortBy:"publishedDate", order:"DESC", limit:100}` | Postings render in the browser after a few seconds; curl gets a 307. |
 | SmartRecruiters, all employers | `https://jobs.smartrecruiters.com/sr-jobs/search?keyword=...&limit=100` | Loose matching, and only the first 100 results per query. Almost nothing new on 2026-12-26. |
+| The [Jobs API](https://thejobsapi.com/) | Optional `python3 scripts/check.py us-feed --json leads.json` scans titles and descriptions in a free daily feed of 500 US postings. No key needed. | Discovery only. Bare Lean hits need proof context. Check the employer page before adding a lead to the audit list. |
 | ATS board scan | Public directory of about 9,900 boards at `https://datahub.io/lastroundai-hiring-data/lastroundai-hiring-data/ats-directory`: fetch each Greenhouse, Ashby and Lever board's API and grep the job text case-insensitively | The best source of new employers on 2026-12-26 (about 20 of them, almost all nice-to-have roles). 9,250 boards take under 20 minutes; Greenhouse needs `?content=true` and answers 429 above 4 workers. Much noise from "formal verification" in the V&V sense. |
 
 ## Keyword filters

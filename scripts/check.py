@@ -561,7 +561,32 @@ def list_eightfold(f, w):
     return jobs
 
 
+def list_us_feed(f, w):
+    """Optional discovery outside the watchlist. Every hit still needs employer verification."""
+    jobs = []
+    params = {"limit": 100}
+    seen = set()
+    while True:
+        page = get_json(f, "https://api.thejobsapi.com/v1/demo/jobs?" + urllib.parse.urlencode(params))
+        for j in page["jobs"]:
+            if j.get("country") != "US" or j.get("status") != "active" or not (j.get("url") or "").startswith("https://"):
+                continue
+            jobs.append({
+                "title": f"{j['organization']} — {j['title']}", "url": j["url"], "posted": day(j.get("posted_at")),
+                "location": " / ".join(loc["label"] for loc in j.get("locations") or [] if loc.get("label")),
+                "text": j.get("description_text") or "",
+            })
+        cursor = page.get("next_cursor")
+        if not cursor:
+            return jobs
+        if cursor in seen or len(seen) >= 9:
+            raise RuntimeError("US feed pagination did not finish")
+        seen.add(cursor)
+        params["cursor"] = cursor
+
+
 LISTERS = {
+    "us-feed": list_us_feed,
     "ashby": list_ashby, "lever": list_lever, "lever-eu": lambda f, w: list_lever(f, w, eu=True),
     "greenhouse": list_greenhouse, "workable": list_workable, "personio": list_personio,
     "teamtailor": list_teamtailor, "workday": list_workday, "amazon": list_amazon, "jibe": list_jibe,
@@ -611,6 +636,11 @@ def watch(employers):
         matches = []
         for j in unique.values():
             terms, formal = fv_hits(j)
+            # Outside the curated boards, bare Lean usually means process improvement.
+            if w["ats"] == "us-feed" and terms == ["Lean"] and not re.search(
+                r"\bLean (?:prover|proof|theorem)", j["text"] + " " + j["title"], re.I
+            ):
+                continue
             if terms:
                 matches.append({k: j[k] for k in ("title", "url", "location", "posted")}
                                | {"hits": terms, "formal_mentions": formal, "on_board": on_board.get(posting_key(j["url"]))})
@@ -697,6 +727,8 @@ def main():
     w = sub.add_parser("watchlist", help="list FV postings on the watchlist's boards")
     w.add_argument("--json", help="also write the results to this file")
     w.add_argument("--only", help="comma-separated employers (or parts of names) instead of all")
+    feed = sub.add_parser("us-feed", help="scan the free daily US feed for leads outside the watchlist")
+    feed.add_argument("--json", help="also write the results to this file")
     a = sub.add_parser("apply", help="record the outcome in the data files")
     a.add_argument("--open", default="", help="IDs confirmed open: last_verified becomes today")
     a.add_argument("--closed", default="", help="IDs confirmed closed: moved to archive.yml")
@@ -708,6 +740,15 @@ def main():
         if set(o) & set(c):
             sys.exit(f"error: both open and closed: {', '.join(sorted(set(o) & set(c)))}")
         apply(o, c, args.date)
+        return 0
+
+    if args.cmd == "us-feed":
+        results = watch([{"employer": "The Jobs API (US leads)", "ats": "us-feed"}])
+        print_watch(results)
+        if "error" in results[0]:
+            return 1
+        if args.json:
+            pathlib.Path(args.json).write_text(json.dumps(results, indent=2, ensure_ascii=False), encoding="utf-8")
         return 0
 
     if args.cmd == "watchlist":

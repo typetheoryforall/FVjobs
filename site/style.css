@@ -413,3 +413,5 @@ footer p { max-width: 44rem; }
 @media (max-width: 720px) {
   .consent { left: 8px; right: 8px; bottom: 8px; max-width: none; }
 }
+.panel .weekly { overflow-x: auto; }
+.analytics .sort[hidden] { display: none; }

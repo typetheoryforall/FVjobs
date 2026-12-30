@@ -1,6 +1,12 @@
 // Hover and focus tooltips for the analytics graphs. Each hit target carries
 // its text in data-tip, lines separated by "|"; the page reads fine without it.
 (function () {
+  const range = document.getElementById("range");
+  document.getElementById("range-label").hidden = false;
+  range.addEventListener("change", () => location.assign(range.value));
+  const weekly = document.querySelector(".weekly");
+  weekly.scrollLeft = weekly.scrollWidth;
+
   const tip = document.getElementById("tip");
   if (!tip) return;
 

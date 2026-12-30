@@ -183,7 +183,7 @@ def focus_options(jobs):
     """Count the curated tiers, leaving unclassified roles under Any."""
     labels = {"core": "Core", "mixed": "Mixed", "peripheral": "Peripheral (nice-to-have)"}
     def option(value, label, n, checked=""):
-        return (f'<label><input type="radio" name="focus" value="{value}"{checked}>'
+        return (f'<label><input type="checkbox" name="focus" value="{value}"{checked}>'
                 f'<span>{esc(label)}<small>{n}</small></span></label>')
     counts = {tier: sum(e.get("fv_focus") == tier for e in jobs) for tier in labels}
     return option("", "Any", len(jobs), " checked") + "".join(
@@ -194,7 +194,7 @@ def focus_options(jobs):
 def arrangements(jobs):
     """The Work arrangement radios, with how many open roles each has."""
     def option(value, label, n, checked=""):
-        return (f'<label><input type="radio" name="remote" value="{value}"{checked}>'
+        return (f'<label><input type="checkbox" name="remote" value="{value}"{checked}>'
                 f'<span>{esc(label)}<small>{n}</small></span></label>')
     counts = {a: sum(e["remote"] == a for e in jobs) for a in ARRANGEMENT_LABEL}
     return option("", "Any", len(jobs), " checked") + "".join(
@@ -206,7 +206,7 @@ def region_options(jobs):
     """The Region radios, with how many open roles each shows. A role open to
     remote workers anywhere counts in every region."""
     def option(value, label, n, checked=""):
-        return (f'<label><input type="radio" name="region" value="{value}"{checked}>'
+        return (f'<label><input type="checkbox" name="region" value="{value}"{checked}>'
                 f'<span>{esc(label)}<small>{n}</small></span></label>')
     sets = [region_set(e) for e in jobs]
     counts = {r: sum(r in s or WORLDWIDE in s for s in sets) for r in REGION_LABEL}

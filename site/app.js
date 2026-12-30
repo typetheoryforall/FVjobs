@@ -21,6 +21,23 @@
   let matching = []; // rows that pass the filters, in the order shown
   let page = 1;
   const picked = (name) => document.querySelector(`input[name="${name}"]:checked`).value;
+  // These groups take several choices at once: a role matches any of the
+  // ticked values in a group, and every group at the same time. "Any" (value
+  // "") stands for no choice, and is ticked again when the others are cleared.
+  const MULTI = ["focus", "region", "remote", "big"];
+  const pickedAll = (name) =>
+    [...document.querySelectorAll(`input[name="${name}"]:checked`)].map((i) => i.value).filter(Boolean);
+  function resetGroup(name) {
+    for (const i of document.querySelectorAll(`input[name="${name}"]`)) i.checked = !i.value;
+  }
+  // Ticking "Any" clears the group's other choices; ticking a choice clears
+  // "Any"; clearing the last choice ticks "Any" again.
+  function tidyGroup(input) {
+    const any = document.querySelector(`input[name="${input.name}"][value=""]`);
+    if (!input.value) resetGroup(input.name);
+    else if (input.checked) any.checked = false;
+    if (!pickedAll(input.name).length) any.checked = true;
+  }
 
   // Offer the tools most common among roles of the chosen kind, most common
   // first, keeping any already ticked. The search box finds the rest.
@@ -92,21 +109,22 @@
   function apply() {
     const text = q.value.trim().toLowerCase();
     const category = picked("category");
-    const focus = picked("focus");
-    const remote = picked("remote");
-    const region = picked("region");
-    const big = picked("big");
+    const focus = pickedAll("focus");
+    const remote = pickedAll("remote");
+    const region = pickedAll("region");
+    const big = pickedAll("big");
     const stacks = [...stackBox.querySelectorAll("input:checked")].map((i) => i.value);
     matching = [...list.children].filter((j) => {
       const has = j.dataset.stack.split("|");
       return (
         (!text || j.dataset.text.includes(text)) &&
         (!category || j.dataset.category === category) &&
-        (!focus || j.dataset.focus === focus) &&
-        (!remote || j.dataset.remote === remote) &&
+        (!focus.length || focus.includes(j.dataset.focus)) &&
+        (!remote.length || remote.includes(j.dataset.remote)) &&
         // A role open to remote workers anywhere ("*") shows under every region.
-        (!region || j.dataset.regions === "*" || j.dataset.regions.split("|").includes(region)) &&
-        (!big || (j.dataset.big === "1") === (big === "yes")) &&
+        (!region.length || j.dataset.regions === "*" ||
+          j.dataset.regions.split("|").some((r) => region.includes(r))) &&
+        (!big.length || big.includes(j.dataset.big === "1" ? "yes" : "no")) &&
         stacks.every((s) => has.includes(s))
       );
     });
@@ -123,11 +141,12 @@
     for (const i of stackBox.querySelectorAll("input:checked")) {
       tags.push([i.value, () => { i.checked = false; buildStacks(); }]);
     }
-    for (const name of ["focus", "region", "remote", "big"]) {
-      const i = document.querySelector(`input[name="${name}"]:checked`);
-      if (!i.value) continue;
-      const label = i.nextElementSibling.firstChild.textContent.trim();
-      tags.push([label, () => { document.querySelector(`input[name="${name}"][value=""]`).checked = true; }]);
+    for (const name of MULTI) {
+      for (const i of document.querySelectorAll(`input[name="${name}"]:checked`)) {
+        if (!i.value) continue;
+        const label = i.nextElementSibling.firstChild.textContent.trim();
+        tags.push([label, () => { i.checked = false; tidyGroup(i); }]);
+      }
     }
     active.replaceChildren(
       ...tags.map(([label, clear]) => {
@@ -225,6 +244,7 @@
   });
 
   document.querySelector(".filters").addEventListener("input", (event) => {
+    if (MULTI.includes(event.target.name)) tidyGroup(event.target);
     if (event.target.name === "category") buildStacks();
     apply();
   });
@@ -235,9 +255,8 @@
   // Back to every open role. The order stays, as it hides nothing.
   function clearFilters() {
     q.value = "";
-    for (const name of ["category", "focus", "region", "remote", "big"]) {
-      document.querySelector(`input[name="${name}"][value=""]`).checked = true;
-    }
+    document.querySelector('input[name="category"][value=""]').checked = true;
+    for (const name of MULTI) resetGroup(name);
     for (const i of stackBox.querySelectorAll("input:checked")) i.checked = false;
     buildStacks();
     apply();

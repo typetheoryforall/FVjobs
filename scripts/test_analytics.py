@@ -20,8 +20,9 @@ class RangeTests(unittest.TestCase):
 
     def test_all_time_and_default(self):
         until = dt.date(2026, 12, 30)
-        weeks, _, _, _ = weekly_counts([], until, range_start(until, 6))
-        self.assertEqual(len(weeks), 26)
+        self.assertEqual(range_start(until, 6), dt.date(2026, 7, 1))
+        weeks, _, _, _ = weekly_counts([], until, range_start(until, 3))
+        self.assertEqual(weeks[0], dt.date(2026, 9, 28))
         entries = [{"posted": "2018-10-22", "category": "software"}]
         weeks, counts, earlier, _ = weekly_counts(entries, until, None)
         self.assertEqual((counts[weeks[0]]["software"], earlier), (1, 0))

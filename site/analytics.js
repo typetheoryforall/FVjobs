@@ -3,7 +3,17 @@
 (function () {
   const range = document.getElementById("range");
   document.getElementById("range-label").hidden = false;
-  range.addEventListener("change", () => location.assign(range.value));
+  // Keep the range picker where it was on screen across the page change.
+  const KEY = "analytics-range-top";
+  range.addEventListener("change", () => {
+    try { sessionStorage.setItem(KEY, String(range.getBoundingClientRect().top)); } catch (e) {}
+    location.assign(range.value);
+  });
+  let top = null;
+  try { top = sessionStorage.getItem(KEY); sessionStorage.removeItem(KEY); } catch (e) {}
+  if (top !== null) {
+    window.scrollTo(0, window.scrollY + range.getBoundingClientRect().top - Number(top));
+  }
   const weekly = document.querySelector(".weekly");
   weekly.scrollLeft = weekly.scrollWidth;
 

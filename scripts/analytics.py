@@ -26,8 +26,8 @@ HISTORY = ROOT / "data" / "history.csv"
 STACK = ("hardware", "ai-for-proof", "academic", "software", "cryptocurrency")
 RANGES = {
     "analytics-month.html": ("Last month", 1),
-    "analytics-quarter.html": ("Last 3 months", 3),
-    "analytics.html": ("Last 26 weeks", 6),
+    "analytics.html": ("Last 3 months", 3),
+    "analytics-6-months.html": ("Last 6 months", 6),
     "analytics-year.html": ("Last year", 12),
     "analytics-all.html": ("All time", None),
 }
@@ -119,8 +119,6 @@ def range_start(until, months):
     """First included day for a trailing calendar window, clamped at month end."""
     if months is None:
         return None
-    if months == 6:  # Preserve the original full-week view.
-        return monday(until) - dt.timedelta(weeks=25)
     year, month = divmod(until.year * 12 + until.month - 1 - months, 12)
     day = min(until.day, calendar.monthrange(year, month + 1)[1])
     return dt.date(year, month + 1, day) + dt.timedelta(days=1)

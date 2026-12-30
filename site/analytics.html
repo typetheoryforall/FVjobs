@@ -7,10 +7,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Analytics: how formal verification hiring is growing | FVjobs</title>
 <meta name="description" content="How many formal verification roles the FVjobs board tracks, and how many employers post each week, updated with every search run.">
-<link rel="canonical" href="{{site}}analytics.html">
+<link rel="canonical" href="{{site}}{{page}}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="FVjobs">
-<meta property="og:url" content="{{site}}analytics.html">
+<meta property="og:url" content="{{site}}{{page}}">
 <meta property="og:title" content="Formal verification hiring, week by week">
 <meta property="og:description" content="Open and tracked roles over time, and new postings per week.">
 <meta property="og:image" content="{{site}}preview.png">
@@ -45,6 +45,11 @@
 </section>
 
 <section class="panel">
+  <label class="sort" id="range-label" hidden>Chart range
+    <select id="range">{{options}}</select>
+  </label>
+  <noscript>{{links}}</noscript>
+  <p>Both charts cover {{period}}. The totals above show the latest snapshot.</p>
   <h2 id="growth-title">The board over time</h2>
   <p class="lede">Open roles on the board on each day its data changed.</p>
   <figure>{{growth}}</figure>
@@ -56,9 +61,9 @@
 <section class="panel">
   <h2 id="weekly-title">New postings per week</h2>
   <p class="lede">The tracked roles counted by the week their employer posted them,
-  over the last {{weeks}} weeks, by kind of verification.</p>
+  within the selected dates, by kind of verification.</p>
   <ul class="legend">{{legend}}</ul>
-  <figure>{{weekly}}</figure>
+  <figure class="weekly" tabindex="0" aria-labelledby="weekly-title">{{weekly}}</figure>
   <p class="note">{{in_window}} roles fall in these weeks; {{earlier}} more were posted
   earlier and {{undated}} postings show no date. Older weeks are undercounted:
   roles that closed before the board began never made it in. The current week

@@ -364,9 +364,10 @@ def main():
         shutil.rmtree(OUT)
     shutil.copytree(SRC, OUT, ignore=shutil.ignore_patterns("index.html", "analytics.html"))
     (OUT / "index.html").write_text(page, encoding="utf-8")
-    stats = analytics.render((SRC / "analytics.html").read_text(encoding="utf-8"),
-                             jobs, archive, CATEGORY_LABEL, SITE, REPO)
-    (OUT / "analytics.html").write_text(stats, encoding="utf-8")
+    template = (SRC / "analytics.html").read_text(encoding="utf-8")
+    for page in analytics.RANGES:
+        stats = analytics.render(template, jobs, archive, CATEGORY_LABEL, SITE, REPO, page)
+        (OUT / page).write_text(stats, encoding="utf-8")
     (OUT / "jobs.json").write_text(
         json.dumps({"jobs": jobs, "archive": archive}, ensure_ascii=False, indent=2), encoding="utf-8"
     )
